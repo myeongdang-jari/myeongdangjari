@@ -59,6 +59,17 @@ REELS = {
     # 2026-11-29: 신규 2종 숏클립(render_shortclip.py, 7초 1080x1920)
     "bm-zepspa-heating-pad": "v/bm-zepspa-heating-pad-night.mp4",
     "bm-touch-gloves": "v/bm-touch-gloves-night.mp4",
+    # 2026-11-30: 릴스 없던 겨울·생활 10종 숏클립(render_shortclip.py, 7초 1080x1920)
+    "bm-heating-vest": "v/bm-heating-vest-night.mp4",
+    "bm-heated-boots": "v/bm-heated-boots-night.mp4",
+    "bm-frost-cover": "v/bm-frost-cover-night.mp4",
+    "bm-heating-tent": "v/bm-heating-tent-night.mp4",
+    "bm-mini-heater-homplant": "v/bm-mini-heater-homplant-night.mp4",
+    "bm-usb-heating-blanket": "v/bm-usb-heating-blanket-night.mp4",
+    "bm-hoppang": "v/bm-hoppang-night.mp4",
+    "bm-mini-tree": "v/bm-mini-tree-night.mp4",
+    "bm-half-walltree-outing": "v/bm-half-walltree-outing-night.mp4",
+    "bm-bathroom-heater": "v/bm-bathroom-heater-night.mp4",
 }
 
 
