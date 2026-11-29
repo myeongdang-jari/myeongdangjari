@@ -56,6 +56,9 @@ REELS = {
     # 2026-11-28: 신규 2종 숏클립(render_shortclip.py, 7초 1080x1920)
     "bm-water-heating-mat": "v/bm-water-heating-mat-night.mp4",
     "bm-frozen-hotteok": "v/bm-frozen-hotteok-night.mp4",
+    # 2026-11-29: 신규 2종 숏클립(render_shortclip.py, 7초 1080x1920)
+    "bm-zepspa-heating-pad": "v/bm-zepspa-heating-pad-night.mp4",
+    "bm-touch-gloves": "v/bm-touch-gloves-night.mp4",
 }
 
 

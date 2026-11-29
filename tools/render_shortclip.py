@@ -510,6 +510,27 @@ SPECS = {
         "name": ["호떡당 꿀호떡 냉동", "70g 20개입"],
         "cover_name": "호떡당 꿀호떡 냉동 20개입",
     },
+    # 2026-11-29: 신규 2종 숏클립
+    "bm-zepspa-heating-pad": {
+        "photo": "img/products/zepspa-heating-pad.jpg",
+        "eyebrow": "03 · 난방·이불 · ZESPA",
+        "eyebrow_short": "03 · 난방·이불 · ZESPA",
+        "title": ["앉은 자리만,", "천천히 데우기"],
+        "points": [("면 전체 발열", "WIDE HEAT"), ("타이머 조절", "TIMER"), ("상품평 1.6만", "REVIEWS")],
+        "tag": "03 · 난방·이불",
+        "name": ["제스파 전기 온열 찜질기", "SHP6751 · 블랙스트라이프"],
+        "cover_name": "제스파 전기 온열 찜질기",
+    },
+    "bm-touch-gloves": {
+        "photo": "img/products/touch-gloves.jpg",
+        "eyebrow": "02 · 차량·외출 · LASERRE",
+        "eyebrow_short": "02 · 차량·외출 · LASERRE",
+        "title": ["장갑 낀 채로,", "화면을 누르는"],
+        "points": [("손끝 터치", "TOUCH TIP"), ("기모 안감", "FLEECE"), ("남녀공용", "UNISEX")],
+        "tag": "02 · 차량·외출",
+        "name": ["라세르 스마트폰 터치", "기모 방한 장갑"],
+        "cover_name": "라세르 터치 방한 장갑",
+    },
 }
 
 
