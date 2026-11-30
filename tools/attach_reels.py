@@ -70,6 +70,9 @@ REELS = {
     "bm-mini-tree": "v/bm-mini-tree-night.mp4",
     "bm-half-walltree-outing": "v/bm-half-walltree-outing-night.mp4",
     "bm-bathroom-heater": "v/bm-bathroom-heater-night.mp4",
+    # 2026-11-30: 신규 2종 숏클립(render_shortclip.py, 7초 1080x1920)
+    "bm-pipe-heat-cable": "v/bm-pipe-heat-cable-night.mp4",
+    "bm-toilet-paper": "v/bm-toilet-paper-night.mp4",
 }
 
 

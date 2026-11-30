@@ -632,6 +632,26 @@ SPECS = {
         "name": ["한경희 PTC 욕실 온풍기", "벽걸이·스탠드 겸용"],
         "cover_name": "한경희 PTC 욕실 온풍기",
     },
+    "bm-pipe-heat-cable": {
+        "photo": "img/products/pipe-heat-cable.jpg",
+        "eyebrow": "06 · 욕실·살림 · 동파방지",
+        "eyebrow_short": "06 · 욕실·살림 · 동파방지",
+        "title": ["수도관 얼기 전에,", "감아 두는 열선"],
+        "points": [("KC 안전인증", "KC MARK"), ("1m ~ 30m", "LENGTH"), ("과열방지 센서", "SENSOR")],
+        "tag": "06 · 욕실·살림",
+        "name": ["동파방지 열선 히팅케이블", "일반형 / 센서형 3M"],
+        "cover_name": "동파방지 열선 히팅케이블",
+    },
+    "bm-toilet-paper": {
+        "photo": "img/products/toilet-paper.jpg",
+        "eyebrow": "06 · 욕실·살림 · 깨끗한나라",
+        "eyebrow_short": "06 · 욕실·살림 · 깨끗한나라",
+        "title": ["30롤 한 팩,", "한 번에 채우는 욕실"],
+        "points": [("3겹 30m", "3 PLY"), ("천연펄프", "PULP"), ("롤 30개", "30 ROLLS")],
+        "tag": "06 · 욕실·살림",
+        "name": ["깨끗한나라 순수 프리미엄", "더 퍼스트 3겹 30롤"],
+        "cover_name": "깨끗한나라 3겹 30롤 화장지",
+    },
 }
 
 
