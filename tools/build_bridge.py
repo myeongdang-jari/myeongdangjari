@@ -334,7 +334,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .hero-meta b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
 .hero-meta .d{width:3px;height:3px;background:var(--line-2);border-radius:50%}
 .disc{font-size:10.5px;color:var(--sub);line-height:1.6;margin-top:8px;letter-spacing:.01em}
-.hero-life{margin-top:10px}
+.hero-life{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .hero-life a{display:inline-flex;align-items:center;gap:7px;flex-wrap:wrap;padding:6px 13px 6px 11px;
   border:1px solid rgba(230,184,106,.4);border-radius:99px;background:rgba(230,184,106,.07);
   font-size:11.5px;color:var(--forest);letter-spacing:.01em;
@@ -342,6 +342,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .hero-life a:hover{background:rgba(230,184,106,.15);border-color:var(--forest)}
 .hero-life a span{color:var(--ink);font-weight:600}
 .hero-life a i{font-style:normal;font-size:11px;opacity:.8}
+.hero-life a.mdjp{background:rgba(255,255,255,.04);border-color:var(--line-2);color:var(--body)}
+.hero-life a.mdjp:hover{border-color:var(--forest);color:var(--ink);background:rgba(230,184,106,.1)}
+.hero-life a.mdjp b{color:var(--gold,#E6B86A);font-weight:700}
 .hero-media{display:grid;grid-template-columns:1fr;gap:8px}
 .hero-media figure{margin:0;min-width:0}
 .hero-media img{width:100%;object-fit:cover;background:var(--img-bg);border:1px solid var(--line)}
@@ -565,8 +568,32 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .bname{font-size:11.8px}
   .brev{font-size:10.3px;margin-top:5px}
   .bmeta{font-size:9.5px;margin-top:6px}
-  .bgo{font-size:10.5px;padding-top:7px;margin-top:8px}
+  .bgo{font-size:10.5px;padding-top:7px}
   .bnote{font-size:9.2px}
+}
+
+/* 명당자리 바로가기 — 살림 장바구니는 여기서, 이사 갈 자리는 명당자리에서 */
+.mdj{max-width:var(--w);margin:clamp(16px,2.2vw,24px) auto 0;padding:0 var(--pad)}
+.mdja{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:14px;
+  border:1px solid rgba(230,184,106,.36);
+  background:linear-gradient(100deg,rgba(230,184,106,.13),rgba(230,184,106,.035) 62%,rgba(255,255,255,.02));
+  transition:border-color .15s,background .15s}
+.mdja:hover{border-color:var(--forest);background:linear-gradient(100deg,rgba(230,184,106,.2),rgba(230,184,106,.06))}
+.mdjlogo{width:46px;height:46px;border-radius:11px;flex:none;background:#FBF6EA;
+  box-shadow:0 6px 16px -8px rgba(0,0,0,.8)}
+.mdjt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.mdjt b{font-family:var(--serif);font-size:14.5px;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.mdjt span{font-size:11.5px;line-height:1.5;color:var(--body);letter-spacing:-.005em}
+.mdjgo{margin-left:auto;display:inline-flex;align-items:center;gap:6px;flex:none;
+  font-size:11.5px;font-weight:600;color:var(--forest);white-space:nowrap}
+.mdjgo i{font-style:normal;font-size:10px;opacity:.8}
+@media(max-width:640px){
+  .mdj{margin-top:14px}
+  .mdja{gap:10px;padding:10px 11px;border-radius:12px}
+  .mdjlogo{width:40px;height:40px;border-radius:9px}
+  .mdjt b{font-size:13.5px}
+  .mdjt span{font-size:10.6px}
+  .mdjgo{font-size:10.5px;gap:4px}
 }
 
 /* 첫 화면 맨 아래 — 전체 상품 탭으로 넘기는 버튼 */
@@ -917,6 +944,19 @@ def best_section(data):
     return "".join(out)
 
 
+def mdj_banner():
+    """탭 1 맨 아래에 서는 「명당자리」 바로가기. 로고는 myeongdangjari.com/assets/logo.svg(2026-12-01 수집)."""
+    return '''<aside class="mdj" aria-label="명당자리 바로가기">
+  <a class="mdja" href="https://myeongdangjari.com" target="_blank" rel="noopener">
+    <img class="mdjlogo" src="assets/brand/logo.svg" alt="" width="46" height="46" loading="lazy">
+    <span class="mdjt"><b>명당자리</b><span>이사 전 우리 집 터 &middot; 동네 무료 확인</span></span>
+    <span class="mdjgo">무료로 확인하기 <i aria-hidden="true">&#8599;</i></span>
+  </a>
+</aside>
+
+'''
+
+
 def build():
     src = INDEX.read_text(encoding="utf-8")
     m = re.search(r'\n<script type="application/json" id="d">(\[.*?)</script>', src, re.S)
@@ -980,8 +1020,11 @@ def build():
         <span>물건 <b data-count>{len(data)}</b>가지</span><span class="d"></span>
         <span>2026년 12월</span>
       </div>
-      <p class="hero-life"><a href="#s-life"><span>구독료&middot;사무실&middot;차&middot;매장</span>
-        오늘 챙길 생활 혜택 4가지 <i aria-hidden="true">&#8594;</i></a></p>
+      <div class="hero-life">
+        <a href="#s-life"><span>구독료&middot;사무실&middot;차&middot;매장</span>
+          오늘 챙길 생활 혜택 4가지 <i aria-hidden="true">&#8594;</i></a>
+        <a class="mdjp" href="https://myeongdangjari.com" target="_blank" rel="noopener"><b>명당자리</b> 이사 갈 자리 무료 확인 <i aria-hidden="true">&#8599;</i></a>
+      </div>
       <p class="disc">일기는 꾸며 쓴 이야기예요. 사진은 판매 중인 상품 사진이에요.</p>
     </div>
     <div class="hero-media">
@@ -1019,6 +1062,9 @@ def build():
 
     # 요즘 잘 나가는 쿠팡 베스트 4장 — 첫 화면에서 바로 상품 페이지로 나가는 길
     out.append(best_section(data))
+
+    # 이사 갈 자리는 명당자리에서 — 로고 달린 바로가기 배너
+    out.append(mdj_banner())
 
     # 첫 화면 맨 아래 — 전체 상품 탭으로 넘기는 버튼 하나
     out.append(f"""<div class="moreall">

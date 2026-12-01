@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">명당자리</title>
+  <desc id="desc">보라색 네 모서리 좌표 안의 금빛 위치 표식</desc>
+  <rect x="4" y="4" width="112" height="112" rx="8" fill="#FFFFFF"/>
+  <path d="M22 48V22H48M72 22H98V48M98 72V98H72M48 98H22V72"
+        fill="none" stroke="#3B2146" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M60 32C47.7 32 38 41.4 38 53.3C38 69.8 60 92 60 92C60 92 82 69.8 82 53.3C82 41.4 72.3 32 60 32Z"
+        fill="#C6A15B" stroke="#F4EFE8" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="60" cy="53" r="8" fill="#3B2146"/>
+</svg>
