@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://myeongdang-jari.github.io/myeongdangjari/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://myeongdang-jari.github.io/myeongdangjari/assets/brand/og-dokkaebi-1200x630.jpg</image:loc>
+      <image:title>명당 밤도깨비 시장 — 크리스마스 선물 추천·생활 꿀템</image:title>
+    </image:image>
+  </url>
+</urlset>

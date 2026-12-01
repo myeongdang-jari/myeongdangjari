@@ -31,6 +31,7 @@
 - 문구 규칙: 가격 숫자·최저가·써 본 척·효과 장담·이모지 없이 씁니다.
 - 2026-12-01 갱신(3차): 대표님 지시「배너 걸려면 광고쪽 이미지도 붙여야지 · 첫페이지 릴스랑 배너만 놓고 다른 탭에서 구매 · 쿠팡 파트너스 고지 · 낮도깨비/밤도깨비」를 한 번에 반영했습니다. ① 생활 큐레이션 4장에 배너 이미지(`img/life/life-pickleplus.jpg` · `life-fastfive.jpg` · `life-towncar.jpg` · `life-hanwha.jpg`, 1200×750 JPEG)를 붙이고 피클플러스 카드에 공식 사이트(https://pickle.plus, 2026-12-01 200 확인) 링크를 더했습니다. ② 첫 화면을 「오늘의 릴스 · 혜택」과 「전체 상품 102」 두 탭으로 나눠 히어로·릴스·생활 배너·쿠팡 베스트 4장만 보이게 했습니다. ③ 상품평이 가장 많은 4종(화장지 270,420 · 꿀호떡 14,035 · 온수매트 11,069 · 동파 열선 1,146)을 「오늘의 횡재칸 — 먼저 집는 사람이 임자」 베스트 후기 한 줄과 함께 첫 화면 링크 카드로 놓았습니다. ④ 쿠팡 파트너스 고지 문구를 「이 페이지의 쿠팡 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.」로 상단 바·푸터·상세에 통일했습니다. ⑤ 한국 시간 06~19시는 「명당 낮도깨비 시장」, 20~05시는 「명당 밤도깨비 시장」으로 헤더·히어로·타이틀이 자동으로 바뀝니다. 상품 102건·장 9개·릴스 46편은 그대로입니다.
 - 2026-12-01 갱신(4차): 대표님 지시「거기 링크에 명당자리도 붙여 · 로고 붙여서」에 따라 탭 1 히어로 링크 줄과 맨 아래에 명당자리(https://myeongdangjari.com) 바로가기를 달았습니다. 배너 문구는 「이사 전 우리 집 터 · 동네 무료 확인」이고, 명당자리 사이트가 실제로 쓰는 로고(`/assets/logo.svg`, `favicon-192.png`, `apple-touch-icon.png`)를 받아 `assets/brand/`에 두고 배너 왼쪽에 46px로 넣었습니다. 같은 날 상품 페이지를 다시 열어 확인한 상품평 수는 화장지 270,420 · 꿀호떡 14,035 · 온수매트 11,069 · 동파 열선 1,146으로, 앞선 기록(270,385 · 14,033 · 11,045 · 1,143)보다 조금씩 늘어난 값입니다.
+- 2026-12-01 갱신(7차): 대표님 지시「우리 사이트가 네이버나 구글 사이트에도 올라갈 수 있게도 해야되고」로 검색엔진 기본 세팅을 넣었습니다 — `robots.txt`·`sitemap.xml` 신규, `<head>` 에 canonical·og:url·twitter 카드·keywords·JSON-LD·파비콘 추가, OG 카드(1200×630 JPEG) 새로 제작, 구글 Search Console 속성 등록·소유 확인 메타태그. 자세한 내용은 아래 「검색엔진 노출」 절에 적었습니다.
 
 ## 화면 탭 (`#tab-a` · `#tab-b`)
 
@@ -94,6 +95,18 @@
 - 이 패널은 `tools/build_bridge.py`의 `LIFE_ITEMS`·`LIFE_DISC`·`life_section()`이 그립니다. **`index.html`의 `#s-life`를 직접 고치지 말고 이 상수를 고친 뒤 `python3 tools/build_bridge.py`로 다시 빌드하세요.** 그래야 상품을 더하거나 릴스를 다시 붙이는 회차에도 패널이 지워지지 않습니다.
 - 카피 규칙: 카드마다 이름(세리프)·한 줄 설명·혜택 한 줄·행동 버튼 하나. 할인율·최저가·써 본 척 금지.
 - 배너 이미지는 2026-12-01 생성한 4장을 1200×750 JPEG(q84)로 `img/life/`에 넣은 것이고, `LIFE_ITEMS`의 `img` 값으로 연결됩니다. 사진을 바꿀 때는 같은 경로에 덮어쓰면 빌드 없이 바로 반영됩니다.
+
+## 검색엔진 노출 (`robots.txt` · `sitemap.xml` · 메타태그)
+
+2026-12-01 대표님 지시로 구글·네이버 검색에 잡히도록 기본 세팅을 넣었습니다.
+
+- `robots.txt` — 전체 허용(`User-agent: *` + `Allow: /`)에 네이버 Yeti · 구글 Googlebot/Googlebot-Image · 다음 Daumoa · 빙 bingbot 을 명시하고 `Sitemap: https://myeongdang-jari.github.io/myeongdangjari/sitemap.xml` 을 걸었습니다.
+- `sitemap.xml` — 홈 URL 하나(`lastmod` 2026-12-01 · `changefreq` daily · `priority` 1.0)와 OG 이미지 1장(image 확장). 페이지가 하나뿐인 구조라 `#s-…` 장 해시는 넣지 않았습니다(같은 문서의 앵커입니다).
+- `<head>` — `canonical` · `og:url` · `og:type/site_name/locale` · `og:image:width/height/alt` · `twitter:card(summary_large_image)` · `keywords` · `robots(index,follow,max-image-preview:large)` · 파비콘/애플터치아이콘 · JSON-LD(`WebSite` + `Organization 명당자리`)를 **`tools/build_bridge.py` 의 `HEAD`** 에서 만듭니다. 주소는 `SITE`, OG 이미지는 `OG_IMAGE` 상수 하나만 고치면 전체가 함께 바뀝니다. 검색 설명(`<meta name="description">`)은 `index.html` 에 있는 값을 빌드가 그대로 읽어 가므로 빌드 전에 `index.html` 쪽 문구를 고치세요.
+- OG 카드 `assets/brand/og-dokkaebi-1200x630.jpg` 는 `scratch/make_og_bridge.py`(PIL)로 크림 종이 배경 + 3D 산타 도깨비로 만들었습니다. 문구를 바꿀 때는 이 스크립트를 고쳐 다시 뽑으면 됩니다.
+- 소유 확인 — 구글 Search Console `grutree.ri@gmail.com` 계정에 「https://myeongdang-jari.github.io/myeongdangjari/」 URL 접두어 속성을 만들고, `GOOGLE_SITE_VERIFICATION` 메타태그와 레포 루트 `google23d46fab98d02e38.html` 로 확인합니다. **이 메타태그와 파일을 지우면 소유 확인이 풀립니다.**
+- 네이버 서치어드바이저는 아직 등록 전입니다. 사이트 등록 뒤 받는 토큰을 `NAVER_SITE_VERIFICATION` 에 넣고 빌드하면 `naver-site-verification` 메타태그가 `<head>` 에 자동으로 붙습니다(빈 문자열이면 붙지 않음).
+- 참고: GitHub Pages 프로젝트 주소라서 `robots.txt` 는 호스트 루트(`https://myeongdang-jari.github.io/robots.txt`)가 아니라 `/myeongdangjari/robots.txt` 로만 읽힙니다. 루트는 깃허브가 관리해 손댈 수 없고, 검색엔진 등록·사이트맵 제출에는 지장이 없습니다.
 
 ## 상품 데이터
 

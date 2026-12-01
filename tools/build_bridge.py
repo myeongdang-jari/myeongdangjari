@@ -147,6 +147,20 @@ HERO_IMAGES = ["fleece-blanket.jpg", "music-box.jpg", "hoppang.jpg"]
 IMG_BASE = "https://myeongdang-jari.github.io/myeongdangjari/img/products/"
 BRAND_BASE = "https://myeongdang-jari.github.io/myeongdangjari/assets/brand/"
 
+# 검색엔진(구글·네이버) 기본 신호 — canonical·OG·JSON-LD 가 같은 주소를 가리킨다.
+# 사이트 주소는 GitHub Pages 프로젝트 주소이고, robots.txt·sitemap.xml 도 이 아래에 있다.
+SITE = "https://myeongdang-jari.github.io/myeongdangjari/"
+OG_IMAGE = BRAND_BASE + "og-dokkaebi-1200x630.jpg"
+KEYWORDS = ("명당 밤도깨비 시장, 낮도깨비 시장, 도깨비 시장, 크리스마스 선물 추천, "
+            "생활 꿀템, 살림 아이템 추천, 주방 살림, 방한 용품, 국내 생산 물건, 추천템")
+
+# 검색엔진 소유 확인 — 구글 Search Console 은 grutree.ri@gmail.com 계정의
+# 「https://myeongdang-jari.github.io/myeongdangjari/」(URL 접두어) 속성으로 2026-12-01 등록했다.
+# 같은 토큰의 확인용 HTML 파일(google23d46fab98d02e38.html)을 레포 루트에 둔다.
+# 네이버 서치어드바이저에서 사이트 등록 뒤 받은 토큰을 아래에 넣으면 메타태그가 자동으로 붙는다.
+GOOGLE_SITE_VERIFICATION = "uxYPnlP6lyX91K2KfQuOkB156s3J38ZvKCdAgmtIw5E"
+NAVER_SITE_VERIFICATION = ""
+
 # 릴스 띠에 세울 상품 순서(왼쪽부터). 여기 없는 video 상품은 데이터 순서대로 뒤에 붙는다.
 REEL_ORDER = [
     "bm-thermal-pot",
@@ -267,10 +281,31 @@ HEAD = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>{title}</title>
 <meta name="description" content="{desc}">
+<meta name="keywords" content="{keywords}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="명당자리">
+{verification}
+<link rel="canonical" href="{site}">
+<link rel="icon" type="image/png" sizes="192x192" href="{brand}favicon-192.png">
+<link rel="apple-touch-icon" href="{brand}apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="명당 밤도깨비 시장">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="{site}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="{ogimg}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="명당 밤도깨비 시장 — 뚝딱 도깨비와 크리스마스 선물·생활 꿀템">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{title}">
+<meta name="twitter:description" content="{desc}">
+<meta name="twitter:image" content="{ogimg}">
 <meta name="theme-color" content="#FAF7F0">
+<script type="application/ld+json">
+{jsonld}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&display=swap">
@@ -1069,7 +1104,30 @@ def build():
     reels.sort(key=lambda p: (REEL_ORDER.index(p["id"]) if p["id"] in REEL_ORDER else len(REEL_ORDER),
                               data.index(p)))
 
+    jsonld = json.dumps({
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "명당 밤도깨비 시장",
+        "alternateName": ["명당 낮도깨비 시장", "도깨비 시장"],
+        "url": SITE,
+        "description": desc,
+        "inLanguage": "ko-KR",
+        "publisher": {"@type": "Organization", "name": "명당자리",
+                      "url": "https://myeongdangjari.com"},
+    }, ensure_ascii=False, separators=(",", ":"))
+
+    verification = ""
+    if GOOGLE_SITE_VERIFICATION:
+        verification += ('<meta name="google-site-verification" content="%s">\n'
+                         % GOOGLE_SITE_VERIFICATION)
+    if NAVER_SITE_VERIFICATION:
+        verification += ('<meta name="naver-site-verification" content="%s">\n'
+                         % NAVER_SITE_VERIFICATION)
+
     head = (HEAD.replace("{title}", esc(title)).replace("{desc}", esc(desc))
+            .replace("{keywords}", KEYWORDS).replace("{site}", SITE)
+            .replace("{brand}", BRAND_BASE).replace("{jsonld}", jsonld)
+            .replace("{verification}", verification)
             .replace("{ogimg}", esc(ogimg)).replace("{ftc}", FTC)
             .replace("{mark}", MARK).replace("{nsec}", str(len(SECTIONS)))
             .replace("{count}", str(len(data))))
