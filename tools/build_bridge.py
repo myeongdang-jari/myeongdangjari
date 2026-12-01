@@ -28,6 +28,8 @@ import json
 import pathlib
 import re
 
+from market_layout import apply_layout
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 INDEX = ROOT / "index.html"
 
@@ -979,7 +981,7 @@ def reel_cover(p):
 
 def reel_card_html(p, idx, label):
     return (
-        '    <li><a class="rl" href="#p={pid}">\n'
+        '    <li><a class="rl" data-dk-id="{pid}" href="#p={pid}">\n'
         '      <span class="rlph"><img src="{img}" alt="" width="480" height="560" loading="lazy">'
         '<span class="play" aria-hidden="true"></span></span>\n'
         '      <span class="rlmeta"><b>릴스 {idx:02d}</b> &middot; {label}</span>\n'
@@ -1046,7 +1048,7 @@ def best_section(data):
         if note.get("point"):
             meta += f'<span class="d"></span><span>{esc(note["point"])}</span>'
         out.append(f'''    <li class="bc">
-      <a class="bca" href="{esc(p["link"])}" target="_blank" rel="noopener noreferrer sponsored">
+      <a class="bca" data-dk-id="{esc(pid)}" data-review-date="2026-12-01" href="{esc(p["link"])}" target="_blank" rel="noopener noreferrer sponsored">
         <span class="bimg"><img src="{esc(p["imgs"][0])}" alt="" width="492" height="492" loading="lazy"><span class="brank">{i:02d}</span></span>
         <span class="bbody">
           <span class="bname">{esc(p["title"])}</span>
@@ -1574,7 +1576,8 @@ def build():
     if(opened){
       opened.scrollIntoView({block: 'center', behavior: 'smooth'});
       opened.classList.add('flash');
-      setTimeout(function(){ opened.classList.remove('flash'); }, 1800);
+      var flashed = opened;
+      setTimeout(function(){ flashed.classList.remove('flash'); }, 1800);
       opened = null;
     }
     if(last && last.focus) last.focus();
@@ -1632,7 +1635,14 @@ def build():
     digest = hashlib.sha1(json.dumps(data, ensure_ascii=False).encode()).hexdigest()[:12]
     out.append(f"<!-- build:{digest} · tools/build_bridge.py 로 생성 -->\n</body>\n</html>\n")
 
-    INDEX.write_text("".join(out), encoding="utf-8")
+    page = "".join(out)
+    patch_dir = pathlib.Path(__file__).resolve().parent
+    css = (patch_dir / "market.css").read_text(encoding="utf-8")
+    js = (patch_dir / "market.js").read_text(encoding="utf-8")
+    page = page.replace("</style>", css + "\n</style>", 1)
+    page = page.replace("</body>", "<script>\n" + js + "\n</script>\n</body>", 1)
+    page = apply_layout(page, data)
+    INDEX.write_text(page, encoding="utf-8")
     print(f"built index.html — {len(data)} items, build:{digest}")
 
 
