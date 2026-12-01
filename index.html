@@ -294,8 +294,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .bsub{font-size:12px;line-height:1.65;color:var(--sub);max-width:26em;text-align:right;flex:none}
 .bgrid{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
   gap:clamp(8px,1.2vw,14px);margin-top:clamp(12px,1.7vw,16px)}
-.bc{min-width:0}
-.bca{display:flex;flex-direction:column;height:100%;background:var(--card);border:1px solid var(--line);
+.bc{min-width:0;display:flex}
+.bca{display:flex;flex-direction:column;flex:1;background:var(--card);border:1px solid var(--line);
   border-radius:12px;overflow:hidden;
   transition:transform .2s var(--ease),border-color .2s var(--ease),box-shadow .2s var(--ease)}
 .bca:hover{transform:translateY(-2px);border-color:#4A5468;box-shadow:0 16px 30px -20px rgba(0,0,0,.8)}
