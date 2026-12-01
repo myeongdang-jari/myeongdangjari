@@ -202,6 +202,10 @@ body { background: var(--mk-paper); }
 .mk-traffic dd { margin:0; white-space:nowrap; font-weight:700; font-variant-numeric:tabular-nums; }
 .mk-traffic dd[data-missing] { color:#68614f; font-size:12px; font-weight:500; }
 .mk-traffic [hidden] { display:none!important; }
+
+/* 방문 집계 Worker(DOKKAEBI_COUNTER_URL)가 연결되지 않으면 전체·오늘 값이 '—'로 남는다.
+   방문자에게 빈 자리표시가 보이지 않도록 그 줄만 감추고, 이 브라우저 조회와 집계 기준은 남긴다. */
+.mk-traffic dl > div:has(dd[data-missing]) { display:none; }
 .mk-traffic-detail { position:relative; }
 .mk-traffic-detail summary { min-height:32px; display:flex; align-items:center; cursor:pointer; text-decoration:underline; text-underline-offset:3px; color:#4e5141; }
 .mk-traffic-detail summary:focus-visible { outline:2px solid #a46c19; outline-offset:3px; }
