@@ -652,6 +652,27 @@ SPECS = {
         "name": ["깨끗한나라 순수 프리미엄", "더 퍼스트 3겹 30롤"],
         "cover_name": "깨끗한나라 3겹 30롤 화장지",
     },
+    # 2026-12-01: 신규 2종 숏클립 (입는 담요 · 국내 생산 단열패드)
+    "bm-wearable-blanket": {
+        "photo": "img/products/bm-wearable-blanket.png",
+        "eyebrow": "03 · 난방·이불 · 입는 담요",
+        "eyebrow_short": "03 · 난방·이불 · 입는 담요",
+        "title": ["어깨에 걸치고,", "똑딱이만 채우면"],
+        "points": [("똑딱이 고정", "SNAP"), ("중형·대형", "TWO SIZES"), ("극세사", "FLEECE")],
+        "tag": "03 · 난방·이불",
+        "name": ["극세사 똑딱이 체크", "망토 담요"],
+        "cover_name": "극세사 똑딱이 망토 담요",
+    },
+    "bm-insulation-pad": {
+        "photo": "img/products/bm-insulation-pad.jpg",
+        "eyebrow": "09 · 국내 생산 · 케이리얼",
+        "eyebrow_short": "09 · 국내 생산 · 케이리얼",
+        "title": ["뽁뽁이 대신,", "붙였다 떼는 단열패드"],
+        "points": [("국내 생산", "MADE IN KOREA"), ("벨크로 고정", "VELCRO"), ("환기할 때 떼기", "DETACH")],
+        "tag": "09 · 국내 생산",
+        "name": ["케이리얼 바른텍스", "착붙 단열패드"],
+        "cover_name": "케이리얼 착붙 단열패드",
+    },
 }
 
 
