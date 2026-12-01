@@ -156,6 +156,38 @@ REEL_ORDER = [
 ]
 REEL_COVER_DIR = ROOT / "img" / "reels"
 
+# 생활 큐레이션 띠 — 사는 것 말고 새는 돈을 줄이는 제휴 4가지.
+# 링크·코드는 레페리오 파트너 콘솔에서 발급받은 것(2026-12-01).
+# 화면에는 소비자가 얻는 혜택만 적고, 파트너가 받는 정산 수수료 금액은 절대 쓰지 않는다.
+LIFE_ITEMS = [
+    {
+        "no": "01", "tag": "구독", "name": "피클플러스",
+        "desc": "OTT·음악 구독을 여럿이 나눠 쓰는 공동구매 서비스입니다. 매달 나가는 구독료를 줄이는 쪽.",
+        "benefit": "추천 코드를 넣으면 첫 구독 혜택이 붙습니다",
+        "code": "VMIS9ZN9",
+    },
+    {
+        "no": "02", "tag": "사무실", "name": "패스트파이브",
+        "desc": "자리가 필요한 날 쓰는 공유오피스. 계약 전에 지점을 둘러보는 무료 투어부터 해 볼 수 있습니다.",
+        "benefit": "공유오피스 무료 투어 신청",
+        "url": "https://referio.puzl.co.kr/go/2dAXMD", "cta": "투어 신청하기",
+    },
+    {
+        "no": "03", "tag": "차", "name": "타운카",
+        "desc": "안 타는 날의 내 차를 이웃에게 빌려주는 이웃 간 차량공유 서비스입니다.",
+        "benefit": "차주로 등록하면 15만원 상당 혜택",
+        "url": "https://referio.puzl.co.kr/go/i3VtfQ", "cta": "차주로 등록하기", "code": "9WIE2EW3",
+    },
+    {
+        "no": "04", "tag": "매장", "name": "한화비전 키퍼",
+        "desc": "매장에 다는 CCTV·보안. 사장님이라면 견적부터 무료 상담으로 받아 볼 수 있습니다.",
+        "benefit": "매장 보안 무료 상담",
+        "url": "https://referio.puzl.co.kr/go/3AUDPD", "cta": "무료 상담 신청하기",
+    },
+]
+LIFE_DISC = ("이 페이지의 추천 링크·코드를 통해 가입하거나 이용하면 일정 수수료를 제공받을 수 있습니다. "
+             "혜택과 조건은 각 서비스 안내를 확인해 주세요.")
+
 # 창틀 네 칸 모티프 — 헤더·푸터 로고 심볼
 MARK = ('<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">'
         '<rect x="2.1" y="2.1" width="15.8" height="15.8" rx="3" stroke="currentColor" stroke-width="1.4"/>'
@@ -244,6 +276,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .hero-meta b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
 .hero-meta .d{width:3px;height:3px;background:var(--line-2);border-radius:50%}
 .disc{font-size:10.5px;color:var(--sub);line-height:1.6;margin-top:8px;letter-spacing:.01em}
+.hero-life{margin-top:10px}
+.hero-life a{display:inline-flex;align-items:center;gap:7px;flex-wrap:wrap;padding:6px 13px 6px 11px;
+  border:1px solid rgba(230,184,106,.4);border-radius:99px;background:rgba(230,184,106,.07);
+  font-size:11.5px;color:var(--forest);letter-spacing:.01em;
+  transition:background .15s,border-color .15s}
+.hero-life a:hover{background:rgba(230,184,106,.15);border-color:var(--forest)}
+.hero-life a span{color:var(--ink);font-weight:600}
+.hero-life a i{font-style:normal;font-size:11px;opacity:.8}
 .hero-media{display:grid;grid-template-columns:1fr;gap:8px}
 .hero-media figure{margin:0;min-width:0}
 .hero-media img{width:100%;object-fit:cover;background:var(--img-bg);border:1px solid var(--line)}
@@ -268,6 +308,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .hero-media{display:none}
   .hero-meta{display:none}
   .stand{font-size:12.8px;line-height:1.68}
+  .hero-life{margin-top:9px}
+  .hero-life a{font-size:11px;padding:5px 11px 5px 9px;gap:6px}
   .chapter{padding-top:18px}
   .chead{gap:10px;margin-bottom:13px}
   .diary{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
@@ -345,6 +387,65 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .rl .play{width:32px;height:32px;margin:-16px 0 0 -16px}
   .rlmeta{margin-top:7px;font-size:9.5px}
   .rlt{font-size:11.5px}
+}
+
+/* 생활 큐레이션 — 밝은 크림 패널. 사는 것 말고 새는 돈을 줄이는 제휴 4가지 */
+.life{max-width:var(--w);margin:clamp(18px,2.4vw,28px) auto 0;padding:0 var(--pad);
+  scroll-margin-top:calc(var(--hh) + 14px)}
+.life[hidden]{display:none}
+.life .lin{background:#F7F2E7;color:#241F17;border-radius:16px;
+  padding:clamp(16px,2.2vw,24px) clamp(14px,2.2vw,24px) clamp(12px,1.8vw,16px);
+  box-shadow:0 20px 44px -34px rgba(0,0,0,.85)}
+.lhead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px 26px}
+.leyebrow{display:inline-flex;align-items:center;gap:8px;font-size:10px;font-weight:700;
+  letter-spacing:.18em;color:#A97F34}
+.leyebrow::before{content:"";width:16px;height:1px;background:#D8C7A4;flex:none}
+.lhead h2{font-family:var(--serif);font-weight:700;font-size:clamp(18px,2.1vw,24px);line-height:1.35;
+  letter-spacing:-.03em;color:#221D15;margin-top:6px}
+.lsub{font-size:12px;line-height:1.65;color:#6F6555;max-width:27em;text-align:right;flex:none}
+.lgrid{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:clamp(8px,1.1vw,12px);margin-top:clamp(12px,1.7vw,16px)}
+.lc{display:flex;flex-direction:column;min-width:0;background:#FFFCF4;
+  border:1px solid #E6DBC4;border-radius:12px;padding:12px 12px 11px}
+.lm{display:flex;align-items:center;gap:7px;font-size:9.5px;letter-spacing:.1em;color:#A9803C;
+  font-weight:700;font-variant-numeric:tabular-nums}
+.lm .lt{padding:2px 7px;border-radius:99px;background:#F1E8D6;color:#7A6537;font-weight:600;letter-spacing:.04em}
+.lc h3{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:-.02em;color:#1F1A12;margin-top:8px}
+.ld{font-size:11.5px;line-height:1.6;color:#6E6555;margin-top:5px;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.lb{display:flex;align-items:flex-start;gap:6px;margin-top:9px;font-size:11px;line-height:1.45;
+  font-weight:600;color:#46613C}
+.lb::before{content:"";width:5px;height:5px;border-radius:50%;background:#7C9868;flex:none;margin-top:5px}
+.lact{margin-top:auto;padding-top:10px}
+.lgo{display:flex;align-items:center;justify-content:center;gap:6px;height:34px;border-radius:8px;
+  background:#241F17;color:#FBF6EA;font-size:11.5px;font-weight:600;letter-spacing:.01em;
+  transition:background .16s}
+.lgo:hover{background:#3A3125}
+.lgo i{font-style:normal;font-size:10px;opacity:.75}
+.lcopy{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;height:34px;
+  margin-top:6px;padding:0 4px 0 10px;border-radius:8px;background:#241F17;color:#FBF6EA;
+  font-size:10px;letter-spacing:.06em;transition:background .16s}
+.lcopy:first-child{margin-top:0}
+.lcopy:hover{background:#3A3125}
+.lcopy code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;letter-spacing:.08em}
+.lcopy .lct{padding:3px 7px;border-radius:6px;background:rgba(251,246,234,.14);font-size:9.5px}
+.ldisc{margin-top:10px;font-size:9.8px;line-height:1.6;color:#8A7F6B;letter-spacing:.01em}
+@media(max-width:900px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.lhead{display:block}.lsub{text-align:left;margin-top:6px;max-width:34em}}
+@media(max-width:640px){
+  .life{margin-top:14px}
+  .life .lin{border-radius:14px;padding:14px 12px 10px}
+  .lhead h2{font-size:clamp(17px,4.9vw,20px);margin-top:5px}
+  .lsub{font-size:11.3px;line-height:1.6}
+  .lgrid{gap:8px;margin-top:11px}
+  .lc{padding:10px 10px 9px;border-radius:11px}
+  .lc h3{font-size:14.5px;margin-top:7px}
+  .ld{font-size:11px}
+  .lb{font-size:10px;margin-top:8px}
+  .lact{padding-top:9px}
+  .lgo,.lcopy{height:32px;font-size:11px}
+  .lcopy code{font-size:10.5px}
+  .ldisc{font-size:9.3px}
 }
 
 /* 탐색 바 — 스크롤 시 뒤 글자가 비치지 않게 종이색으로 불투명하게 깐다(blur는 보조) */
@@ -612,6 +713,39 @@ def reel_card_html(p, idx, label):
              title=esc(p["title"]))
 
 
+def life_section():
+    """히어로·릴스 띠 아래에 서는 「생활 큐레이션」 크림 패널. 상품 데이터·장 구성과 무관하게 그린다."""
+    out = ['''<section class="life" id="s-life" aria-labelledby="h-life">
+  <div class="lin">
+    <div class="lhead">
+      <div>
+        <p class="leyebrow">생활 큐레이션 &middot; 4</p>
+        <h2 id="h-life">구독료부터 매장 보안까지, 오늘 챙길 네 가지</h2>
+      </div>
+      <p class="lsub">장 보러 온 김에 하나씩. 사는 것 말고도 새는 돈을 줄이는 쪽으로 골랐습니다.</p>
+    </div>
+    <ul class="lgrid">
+''']
+    for it in LIFE_ITEMS:
+        out.append(f'      <li class="lc">\n')
+        out.append(f'        <p class="lm">{it["no"]}<span class="lt">{esc(it["tag"])}</span></p>\n')
+        out.append(f'        <h3>{esc(it["name"])}</h3>\n')
+        out.append(f'        <p class="ld">{esc(it["desc"])}</p>\n')
+        out.append(f'        <p class="lb">{esc(it["benefit"])}</p>\n')
+        out.append('        <div class="lact">\n')
+        if it.get("url"):
+            out.append(f'          <a class="lgo" href="{esc(it["url"])}" target="_blank" '
+                       f'rel="noopener noreferrer sponsored">{esc(it["cta"])}'
+                       f'<i aria-hidden="true">&#8599;</i></a>\n')
+        if it.get("code"):
+            out.append(f'          <button class="lcopy" type="button" data-copy="{esc(it["code"])}" '
+                       f'aria-label="추천 코드 {esc(it["code"])} 복사"><code>{esc(it["code"])}</code>'
+                       f'<span class="lct">복사</span></button>\n')
+        out.append('        </div>\n      </li>\n')
+    out.append(f'    </ul>\n    <p class="ldisc">{esc(LIFE_DISC)}</p>\n  </div>\n</section>\n\n')
+    return "".join(out)
+
+
 def build():
     src = INDEX.read_text(encoding="utf-8")
     m = re.search(r'\n<script type="application/json" id="d">(\[.*?)</script>', src, re.S)
@@ -654,15 +788,17 @@ def build():
 <section class="hero">
   <div class="hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">잠들기 전 구경하는 알짜 온라인 시장</p>
+      <p class="eyebrow">오늘의 살림 &middot; 생활 큐레이션</p>
       <h1>불 끄기 전, 하나씩 골라 둔 것들</h1>
       <p class="stand">저녁 설거지를 마치고 애들을 재운 뒤, 불을 끄기 전에 휴대폰으로 하나씩 담아 둔
-        물건 {len(data)}가지입니다. 필요한 것만 골라 보세요.</p>
+        물건 {len(data)}가지입니다. 사는 것 말고도 새는 돈까지, 오늘 필요한 것만 골라 보세요.</p>
       <div class="hero-meta">
         <span>{len(SECTIONS)}개 장</span><span class="d"></span>
         <span>물건 <b data-count>{len(data)}</b>가지</span><span class="d"></span>
         <span>2026년 12월</span>
       </div>
+      <p class="hero-life"><a href="#s-life"><span>구독료&middot;사무실&middot;차&middot;매장</span>
+        오늘 챙길 생활 혜택 4가지 <i aria-hidden="true">&#8594;</i></a></p>
       <p class="disc">일기는 꾸며 쓴 이야기예요. 사진은 판매 중인 상품 사진이에요.</p>
     </div>
     <div class="hero-media">
@@ -694,6 +830,9 @@ def build():
         for i, p in enumerate(reels, 1):
             out.append(reel_card_html(p, i, labels.get(p["s"], p.get("st", ""))))
         out.append("  </ul>\n</section>\n\n")
+
+    # 생활 큐레이션 — 사는 것 말고 새는 돈. 아래 차례·장·상품 구성은 그대로 둔다.
+    out.append(life_section())
 
     out.append("""<section class="toc" aria-labelledby="toc-h">
   <h2 id="toc-h">차례</h2>
@@ -875,6 +1014,8 @@ def build():
   function apply(anchor){
     var band = $('s-reels');
     if(band) band.hidden = !!(q || cat !== 'all');
+    var life = $('s-life');
+    if(life) life.hidden = !!(q || cat !== 'all');
     var terms = q.toLowerCase().replace(/\s+/g, ' ').trim().split(' ').filter(Boolean);
     var total = 0;
     chapters.forEach(function(sec){
@@ -1005,6 +1146,30 @@ def build():
   window.addEventListener('hashchange', function(){ nav++; route(); });
   $('bk').onclick = back;
   document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !dv.hidden) back(); });
+
+  /* ---------- 생활 큐레이션 추천 코드 복사 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.lcopy'), function(b){
+    b.addEventListener('click', function(){
+      var code = b.getAttribute('data-copy') || '';
+      var lab = b.querySelector('.lct');
+      function done(){
+        if(!lab || lab.dataset.on) return;
+        lab.dataset.on = '1'; lab.textContent = '복사됨';
+        setTimeout(function(){ delete lab.dataset.on; lab.textContent = '복사'; }, 1600);
+      }
+      function fallback(){
+        var t = document.createElement('textarea');
+        t.value = code; t.setAttribute('readonly', '');
+        t.style.position = 'fixed'; t.style.top = '-9999px';
+        document.body.appendChild(t); t.select();
+        try { document.execCommand('copy'); done(); } catch(e){}
+        document.body.removeChild(t);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(code).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
 
   /* 머리말 개수는 데이터에서 */
   Array.prototype.forEach.call(document.querySelectorAll('[data-count]'), function(n){
