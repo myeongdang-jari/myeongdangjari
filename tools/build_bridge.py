@@ -31,7 +31,8 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 INDEX = ROOT / "index.html"
 
-FTC = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+FTC = ("이 페이지의 쿠팡 상품 링크는 쿠팡 파트너스 활동의 일환으로, "
+       "이에 따른 일정액의 수수료를 제공받습니다.")
 
 # 장(章) 메타데이터. 순서가 화면 순서다.
 SECTIONS = [
@@ -164,27 +165,60 @@ LIFE_ITEMS = [
         "no": "01", "tag": "구독", "name": "피클플러스",
         "desc": "OTT·음악 구독을 여럿이 나눠 쓰는 공동구매 서비스입니다. 매달 나가는 구독료를 줄이는 쪽.",
         "benefit": "추천 코드를 넣으면 첫 구독 혜택이 붙습니다",
-        "code": "VMIS9ZN9",
+        # 공식 사이트는 2026-12-01 https://pickle.plus 200 확인. 레페리오는 코드만 발급해
+        # 별도 추적 링크가 없으므로 공식 주소 + 코드로 안내한다.
+        "url": "https://pickle.plus", "cta": "피클플러스 바로가기", "code": "VMIS9ZN9",
+        "img": "img/life/life-pickleplus.jpg",
     },
     {
         "no": "02", "tag": "사무실", "name": "패스트파이브",
         "desc": "자리가 필요한 날 쓰는 공유오피스. 계약 전에 지점을 둘러보는 무료 투어부터 해 볼 수 있습니다.",
         "benefit": "공유오피스 무료 투어 신청",
         "url": "https://referio.puzl.co.kr/go/2dAXMD", "cta": "투어 신청하기",
+        "img": "img/life/life-fastfive.jpg",
     },
     {
         "no": "03", "tag": "차", "name": "타운카",
         "desc": "안 타는 날의 내 차를 이웃에게 빌려주는 이웃 간 차량공유 서비스입니다.",
         "benefit": "차주로 등록하면 15만원 상당 혜택",
         "url": "https://referio.puzl.co.kr/go/i3VtfQ", "cta": "차주로 등록하기", "code": "9WIE2EW3",
+        "img": "img/life/life-towncar.jpg",
     },
     {
         "no": "04", "tag": "매장", "name": "한화비전 키퍼",
         "desc": "매장에 다는 CCTV·보안. 사장님이라면 견적부터 무료 상담으로 받아 볼 수 있습니다.",
         "benefit": "매장 보안 무료 상담",
         "url": "https://referio.puzl.co.kr/go/3AUDPD", "cta": "무료 상담 신청하기",
+        "img": "img/life/life-hanwha.jpg",
     },
 ]
+
+# 첫 화면(탭 1)에 세우는 「요즘 잘 나가는」 쿠팡 링크 카드 4장.
+# 상품 정보(제목·사진·링크)는 아래 상품 데이터에서 그대로 가져오고, 여기에는 2026-12-01
+# 쿠팡 상품 페이지에서 직접 읽은 상품평 수와 ‘베스트순’ 상단 후기만 적는다. 지어낸 후기 금지.
+BEST_IDS = ["bm-toilet-paper", "bm-frozen-hotteok", "bm-water-heating-mat", "bm-pipe-heat-cable"]
+BEST_NOTES = {
+    "bm-toilet-paper": {
+        "reviews": "270,420",
+        "review": "“먼지 날림 적고 도톰해 온 가족이 쓰기 좋은 화장지”",
+        "point": "촉감 ‘정말 부드러워요’ 73%",
+    },
+    "bm-frozen-hotteok": {
+        "reviews": "14,035",
+        "review": "“꿀이 흐르는 쫀득한 꿀호떡”",
+        "point": "맛 ‘맛있어요’ 74%",
+    },
+    "bm-water-heating-mat": {
+        "reviews": "11,069",
+        "review": "“소음 적고 피부 간지러움 없어 대만족”",
+        "point": "온열 ‘후끈후끈해요’ 49%",
+    },
+    "bm-pipe-heat-cable": {
+        "reviews": "1,146",
+        "review": "“센서형 자동 작동, 동파 예방에 든든해요”",
+        "point": "1,000명 이상 만족",
+    },
+}
 LIFE_DISC = ("이 페이지의 추천 링크·코드를 통해 가입하거나 이용하면 일정 수수료를 제공받을 수 있습니다. "
              "혜택과 조건은 각 서비스 안내를 확인해 주세요.")
 
@@ -222,7 +256,7 @@ HEAD = """<!DOCTYPE html>
   --on-gold:#191B22;
   --serif:"Noto Serif KR","Nanum Myeongjo",AppleMyungjo,Batang,"Times New Roman",serif;
   --sans:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
-  --w:1180px; --pad:clamp(16px,4.6vw,32px); --hh:56px;
+  --w:1180px; --pad:clamp(16px,4.6vw,32px); --hh:56px; --tabh:44px;
   --ease:cubic-bezier(.2,.65,.25,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -260,6 +294,30 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .site .right b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
 .site .right .sep{width:1px;height:11px;background:var(--line-2);display:inline-block}
 @media(max-width:600px){.site .right .vol{display:none}.brand .bt{font-size:16.5px}}
+
+/* 탭 — 첫 화면은 히어로·릴스·혜택만. 102종 전체는 둘째 탭으로 접어 둔다 */
+.tabs{position:sticky;top:var(--hh);z-index:36;background:rgba(17,19,26,.95);
+  backdrop-filter:saturate(150%) blur(12px);-webkit-backdrop-filter:saturate(150%) blur(12px);
+  border-bottom:1px solid var(--line)}
+.tabs .tin{max-width:var(--w);margin:0 auto;padding:0 var(--pad);display:flex;align-items:stretch;gap:2px}
+.tab{position:relative;display:inline-flex;align-items:center;gap:7px;height:var(--tabh);padding:0 13px;
+  font-size:12.5px;font-weight:600;letter-spacing:-.01em;color:var(--sub);white-space:nowrap;
+  transition:color .15s}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected=true]{color:var(--ink)}
+.tab[aria-selected=true]::after{content:"";position:absolute;left:8px;right:8px;bottom:0;height:2px;
+  border-radius:2px;background:var(--forest)}
+.tab .tn{font-size:9.5px;font-weight:700;color:var(--forest-2);font-variant-numeric:tabular-nums;
+  padding:1px 6px;border-radius:99px;background:rgba(230,184,106,.12)}
+.pane[hidden]{display:none}
+.trust{font-size:12.5px;line-height:1.7;color:#C9C3B8;margin-top:9px;max-width:35em}
+.trust::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;
+  background:var(--forest-2);margin-right:7px;vertical-align:2px}
+@media(max-width:640px){
+  :root{--tabh:42px}
+  .tab{padding:0 10px;font-size:12px;gap:5px}
+  .trust{font-size:12px;line-height:1.65;margin-top:8px}
+}
 
 /* 히어로 (압축) */
 .hero{max-width:var(--w);margin:0 auto;padding:clamp(16px,2.1vw,26px) var(--pad) 0}
@@ -309,8 +367,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .hero-meta{display:none}
   .stand{font-size:12.8px;line-height:1.68}
   .hero-life{margin-top:9px}
-  .hero-life a{font-size:11px;padding:5px 11px 5px 9px;gap:6px}
-  .chapter{padding-top:18px}
+  .hero-life a{font-size:11px;padding:5px 11px 5px 9px;gap:6px}  .chapter{padding-top:18px}
   .chead{gap:10px;margin-bottom:13px}
   .diary{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
   .chapter + .chapter{padding-top:22px;margin-top:26px}
@@ -391,7 +448,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* 생활 큐레이션 — 밝은 크림 패널. 사는 것 말고 새는 돈을 줄이는 제휴 4가지 */
 .life{max-width:var(--w);margin:clamp(18px,2.4vw,28px) auto 0;padding:0 var(--pad);
-  scroll-margin-top:calc(var(--hh) + 14px)}
+  scroll-margin-top:calc(var(--hh) + var(--tabh) + 14px)}
 .life[hidden]{display:none}
 .life .lin{background:#F7F2E7;color:#241F17;border-radius:16px;
   padding:clamp(16px,2.2vw,24px) clamp(14px,2.2vw,24px) clamp(12px,1.8vw,16px);
@@ -407,6 +464,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   gap:clamp(8px,1.1vw,12px);margin-top:clamp(12px,1.7vw,16px)}
 .lc{display:flex;flex-direction:column;min-width:0;background:#FFFCF4;
   border:1px solid #E6DBC4;border-radius:12px;padding:12px 12px 11px}
+.lph{display:block;aspect-ratio:16/10;border-radius:9px;overflow:hidden;background:#E7DDC9;
+  margin:-2px 0 11px;border:1px solid rgba(36,31,23,.06)}
+.lph img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.lc:hover .lph img{transform:scale(1.035)}
 .lm{display:flex;align-items:center;gap:7px;font-size:9.5px;letter-spacing:.1em;color:#A9803C;
   font-weight:700;font-variant-numeric:tabular-nums}
 .lm .lt{padding:2px 7px;border-radius:99px;background:#F1E8D6;color:#7A6537;font-weight:600;letter-spacing:.04em}
@@ -439,6 +500,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .lsub{font-size:11.3px;line-height:1.6}
   .lgrid{gap:8px;margin-top:11px}
   .lc{padding:10px 10px 9px;border-radius:11px}
+  .lph{margin:-1px 0 8px;border-radius:8px}
   .lc h3{font-size:14.5px;margin-top:7px}
   .ld{font-size:11px}
   .lb{font-size:10px;margin-top:8px}
@@ -448,8 +510,78 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .ldisc{font-size:9.3px}
 }
 
+/* 요즘 잘 나가는 쿠팡 베스트 — 첫 화면에서 바로 상품 페이지로 나가는 링크 카드 4장 */
+.best{max-width:var(--w);margin:clamp(18px,2.6vw,30px) auto 0;padding:0 var(--pad);
+  scroll-margin-top:calc(var(--hh) + var(--tabh) + 14px)}
+.best[hidden]{display:none}
+.bhead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px 24px;
+  border-top:1px solid var(--line-2);padding-top:12px}
+.beyebrow{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:700;
+  letter-spacing:.16em;color:var(--forest-2)}
+.beyebrow::before{content:"";width:16px;height:1px;background:var(--line-2);flex:none}
+.bhead h2{font-family:var(--serif);font-weight:700;font-size:clamp(18px,2.2vw,25px);line-height:1.32;
+  letter-spacing:-.03em;color:var(--ink);margin-top:7px}
+.bsub{font-size:12px;line-height:1.65;color:var(--sub);max-width:26em;text-align:right;flex:none}
+.bgrid{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:clamp(8px,1.2vw,14px);margin-top:clamp(12px,1.7vw,16px)}
+.bc{min-width:0}
+.bca{display:flex;flex-direction:column;height:100%;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;overflow:hidden;
+  transition:transform .2s var(--ease),border-color .2s var(--ease),box-shadow .2s var(--ease)}
+.bca:hover{transform:translateY(-2px);border-color:#4A5468;box-shadow:0 16px 30px -20px rgba(0,0,0,.8)}
+.bimg{position:relative;display:block;aspect-ratio:16/11;background:var(--img-bg);overflow:hidden}
+.bimg img{width:100%;height:100%;object-fit:cover;transition:transform .45s var(--ease)}
+.bca:hover .bimg img{transform:scale(1.03)}
+.brank{position:absolute;left:8px;top:8px;padding:2px 7px;border-radius:99px;
+  background:rgba(17,19,26,.84);border:1px solid rgba(230,184,106,.35);color:var(--forest);
+  font-size:9.5px;font-weight:700;letter-spacing:.1em;font-variant-numeric:tabular-nums}
+.bbody{display:flex;flex-direction:column;flex:1;min-width:0;padding:10px 11px 11px}
+.bname{font-size:12.5px;font-weight:600;line-height:1.45;letter-spacing:-.015em;color:var(--ink);
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.brev{margin-top:6px;font-size:11px;line-height:1.55;color:#BEB8AC;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.brev b{color:var(--forest-2);font-weight:700;letter-spacing:.02em;margin-right:5px}
+.bmeta{display:flex;align-items:center;flex-wrap:wrap;gap:3px 7px;margin-top:7px;font-size:10px;
+  color:var(--sub);letter-spacing:.01em}
+.bmeta b{color:var(--body);font-weight:600;font-variant-numeric:tabular-nums}
+.bmeta .d{width:2px;height:2px;border-radius:50%;background:var(--line-2);flex:none}
+.bgo{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:6px;
+  margin-top:10px;padding-top:9px;border-top:1px solid var(--line);
+  font-size:11px;font-weight:600;color:var(--forest)}
+.bgo i{font-style:normal;font-size:10px;opacity:.8}
+.bnote{margin-top:10px;font-size:9.8px;line-height:1.6;color:var(--sub);letter-spacing:.01em}
+@media(max-width:900px){
+  .bhead{display:block}
+  .bsub{text-align:left;margin-top:6px;max-width:34em}
+}
+@media(max-width:640px){
+  .best{margin-top:16px}
+  .bhead{padding-top:10px}
+  .bhead h2{font-size:clamp(17px,4.9vw,20px);margin-top:6px}
+  .bsub{font-size:11.3px;line-height:1.6}
+  .bgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:11px}
+  .bimg{aspect-ratio:16/12}
+  .bbody{padding:8px 9px 9px}
+  .bname{font-size:11.8px}
+  .brev{font-size:10.3px;margin-top:5px}
+  .bmeta{font-size:9.5px;margin-top:6px}
+  .bgo{font-size:10.5px;padding-top:7px;margin-top:8px}
+  .bnote{font-size:9.2px}
+}
+
+/* 첫 화면 맨 아래 — 전체 상품 탭으로 넘기는 버튼 */
+.moreall{max-width:var(--w);margin:clamp(18px,2.4vw,26px) auto 0;padding:0 var(--pad)}
+.moreall button{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:52px;
+  border:1px solid var(--line-2);border-radius:12px;background:rgba(230,184,106,.06);
+  font-size:13.5px;font-weight:600;color:var(--ink);letter-spacing:-.01em;
+  transition:background .15s,border-color .15s}
+.moreall button:hover{background:rgba(230,184,106,.14);border-color:var(--forest)}
+.moreall .ar{font-style:normal;color:var(--forest);font-size:12px}
+.moreall small{display:block;margin-top:8px;text-align:center;font-size:10.5px;color:var(--sub)}
+@media(max-width:640px){.moreall button{height:46px;font-size:12.5px;border-radius:10px}.moreall small{font-size:9.6px}}
+
 /* 탐색 바 — 스크롤 시 뒤 글자가 비치지 않게 종이색으로 불투명하게 깐다(blur는 보조) */
-.tools{position:sticky;top:var(--hh);z-index:30;background:var(--paper);
+.tools{position:sticky;top:calc(var(--hh) + var(--tabh));z-index:30;background:var(--paper);
   backdrop-filter:saturate(150%) blur(8px);-webkit-backdrop-filter:saturate(150%) blur(8px);
   border-bottom:1px solid var(--line);margin-top:clamp(12px,1.7vw,18px);
   box-shadow:0 16px 20px -20px rgba(0,0,0,.75)}
@@ -483,7 +615,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* 장 */
 .chapters{max-width:var(--w);margin:0 auto;padding:0 var(--pad)}
-.chapter{padding:clamp(20px,2.6vw,30px) 0 0;scroll-margin-top:calc(var(--hh) + 106px)}
+.chapter{padding:clamp(20px,2.6vw,30px) 0 0;scroll-margin-top:calc(var(--hh) + var(--tabh) + 106px)}
 .chapter[hidden]{display:none}
 .chapter + .chapter{border-top:1px solid var(--line);margin-top:clamp(30px,4vw,48px);padding-top:clamp(26px,3.4vw,40px)}
 .chead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.84fr);
@@ -653,7 +785,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <div class="ftc">{ftc}</div>
 <header class="site">
   <div class="in">
-    <a class="brand" href="./"><span class="mk">{mark}</span><span class="bt">명당 밤도깨비 시장</span></a>
+    <a class="brand" href="./"><span class="mk">{mark}</span><span class="bt" data-day="명당 낮도깨비 시장" data-night="명당 밤도깨비 시장">명당 밤도깨비 시장</span></a>
     <div class="right">
       <span class="vol">2026년 12월 · {nsec}개 장</span>
       <span class="sep vol"></span>
@@ -722,12 +854,14 @@ def life_section():
         <p class="leyebrow">생활 큐레이션 &middot; 4</p>
         <h2 id="h-life">구독료부터 매장 보안까지, 오늘 챙길 네 가지</h2>
       </div>
-      <p class="lsub">장 보러 온 김에 하나씩. 사는 것 말고도 새는 돈을 줄이는 쪽으로 골랐습니다.</p>
+      <p class="lsub">리뷰와 조건을 직접 따져 보고 걸었습니다. 사는 것 말고 새는 돈을 줄이는 쪽으로 골랐으니 믿고 보셔도 괜찮아요.</p>
     </div>
     <ul class="lgrid">
 ''']
     for it in LIFE_ITEMS:
         out.append(f'      <li class="lc">\n')
+        if it.get("img"):
+            out.append(f'        <span class="lph"><img src="{esc(it["img"])}" alt="" width="1200" height="750" loading="lazy"></span>\n')
         out.append(f'        <p class="lm">{it["no"]}<span class="lt">{esc(it["tag"])}</span></p>\n')
         out.append(f'        <h3>{esc(it["name"])}</h3>\n')
         out.append(f'        <p class="ld">{esc(it["desc"])}</p>\n')
@@ -743,6 +877,43 @@ def life_section():
                        f'<span class="lct">복사</span></button>\n')
         out.append('        </div>\n      </li>\n')
     out.append(f'    </ul>\n    <p class="ldisc">{esc(LIFE_DISC)}</p>\n  </div>\n</section>\n\n')
+    return "".join(out)
+
+
+def best_section(data):
+    """탭 1에 서는 「요즘 잘 나가는」 4장. 상품 정보는 데이터에서, 상품평·후기는 실측 메모에서."""
+    by_id = {p["id"]: p for p in data}
+    out = ['''<section class="best" id="s-best" aria-labelledby="h-best">
+  <div class="bhead">
+    <div>
+      <p class="beyebrow">요즘 잘 나가는 &middot; 4</p>
+      <h2 id="h-best">상품평이 가장 많이 쌓인 네 가지</h2>
+    </div>
+    <p class="bsub">사진과 제목을 누르면 쿠팡 상품 페이지로 바로 갑니다. 상품평과 베스트 후기를 하나씩 읽고 골랐습니다.</p>
+  </div>
+  <ul class="bgrid">
+''']
+    for i, pid in enumerate(BEST_IDS, 1):
+        p = by_id.get(pid)
+        note = BEST_NOTES.get(pid)
+        if not p or not note:
+            continue
+        meta = f'<b>상품평 {esc(note["reviews"])}</b>'
+        if note.get("point"):
+            meta += f'<span class="d"></span><span>{esc(note["point"])}</span>'
+        out.append(f'''    <li class="bc">
+      <a class="bca" href="{esc(p["link"])}" target="_blank" rel="noopener noreferrer sponsored">
+        <span class="bimg"><img src="{esc(p["imgs"][0])}" alt="" width="492" height="492" loading="lazy"><span class="brank">{i:02d}</span></span>
+        <span class="bbody">
+          <span class="bname">{esc(p["title"])}</span>
+          <span class="brev"><b>베스트 후기</b>{esc(note["review"])}</span>
+          <span class="bmeta">{meta}</span>
+          <span class="bgo">쿠팡에서 보기 <i aria-hidden="true">&#8599;</i></span>
+        </span>
+      </a>
+    </li>
+''')
+    out.append('  </ul>\n  <p class="bnote">상품평 수는 2026-12-01 쿠팡 상품 페이지에서 확인한 값이고, 후기는 그 페이지의 ‘베스트순’ 상단 후기를 짧게 줄인 것입니다.</p>\n</section>\n\n')
     return "".join(out)
 
 
@@ -782,16 +953,28 @@ def build():
             .replace("{count}", str(len(data))))
     out = [head]
 
+    # 탭 — 첫 화면(릴스·혜택)과 전체 상품(102종)을 나눈다. 아래 JS가 해시검색·해시 이동에 따라
+    # 둘째 탭을 알아서 열어 주므로, 기존 #s-… 링크와 검색동작은 그대로 살아 있다.
+    out.append(f"""<nav class="tabs" aria-label="화면 고르기">
+  <div class="tin" role="tablist">
+    <button class="tab" id="tab-a" type="button" role="tab" aria-selected="true" aria-controls="pane-a">오늘의 릴스 · 혜택</button>
+    <button class="tab" id="tab-b" type="button" role="tab" aria-selected="false" aria-controls="pane-b">전체 상품 <span class="tn">{len(data)}</span></button>
+  </div>
+</nav>
+<main id="main">
+<div class="pane" id="pane-a" role="tabpanel" aria-labelledby="tab-a" tabindex="-1">
+""")
+
     # 히어로 — 텍스트 + 대표 사진 1장(모바일은 3장 한 줄)
     a, b, c = HERO_IMAGES
-    out.append(f"""<main id="main">
-<section class="hero">
+    out.append(f"""<section class="hero">
   <div class="hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">오늘의 살림 &middot; 생활 큐레이션</p>
-      <h1>불 끄기 전, 하나씩 골라 둔 것들</h1>
+      <p class="eyebrow" data-day="오늘 하루, 믿고 골라 담는 살림 &middot; 생활 큐레이션" data-night="잠들기 전, 믿고 둘러보는 살림 &middot; 생활 큐레이션">잠들기 전, 믿고 둘러보는 살림 &middot; 생활 큐레이션</p>
+      <h1 data-day="해 뜨면 하나씩, 골라 두는 것들" data-night="불 끄기 전, 하나씩 골라 둔 것들">불 끄기 전, 하나씩 골라 둔 것들</h1>
       <p class="stand">저녁 설거지를 마치고 애들을 재운 뒤, 불을 끄기 전에 휴대폰으로 하나씩 담아 둔
         물건 {len(data)}가지입니다. 사는 것 말고도 새는 돈까지, 오늘 필요한 것만 골라 보세요.</p>
+      <p class="trust">리뷰와 조건을 직접 따져 보고, 실제로 쓸 만한 것만 골라 걸었습니다. 믿고 둘러보셔도 괜찮아요.</p>
       <div class="hero-meta">
         <span>{len(SECTIONS)}개 장</span><span class="d"></span>
         <span>물건 <b data-count>{len(data)}</b>가지</span><span class="d"></span>
@@ -833,6 +1016,20 @@ def build():
 
     # 생활 큐레이션 — 사는 것 말고 새는 돈. 아래 차례·장·상품 구성은 그대로 둔다.
     out.append(life_section())
+
+    # 요즘 잘 나가는 쿠팡 베스트 4장 — 첫 화면에서 바로 상품 페이지로 나가는 길
+    out.append(best_section(data))
+
+    # 첫 화면 맨 아래 — 전체 상품 탭으로 넘기는 버튼 하나
+    out.append(f"""<div class="moreall">
+  <button type="button" id="goall">전체 상품 {len(data)}종 구경하기 <i class="ar" aria-hidden="true">&#8594;</i></button>
+  <small>{len(SECTIONS)}개 장에 걸친 {len(data)}가지를 장면별로 모아 두었습니다.</small>
+</div>
+</div>
+<!-- /pane-a -->
+
+<div class="pane" id="pane-b" role="tabpanel" aria-labelledby="tab-b" tabindex="-1" hidden>
+""")
 
     out.append("""<section class="toc" aria-labelledby="toc-h">
   <h2 id="toc-h">차례</h2>
@@ -899,14 +1096,16 @@ def build():
     <button type="button" id="reset">전체 보기</button>
   </div>
 </div>
+</div>
+<!-- /pane-b -->
 </main>
 """)
 
     out.append(f"""<footer class="foot">
   <div class="in">
     <div>
-      <span class="fb"><span class="mk">{MARK}</span>명당 밤도깨비 시장</span>
-      <p>{FTC}<br>가격과 배송 조건은 판매처에서 바뀔 수 있어요.</p>
+      <span class="fb"><span class="mk">{MARK}</span><span data-day="명당 낮도깨비 시장" data-night="명당 밤도깨비 시장">명당 밤도깨비 시장</span></span>
+      <p>{FTC}<br>{LIFE_DISC}<br>가격과 배송 조건은 판매처에서 바뀔 수 있어요.</p>
     </div>
     <div class="sig">잠들기 전 구경하는 알짜 온라인 시장<br>VOL. 11 &middot; 2026</div>
   </div>
@@ -919,7 +1118,7 @@ def build():
         <svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
-      <span class="lb">명당 밤도깨비 시장 &middot; <b id="dno"></b></span>
+      <span class="lb"><span data-day="명당 낮도깨비 시장" data-night="명당 밤도깨비 시장">명당 밤도깨비 시장</span> &middot; <b id="dno"></b></span>
     </div>
     <div class="dbody">
       <div class="reelbox" id="dw" hidden>
@@ -954,11 +1153,56 @@ def build():
     out.append("""  var M = {}, I = {};
   D.forEach(function(p, i){ M[p.id] = p; I[p.id] = i + 1; });
 
+  /* ---------- 낮도깨비 / 밤도깨비 — 한국 시간으로 06~19는 낮, 20~05는 밤 ---------- */
+  var hourKST = (new Date().getUTCHours() + 9) % 24;
+  var isNight = (hourKST >= 20 || hourKST < 6);
+  var brandName = isNight ? '명당 밤도깨비 시장' : '명당 낮도깨비 시장';
+  Array.prototype.forEach.call(document.querySelectorAll('[data-day][data-night]'), function(n){
+    var t = n.getAttribute(isNight ? 'data-night' : 'data-day');
+    if(t) n.textContent = t;
+  });
+  document.title = brandName + (isNight ? ' — 잠들기 전, 믿고 둘러보는 살림' : ' — 오늘 하루, 믿고 골라 담는 살림');
+
   function $(id){ return document.getElementById(id); }
   function el(tag, cls, txt){ var n = document.createElement(tag); if(cls) n.className = cls; if(txt != null) n.textContent = txt; return n; }
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
     return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
   function pad(n){ return (n < 10 ? '0' : '') + n; }
+
+  /* ---------- 탭 — 첫 화면(릴스·혜택) ↔ 전체 상품 ---------- */
+  var tabA = $('tab-a'), tabB = $('tab-b'), paneA = $('pane-a'), paneB = $('pane-b');
+  function barH(){
+    var s = document.querySelector('.site'), t = document.querySelector('.tabs');
+    return (s ? s.offsetHeight : 0) + (t ? t.offsetHeight : 0);
+  }
+  function toTab(which, quiet){
+    var isB = which === 'b';
+    tabA.setAttribute('aria-selected', String(!isB));
+    tabB.setAttribute('aria-selected', String(isB));
+    paneA.hidden = isB;
+    paneB.hidden = !isB;
+    if(!quiet){
+      var y = isB ? (paneB.getBoundingClientRect().top + window.scrollY - barH() - 8) : 0;
+      window.scrollTo({top: Math.max(0, y), behavior: 'smooth'});
+    }
+  }
+  tabA.addEventListener('click', function(){ toTab('a'); });
+  tabB.addEventListener('click', function(){ toTab('b'); });
+  var goAll = $('goall');
+  if(goAll) goAll.addEventListener('click', function(){ toTab('b'); });
+
+  /* 해시(#s-…)로 들어오면 그 장이 있는 탭을 먼저 연다 — 생황·릴스·베스트는 1번, 나머지 장은 2번 */
+  function tabForHash(h){
+    if(!h || h.indexOf('#s-') !== 0) return null;
+    return (h === '#s-reels' || h === '#s-life' || h === '#s-best') ? 'a' : 'b';
+  }
+  function revealHash(){
+    var h = location.hash, want = tabForHash(h);
+    if(!h || !want) return;
+    if(paneA.hidden || paneB.hidden) toTab(want, true);
+    var el = document.getElementById(h.slice(1));
+    if(el && !el.hidden) el.scrollIntoView({block: 'start'});
+  }
 
   /* ---------- 카드 만들기 (JSON에만 있고 화면에 없는 상품 보충) ---------- */
   function makeCard(p){
@@ -1043,6 +1287,7 @@ def build():
       else chapters.forEach(function(sec){ if(!target && !sec.hidden) target = sec; });
       if(target){
         var bar = (document.querySelector('.site').offsetHeight || 0) +
+                  (document.querySelector('.tabs').offsetHeight || 0) +
                   (document.querySelector('.tools').offsetHeight || 0);
         var y = target.getBoundingClientRect().top + window.scrollY - bar - 14;
         if(Math.abs(window.scrollY - y) > 120) window.scrollTo({top: Math.max(0, y), behavior: 'smooth'});
@@ -1057,8 +1302,8 @@ def build():
   function reset(){ q = ''; input.value = ''; setCat('all'); }
 
   chips.forEach(function(c){ c.addEventListener('click', function(){ setCat(c.dataset.cat); }); });
-  input.addEventListener('input', function(e){ if(e.isComposing) return; q = input.value; apply(true); });
-  input.addEventListener('compositionend', function(){ q = input.value; apply(true); });
+  input.addEventListener('input', function(e){ if(e.isComposing) return; q = input.value; if(q) toTab('b', true); apply(true); });
+  input.addEventListener('compositionend', function(){ q = input.value; if(q) toTab('b', true); apply(true); });
   input.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ input.value = ''; q = ''; apply(); } });
   $('qc').addEventListener('click', function(){ input.value = ''; q = ''; input.focus(); apply(true); });
   $('reset').addEventListener('click', function(){ reset(); });
@@ -1143,7 +1388,7 @@ def build():
     if(nav) history.back();
     else { history.replaceState(null, '', location.pathname + location.search); route(); }
   }
-  window.addEventListener('hashchange', function(){ nav++; route(); });
+  window.addEventListener('hashchange', function(){ nav++; route(); revealHash(); });
   $('bk').onclick = back;
   document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !dv.hidden) back(); });
 
@@ -1176,7 +1421,9 @@ def build():
     n.textContent = D.length;
   });
   apply();
+  if(tabForHash(location.hash) === 'b') toTab('b', true);
   route();
+  if(location.hash) revealHash();
 })();
 </script>
 """)
