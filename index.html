@@ -902,10 +902,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <section class="best" id="s-best" aria-labelledby="h-best">
   <div class="bhead">
     <div>
-      <p class="beyebrow">요즘 잘 나가는 &middot; 4</p>
-      <h2 id="h-best">상품평이 가장 많이 쌓인 네 가지</h2>
+      <p class="beyebrow">오늘의 횡재칸 &middot; 4</p>
+      <h2 id="h-best">먼저 집는 사람이 임자, 리뷰 검증 베스트 4</h2>
     </div>
-    <p class="bsub">사진과 제목을 누르면 쿠팡 상품 페이지로 바로 갑니다. 상품평과 베스트 후기를 하나씩 읽고 골랐습니다.</p>
+    <p class="bsub">상품평이 가장 많이 쌓인 네 가지입니다. 리뷰와 조건을 직접 따져 보고 골랐으니 믿고 집어 드세요.</p>
   </div>
   <ul class="bgrid">
     <li class="bc">
@@ -2174,7 +2174,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     if(!h || !want) return;
     if(paneA.hidden || paneB.hidden) toTab(want, true);
     var el = document.getElementById(h.slice(1));
-    if(el && !el.hidden) el.scrollIntoView({block: 'start'});
+    if(!el) return;
+    var jump = function(){ if(!el.hidden) el.scrollIntoView({block: 'start'}); };
+    requestAnimationFrame(function(){ requestAnimationFrame(jump); });
+    setTimeout(jump, 320);
   }
 
   /* ---------- 카드 만들기 (JSON에만 있고 화면에 없는 상품 보충) ---------- */
