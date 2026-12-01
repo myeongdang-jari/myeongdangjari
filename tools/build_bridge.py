@@ -123,7 +123,25 @@ SECTIONS = [
                  "물건도 있고, 이번에 새로 찾은 행주·칫솔·양말처럼 매일 손이 가는 것들도 있어. 비싼 것 말고, 사 두면 오래 "
                  "쓰는 것부터.",
     },
+    {
+        "slug": "gift-xmas",
+        "no": "10",
+        "label": "크리스마스 선물",
+        "eyebrow": "10화 · 선물 고르는 밤",
+        "title": "누구에게, 무엇을 줄까",
+        "diary": "12월이 되면 애들보다 내가 먼저 선물 목록을 만져. 고등학생 조카, 대학생 사촌, 회사 다니는 동서, "
+                 "올해 쉰 살이 된 언니까지. 한 사람씩 떠올리다 보니 나이와 성별로 묶어 두면 훨씬 빨라지더라. "
+                 "만 원짜리 작은 것부터 십만 원대까지, 선물로 건넸을 때 부담 없고 받는 사람이 바로 쓸 만한 것들로 "
+                 "열 가지를 골라 봤어. 가격보다 중요한 건 그 사람이 요즘 어디에 시간을 쓰는지야.",
+    },
 ]
+
+# 휴대폰에서 쿠팡 앱으로 넘어갈 때, 앱이 '고객님을 위한 상품' 목록을 먼저 보여 주는 경우가 있다.
+# 쿠팡 파트너스 링크는 앱 딥링크(coupang://mlp → mlsdp, redirect=landing)로 열리며 이 화면은
+# 링크 발급 쪽에서 바꿀 수 있는 옵션이 없다(2026-12-01 파트너스 콘솔·단축 URL 실측).
+# 그래서 모바일에서만 짧은 안내를 띄워 한 번 더 눌러야 하는 단계를 미리 알려 준다.
+MOBILE_TIP = ("휴대폰에서는 쿠팡 앱이 열리며 '고객님을 위한 상품' 목록이 먼저 보일 수 있어요. "
+              "그때 <b>'선택한 상품'</b> 표시가 붙은 카드를 한 번 더 눌러 주세요.")
 
 HERO_IMAGES = ["fleece-blanket.jpg", "music-box.jpg", "hoppang.jpg"]
 IMG_BASE = "https://myeongdang-jari.github.io/myeongdangjari/img/products/"
@@ -322,6 +340,13 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .tab .tn{font-size:9.5px;font-weight:700;color:var(--gold);font-variant-numeric:tabular-nums;
   padding:1px 6px;border-radius:99px;background:rgba(184,134,47,.12)}
 .pane[hidden]{display:none}
+/* 모바일에서만 보이는 쿠팡 앱 안내 */
+.mtip{display:none}
+@media(max-width:640px){
+  .mtip{display:block;margin:0;padding:9px var(--pad);font-size:11.5px;line-height:1.6;color:#5A5446;
+    background:#FFF9EC;border-bottom:1px solid #E8E1D3;word-break:keep-all}
+  .mtip b{color:#1E1E1C;font-weight:700}
+}
 .trust{font-size:12.5px;line-height:1.7;color:#55524A;margin-top:9px;max-width:35em}
 .trust::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;
   background:var(--gold-2);margin-right:7px;vertical-align:2px}
@@ -1058,6 +1083,7 @@ def build():
     <button class="tab" id="tab-b" type="button" role="tab" aria-selected="false" aria-controls="pane-b">전체 상품 <span class="tn">{len(data)}</span></button>
   </div>
 </nav>
+<p class="mtip">{MOBILE_TIP}</p>
 <main id="main">
 <div class="pane" id="pane-a" role="tabpanel" aria-labelledby="tab-a" tabindex="-1">
 """)
