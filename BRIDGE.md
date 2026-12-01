@@ -101,7 +101,7 @@
 2026-12-01 대표님 지시로 구글·네이버 검색에 잡히도록 기본 세팅을 넣었습니다.
 
 - `robots.txt` — 전체 허용(`User-agent: *` + `Allow: /`)에 네이버 Yeti · 구글 Googlebot/Googlebot-Image · 다음 Daumoa · 빙 bingbot 을 명시하고 `Sitemap: https://myeongdang-jari.github.io/myeongdangjari/sitemap.xml` 을 걸었습니다.
-- `sitemap.xml` — 홈 URL 하나(`lastmod` 2026-12-01 · `changefreq` daily · `priority` 1.0)와 OG 이미지 1장(image 확장). 페이지가 하나뿐인 구조라 `#s-…` 장 해시는 넣지 않았습니다(같은 문서의 앵커입니다).
+- `sitemap.xml` — 홈 URL 하나(`lastmod` 2026-12-01 · `changefreq` daily · `priority` 1.0). 처음엔 이미지 확장(image:image)을 넣었는데 구글 Search Console에서 읽기 상태가 잡히지 않아, 실패 원인을 줄이려고 기본 urlset 하나로 단순화했습니다. 페이지가 하나뿐인 구조라 `#s-…` 장 해시는 넣지 않았습니다(같은 문서의 앵커입니다).
 - `<head>` — `canonical` · `og:url` · `og:type/site_name/locale` · `og:image:width/height/alt` · `twitter:card(summary_large_image)` · `keywords` · `robots(index,follow,max-image-preview:large)` · 파비콘/애플터치아이콘 · JSON-LD(`WebSite` + `Organization 명당자리`)를 **`tools/build_bridge.py` 의 `HEAD`** 에서 만듭니다. 주소는 `SITE`, OG 이미지는 `OG_IMAGE` 상수 하나만 고치면 전체가 함께 바뀝니다. 검색 설명(`<meta name="description">`)은 `index.html` 에 있는 값을 빌드가 그대로 읽어 가므로 빌드 전에 `index.html` 쪽 문구를 고치세요.
 - OG 카드 `assets/brand/og-dokkaebi-1200x630.jpg` 는 `scratch/make_og_bridge.py`(PIL)로 크림 종이 배경 + 3D 산타 도깨비로 만들었습니다. 문구를 바꿀 때는 이 스크립트를 고쳐 다시 뽑으면 됩니다.
 - 소유 확인 — 구글 Search Console `grutree.ri@gmail.com` 계정에 「https://myeongdang-jari.github.io/myeongdangjari/」 URL 접두어 속성을 만들고, `GOOGLE_SITE_VERIFICATION` 메타태그와 레포 루트 `google23d46fab98d02e38.html` 로 확인합니다. **이 메타태그와 파일을 지우면 소유 확인이 풀립니다.**
