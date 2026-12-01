@@ -127,6 +127,7 @@ SECTIONS = [
 
 HERO_IMAGES = ["fleece-blanket.jpg", "music-box.jpg", "hoppang.jpg"]
 IMG_BASE = "https://myeongdang-jari.github.io/myeongdangjari/img/products/"
+BRAND_BASE = "https://myeongdang-jari.github.io/myeongdangjari/assets/brand/"
 
 # 릴스 띠에 세울 상품 순서(왼쪽부터). 여기 없는 video 상품은 데이터 순서대로 뒤에 붙는다.
 REEL_ORDER = [
@@ -228,60 +229,15 @@ MARK = ('<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden
         '<path d="M10 2.1v15.8M2.1 10h15.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>'
         '</svg>')
 
-# 히어로 «뚝딱 도깨비» — 인라인 SVG. 왼팔·머리·몸통은 .dk-f가 둥실 뜨고, 오른팔+방망이는
-# .dk-arm이 어깨(88,101)를 축으로 뚝딱 휘두른다. 방망이 끝에서 반짝이·눈꽃·선물이 톡 터진다.
-# 12월이라 산타 모자(.dk-hat)를 살짝 씌웠다. 움직임은 CSS @keyframes(build_bridge.py 상단 스타일),
-# prefers-reduced-motion에서는 전부 멈춘다.
-DOKKAEBI = ('<svg class="dk" viewBox="14 2 148 148" role="presentation" aria-hidden="true">'
-  '<ellipse class="dk-sh" cx="64" cy="137" rx="26" ry="4.6" fill="#8B6B33" opacity=".16"/>'
-  '<g class="dk-f">'
-  '<path d="M42 90h36c6 0 10 4 10 10v14c0 8-7 15-15 15H47c-8 0-15-7-15-15V100c0-6 4-10 10-10z" '
-  'fill="#F2D6AC" stroke="#7A5230" stroke-width="2.4" stroke-linejoin="round"/>'
-  '<ellipse cx="61" cy="111" rx="15" ry="12" fill="#FBEBD2" stroke="#E9D2B0" stroke-width="1.4"/>'
-  '<ellipse cx="49" cy="130" rx="10" ry="5.4" fill="#CB9B60" stroke="#7A5230" stroke-width="2"/>'
-  '<ellipse cx="75" cy="130" rx="10" ry="5.4" fill="#CB9B60" stroke="#7A5230" stroke-width="2"/>'
-  '<path d="M38 100c-6 2-10 6-11 10" fill="none" stroke="#7A5230" stroke-width="2.6" stroke-linecap="round"/>'
-  '<circle cx="26.5" cy="113" r="5.2" fill="#F2D6AC" stroke="#7A5230" stroke-width="2.2"/>'
-  '<path d="M42 41C37 33 33 24 35 18c1-3 3-4 5-1 3 4 5 12 5 21z" fill="#DCB27A" stroke="#6E4A28" stroke-width="2.2" stroke-linejoin="round"/>'
-  '<path d="M78 38c0-9 2-17 5-21 2-3 4-2 5 1 2 6-2 15-7 23z" fill="#DCB27A" stroke="#6E4A28" stroke-width="2.2" stroke-linejoin="round"/>'
-  '<ellipse cx="60" cy="63" rx="33" ry="30.5" fill="#F6DDB6" stroke="#7A5230" stroke-width="2.4"/>'
-  '<path d="M44.5 50.5c3-2.2 7-2.2 9.5-.4" fill="none" stroke="#6B4A2B" stroke-width="2.4" stroke-linecap="round"/>'
-  '<path d="M66 50.1c2.5-1.8 6.5-1.8 9.5.4" fill="none" stroke="#6B4A2B" stroke-width="2.4" stroke-linecap="round"/>'
-  '<ellipse cx="49" cy="59.5" rx="4.2" ry="5.1" fill="#2E2118"/>'
-  '<ellipse cx="71" cy="59.5" rx="4.2" ry="5.1" fill="#2E2118"/>'
-  '<circle cx="50.4" cy="57.8" r="1.5" fill="#FFFDF7"/>'
-  '<circle cx="72.4" cy="57.8" r="1.5" fill="#FFFDF7"/>'
-  '<ellipse cx="37.5" cy="71" rx="6.4" ry="4.2" fill="#EF9E86" opacity=".55"/>'
-  '<ellipse cx="82.5" cy="71" rx="6.4" ry="4.2" fill="#EF9E86" opacity=".55"/>'
-  '<path d="M57.6 66.4h4.8c1 0 1.6.7 1.6 1.5 0 1.3-1.6 2.3-4 2.3s-4-1-4-2.3c0-.8.6-1.5 1.6-1.5z" fill="#E9BE8D"/>'
-  '<path d="M50.5 76.5c2.5 5.5 8 8.6 13 8.6s10.5-3.1 13-8.6c-4 2.2-8.3 3.2-13 3.2s-9-1-13-3.2z" fill="#7E3B33"/>'
-  '<path d="M53.6 77.8l2.9.4-1.4 3.6z" fill="#FFFDF7"/>'
-  '<g class="dk-hat" transform="translate(63 35) rotate(-10)">'
-  '<path d="M-21 1C-18-13-8-24 5-25c5 0 7 4 5 8-8 3-19 11-31 18z" fill="#B8402F" stroke="#8E2F23" stroke-width="1.8" stroke-linejoin="round"/>'
-  '<circle cx="7.5" cy="-23" r="5.6" fill="#FFFDF7" stroke="#E4DACB" stroke-width="1.3"/>'
-  '<rect x="-20" y="-3.4" width="41" height="8.6" rx="4.3" fill="#FFFDF7" stroke="#E4DACB" stroke-width="1.3"/>'
-  '</g>'
-  '<g class="dk-arm">'
-  '<path d="M88 101c8 2 13 6 16 11" fill="none" stroke="#7A5230" stroke-width="2.6" stroke-linecap="round"/>'
-  '<circle cx="105" cy="113" r="6" fill="#F2D6AC" stroke="#7A5230" stroke-width="2.2"/>'
-  '<g transform="rotate(22 105 113)">'
-  '<rect x="100.5" y="62" width="9" height="54" rx="4.5" fill="#B07C46" stroke="#6E4A28" stroke-width="2.2"/>'
-  '<ellipse cx="105" cy="56" rx="9.6" ry="13" fill="#B07C46" stroke="#6E4A28" stroke-width="2.2"/>'
-  '<ellipse cx="101.6" cy="52" rx="3" ry="5" fill="#C7975F" opacity=".6"/>'
-  '<rect x="100.5" y="73" width="9" height="4.6" rx="2.3" fill="#D8A93F"/>'
-  '<rect x="100.5" y="97" width="9" height="4.6" rx="2.3" fill="#D8A93F"/>'
-  '</g>'
-  '<g transform="translate(131 21)"><g class="sp sp1">'
-  '<path d="M0-7.5 1.7-1.7 7.5 0 1.7 1.7 0 7.5-1.7 1.7-7.5 0-1.7-1.7Z" fill="#E0A93C"/></g></g>'
-  '<g transform="translate(143 35)"><g class="sp sp2" stroke="#8FB6C9" stroke-width="1.5" stroke-linecap="round">'
-  '<path d="M0-5.5V5.5M-4.8-2.8 4.8 2.8M-4.8 2.8 4.8-2.8"/></g></g>'
-  '<g transform="translate(150 62) scale(1.15)"><g class="sp sp4">'
-  '<rect x="-4.2" y="-3" width="8.4" height="7.4" rx="1.2" fill="#2C5A43"/>'
-  '<rect x="-5" y="-3.8" width="10" height="2.4" rx="1.2" fill="#B8402F"/>'
-  '<rect x="-0.8" y="-3" width="1.6" height="7.4" fill="#D8A93F"/></g></g>'
-  '</g>'
-  '</g>'
-  '</svg>')
+# 히어로 «뚝딱 도깨비» — 3D 산타 도깨비(assets/brand/dokkaebi-santa-3d.webp, 480×480 투명 WebP).
+# .dkimg가 둥실 뜨고(dkFloat), 방망이 끝에서 반짝이(.sp)가 톡 터지며, 말풍선(.dksay)이 "뚝딱!" 하고 뜬다.
+# 사진을 그대로 얹으면 크림 배경 사각형이 보이므로 배경을 투명하게 따서 배너 위에 세웠다.
+# 움직임은 CSS @keyframes(build_bridge.py 상단 스타일), prefers-reduced-motion에서는 전부 멈춘다.
+DOKKAEBI = ('<img class="dkimg" src="' + BRAND_BASE + 'dokkaebi-santa-3d.webp" '
+            'alt="" width="480" height="480" decoding="async" aria-hidden="true">'
+            '<span class="sp sp1" aria-hidden="true"></span>'
+            '<span class="sp sp2" aria-hidden="true"></span>'
+            '<span class="sp sp3" aria-hidden="true"></span>')
 
 HEAD = """<!DOCTYPE html>
 <html lang="ko">
@@ -867,8 +823,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   border:1px dashed #DCC79B;border-radius:15px;
   background:linear-gradient(102deg,#FFF9EC 0%,#FDF5E6 55%,#F9F0DC 100%)}
 .dkc{position:relative;flex:none;width:96px;height:96px}
-.dkc svg{display:block;width:100%;height:100%;overflow:visible}
-.dksay{position:absolute;right:-7px;top:-6px;padding:2px 8px 3px;border-radius:99px;
+.dkimg{display:block;width:100%;height:100%;object-fit:contain;transform-origin:50% 88%;
+  animation:dkFloat 3.4s ease-in-out infinite;filter:drop-shadow(0 2px 3px rgba(110,74,40,.16))}
+.dksay{position:absolute;right:-9px;top:0;padding:2px 8px 3px;border-radius:99px;
   background:#B8402F;color:#FFF6E8;font-size:10.5px;font-weight:800;letter-spacing:.02em;
   box-shadow:0 6px 12px -8px rgba(120,40,30,.75);
   transform-origin:50% 100%;animation:dkSay 2.6s ease-out infinite}
@@ -881,22 +838,19 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .dkbd{margin-top:2px;font-size:11.8px;line-height:1.62;color:#4E483C;letter-spacing:-.005em}
 .dkbd b{color:#1E1E1C;font-weight:700;font-variant-numeric:tabular-nums}
 .dkbd em{font-style:normal;font-weight:700;color:#A9382B}
-.dk-f{transform-box:fill-box;transform-origin:50% 88%;animation:dkFloat 3.4s ease-in-out infinite}
-.dk-arm{transform-box:view-box;transform-origin:88px 101px;
-  animation:dkSwing 2.6s cubic-bezier(.36,.06,.3,1) infinite}
-.dk-sh{transform-box:fill-box;transform-origin:50% 50%;animation:dkShadow 3.4s ease-in-out infinite}
-.sp{transform-box:fill-box;transform-origin:50% 50%;opacity:0;animation:dkSpark 2.6s ease-out infinite}
-.sp2{animation-delay:.07s}.sp3{animation-delay:.14s}.sp4{animation-delay:.2s}
+/* 방망이 끝에서 톡 터지는 반짝이 — 별 모양은 clip-path로 그린다 */
+.sp{position:absolute;left:6%;top:6%;width:13px;height:13px;background:#E8B44A;
+  clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);
+  opacity:0;pointer-events:none;animation:dkSpark 2.6s ease-out infinite}
+.sp2{left:29%;top:1%;width:9px;height:9px;background:#8FB6C9;animation-delay:.9s}
+.sp3{left:-1%;top:33%;width:9px;height:9px;animation-delay:1.8s}
 @keyframes dkFloat{0%,100%{transform:translateY(1.5px) rotate(-1.4deg)}
   50%{transform:translateY(-4.5px) rotate(1.4deg)}}
-@keyframes dkSwing{0%,38%{transform:rotate(-15deg)}48%{transform:rotate(23deg)}
-  56%{transform:rotate(11deg)}70%,100%{transform:rotate(-15deg)}}
 @keyframes dkSpark{0%,40%{opacity:0;transform:scale(.35)}47%{opacity:1;transform:scale(1.12)}
   60%{opacity:.85;transform:scale(.95)}76%,100%{opacity:0;transform:scale(.4)}}
 @keyframes dkSay{0%,34%{opacity:0;transform:scale(.72) translateY(3px)}
   44%{opacity:1;transform:scale(1.06) translateY(0)}50%{transform:scale(1)}
   70%{opacity:1}86%,100%{opacity:0;transform:scale(.94) translateY(-2px)}}
-@keyframes dkShadow{0%,100%{transform:scaleX(1);opacity:.16}50%{transform:scaleX(.9);opacity:.1}}
 @media(max-width:640px){
   .dkb{gap:8px;padding:6px 11px 6px 4px;border-radius:13px;margin-top:11px}
   .dkc{width:80px;height:80px}
@@ -906,7 +860,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 }
 @media(max-width:600px){.brand .bt{font-size:15.5px;letter-spacing:-.03em}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;transform:none!important}
-  .dk-f,.dk-arm,.dk-sh,.sp,.dksay{animation:none!important}
+  .dkimg,.sp,.dksay{animation:none!important}
   .dksay{opacity:1}.sp{opacity:.8}}
 </style>
 </head>
