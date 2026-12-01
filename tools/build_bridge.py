@@ -554,7 +554,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   <div class="in">
     <a class="brand" href="./"><span class="mk">{mark}</span><span class="bt">명당 밤도깨비 시장</span></a>
     <div class="right">
-      <span class="vol">2026년 11월 · {nsec}개 장</span>
+      <span class="vol">2026년 12월 · {nsec}개 장</span>
       <span class="sep vol"></span>
       <span>이번 호 <b data-count>{count}</b>가지</span>
     </div>
@@ -661,7 +661,7 @@ def build():
       <div class="hero-meta">
         <span>{len(SECTIONS)}개 장</span><span class="d"></span>
         <span>물건 <b data-count>{len(data)}</b>가지</span><span class="d"></span>
-        <span>2026년 11월</span>
+        <span>2026년 12월</span>
       </div>
       <p class="disc">일기는 꾸며 쓴 이야기예요. 사진은 판매 중인 상품 사진이에요.</p>
     </div>
