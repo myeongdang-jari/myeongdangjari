@@ -3967,6 +3967,18 @@ body { font-family:var(--sans); letter-spacing:-.012em; }
           });
         return;
       }
+      /* '쿠팡에서 보기' 링크는 가로채지 않는다 — 시트를 거치지 않고 곧장 쿠팡으로 보낸다. */
+      if (a && (closest(a, '.buy') || closest(a, '.bca'))) {
+        p = byLink[a.getAttribute('href')];
+        if (p)
+          track('click_outbound', {
+            item_id: p.id,
+            item_name: p.title,
+            destination: 'coupang',
+            sheet_step: 'direct'
+          });
+        return;
+      }
       if (kind || busy) return;
       item = closest(node, '.rl,.bca,.card[data-id],[data-dk-preview]');
       if (!item) return;
