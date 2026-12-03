@@ -254,7 +254,7 @@ BEST_NOTES = {
         "point": "1,000명 이상 만족",
     },
 }
-LIFE_DISC = ("이 페이지의 추천 링크·코드를 통해 가입하거나 이용하면 일정 수수료를 제공받을 수 있습니다. "
+LIFE_DISC = ("이 페이지의 추천 링크·코드를 통해 가입하거나 이용하면 일정 수수료를 제공받습니다. "
              "혜택과 조건은 각 서비스 안내를 확인해 주세요.")
 
 # 창틀 네 칸 모티프 — 헤더·푸터 로고 심볼
@@ -567,7 +567,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .lcopy:hover{background:#3C7658}
 .lcopy code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;letter-spacing:.08em}
 .lcopy .lct{padding:3px 7px;border-radius:6px;background:rgba(251,246,234,.14);font-size:9.5px}
-.ldisc{margin-top:10px;font-size:9.8px;line-height:1.6;color:#8A7F6B;letter-spacing:.01em}
+.ldisc{margin:0 0 13px;font-size:10px;line-height:1.6;color:#6F6553;letter-spacing:.01em}
 @media(max-width:900px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.lhead{display:block}.lsub{text-align:left;margin-top:6px;max-width:34em}}
 @media(max-width:640px){
@@ -584,7 +584,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .lact{padding-top:9px}
   .lgo,.lcopy{height:32px;font-size:11px}
   .lcopy code{font-size:10.5px}
-  .ldisc{font-size:9.3px}
+  .ldisc{font-size:9.6px;margin-bottom:11px}
 }
 
 /* 요즘 잘 나가는 쿠팡 베스트 — 첫 화면에서 바로 상품 페이지로 나가는 링크 카드 4장 */
@@ -993,7 +993,7 @@ def reel_card_html(p, idx, label):
 
 def life_section():
     """히어로·릴스 띠 아래에 서는 「생활 큐레이션」 크림 패널. 상품 데이터·장 구성과 무관하게 그린다."""
-    out = ['''<section class="life" id="s-life" aria-labelledby="h-life">
+    out = [f'''<section class="life" id="s-life" aria-labelledby="h-life">
   <div class="lin">
     <div class="lhead">
       <div>
@@ -1002,6 +1002,7 @@ def life_section():
       </div>
       <p class="lsub">리뷰와 조건을 직접 따져 보고 걸었습니다. 사는 것 말고 새는 돈을 줄이는 쪽으로 골랐으니 믿고 보셔도 괜찮아요.</p>
     </div>
+    <p class="ldisc">{LIFE_DISC}</p>
     <ul class="lgrid">
 ''']
     for it in LIFE_ITEMS:
@@ -1022,7 +1023,7 @@ def life_section():
                        f'aria-label="추천 코드 {esc(it["code"])} 복사"><code>{esc(it["code"])}</code>'
                        f'<span class="lct">복사</span></button>\n')
         out.append('        </div>\n      </li>\n')
-    out.append(f'    </ul>\n    <p class="ldisc">{esc(LIFE_DISC)}</p>\n  </div>\n</section>\n\n')
+    out.append('    </ul>\n  </div>\n</section>\n\n')
     return "".join(out)
 
 
