@@ -1295,8 +1295,6 @@ def build():
       <div class="hero-life">
         <a href="#s-life"><span>구독료&middot;사무실&middot;차&middot;매장</span>
           오늘 챙길 생활 혜택 4가지 <i aria-hidden="true">&#8594;</i></a>
-        <a href="#s-toss"><span>생수&middot;계란&middot;김&middot;음료</span>
-          토스 하루특가 먹거리 5가지 <i aria-hidden="true">&#8594;</i></a>
         <a class="mdjp" href="https://myeongdangjari.com" target="_blank" rel="noopener"><b>명당자리</b> 이사 갈 자리 무료 확인 <i aria-hidden="true">&#8599;</i></a>
       </div>
       <aside class="dkb">

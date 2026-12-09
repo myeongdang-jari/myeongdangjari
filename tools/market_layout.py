@@ -79,7 +79,7 @@ def apply_layout(page, data):
     <figure class="mk-stage"><img src="{BASE}assets/brand/dokkaebi-santa-3d.webp" width="480" height="480" alt="도깨비방망이를 든 산타 도깨비" loading="eager" fetchpriority="high"></figure>
   </div>
   <div class="mk-under"><details><summary>이번 호 편집일기</summary><p>{original_text("stand")}</p><p>{original_text("trust")}</p><p class="disc">{original_text("disc")}</p></details>
-    <a href="#s-life">생활 혜택 4가지</a><a href="https://myeongdangjari.com" target="_blank" rel="noopener noreferrer">명당자리 바로가기</a>
+    <a href="#s-life">생활 혜택 4가지</a><a href="#s-toss">토스 하루특가 5가지</a><a href="https://myeongdangjari.com" target="_blank" rel="noopener noreferrer">명당자리 바로가기</a>
   </div>
 </section>
 <nav class="mk-depts" aria-labelledby="mk-dept-title"><h2 id="mk-dept-title">장별로 둘러보기</h2><ul class="mk-deptlist">{"".join(categories)}</ul></nav>'''
