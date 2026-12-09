@@ -3794,4 +3794,52 @@
    "why_coupang": "낱개(300g·60g)로 사는 것과 달리 400g 네 통을 한 번에 받는 대용량 구성이고, 쿠팡이 직접 판매해 내일 도착 보장·무료배송으로 옵니다."
   }
  }
+,
+{
+ "id": "bm-unimax-bath-heater-upt-b3205w",
+ "name": "유니맥스 벽걸이형 PTC 욕실 전기 온풍기, UPT-B3205W, 화이트",
+ "partners_link": "https://link.coupang.com/a/jkuTGFPMZM",
+ "image": "img/products/unimax-bath-heater-upt-b3205w.jpg",
+ "account": "ads",
+ "category": "욕실 난방",
+ "hook": "샤워 전에 켜 두면 욕실 공기가 먼저 데워지는 벽걸이 온풍기",
+ "summary": [
+  "2000W PTC 히터에 타이머가 붙은 벽걸이형입니다. 본체 폭 34cm·높이 23cm로 수건걸이나 벽면 후크에 걸어 두고 씁니다. 리모컨은 들어 있지 않습니다."
+ ],
+ "search_keyword": "욕실 온풍기 벽걸이",
+ "evidence": {
+  "checked": "2026-12-09",
+  "product_id": "2374066723",
+  "review_count": 821,
+  "rating": "최고 72% · 좋음 18% · 보통 6% · 별로 1% · 나쁨 3%",
+  "shipping": "로켓배송 · 내일 도착 · 무료배송 (판매자 쿠팡(주))",
+  "review_highlights": "샤워 전에 켜 두면 욕실이 금방 따뜻해진다 / 후크로 설치가 간편하다 / 소음은 보통 정도",
+  "why_coupang": "쿠팡이 직접 판매하는 로켓배송 상품이고, 같은 모델을 파트너스 콘솔에서 단축 링크로 연결했습니다.",
+  "spec": "2000W · 폭 34cm · 높이 23cm · 타이머 · 리모컨 미포함"
+ }
+},
+{
+ "id": "bm-minix-shift-kimchi-39l",
+ "name": "미닉스 더 시프트 슬림형 미니 39L 뚜껑형 김치냉장고, 그레이지, MNKR-100G",
+ "partners_link": "https://link.coupang.com/a/jkwkq0ALAW",
+ "image": "img/products/minix-shift-mini-kimchi-39l.png",
+ "account": "take",
+ "category": "김치·수납 냉장",
+ "hook": "1·2인 가구 김치 자리를 따로 만드는 폭 36cm 슬림 뚜껑형 39L",
+ "summary": [
+  "폭 360mm·높이 585mm 슬림 뚜껑형 39L 모델입니다. 3L 김치통이 6개까지 들어가고, 뚜껑형이라 문을 열 때 냉기가 덜 빠집니다. 출시 2025.10, 컴프레서 3년 무상입니다."
+ ],
+ "search_keyword": "미니 김치냉장고 39L",
+ "evidence": {
+  "checked": "2026-12-09",
+  "product_id": "9050908482",
+  "review_count": 1384,
+  "rating": "4.5 · 최고 82% · 좋음 10% · 보통 4% · 별로 1% · 나쁨 3%",
+  "shipping": "12/12(토) 도착 예정 · 무료배송 (판매자 픽스온 / CJ대한통운)",
+  "price_note": "판매가 376,070원 · 웰컴백 쿠폰 39,000원 적용 시 337,070원",
+  "review_highlights": "원룸 틈새에 들어간다 / 소음이 적다 / 냉장고에 김치 냄새가 배지 않는다 / 외부 온도 표시가 없어 아쉽다",
+  "why_coupang": "후기 1,384개가 쌓인 모델을 로켓 설치·무료배송으로 받고, 반품비 25,000원 조건이 페이지에 명시돼 있습니다.",
+  "spec": "39L · 360 x 503.5 x 585 mm · 1도어 뚜껑형 · 3L 김치통 6개"
+ }
+}
 ]]```
