@@ -33,6 +33,11 @@ from market_layout import apply_layout
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 INDEX = ROOT / "index.html"
 
+# 상세페이지 데이터(2026-12-09, 클로드 API 생성 + 실측 대조). id -> {kicker, headline, ...}
+# 카드의 「상세 보기」와 상세 모달의 스펙·고르는 기준·장단점·비교표가 이 파일에서 나온다.
+DETAILS_PATH = ROOT / "data" / "details.json"
+DETAILS = json.loads(DETAILS_PATH.read_text(encoding="utf-8")) if DETAILS_PATH.exists() else {}
+
 FTC = ("이 페이지의 쿠팡 상품 링크는 쿠팡 파트너스 활동의 일환으로, "
        "이에 따른 일정액의 수수료를 제공받습니다.")
 
@@ -264,7 +269,7 @@ TOSS_DISC = ("✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으
              "이에 따른 일정액의 수수료를 제공받습니다.")
 TOSS_ITEMS = [
     {
-        "no": "01", "tag": "생수",
+        "id": "toss-sparkle-water", "no": "01", "tag": "생수",
         "name": "스파클 생수, 무라벨, 500ml 60병",
         "desc": "라벨을 뗀 500ml 생수 60병 묶음입니다.",
         "benefit": "아이 물통에 채우거나 국물 낼 때 자주 트는 크기",
@@ -273,7 +278,7 @@ TOSS_ITEMS = [
         "img": "img/toss/toss-sparkle-water.jpg",
     },
     {
-        "no": "02", "tag": "계란",
+        "id": "toss-guwonran-egg", "no": "02", "tag": "계란",
         "name": "맛꾼 구운란, 대란, 30구",
         "desc": "껍질을 깨지 않고 바로 먹는 구운 계란 30구입니다.",
         "benefit": "아침에 하나씩 집어 먹기 좋은 한 판",
@@ -282,7 +287,7 @@ TOSS_ITEMS = [
         "img": "img/toss/toss-guwonran-egg.jpg",
     },
     {
-        "no": "03", "tag": "음료",
+        "id": "toss-pepsi-zero", "no": "03", "tag": "음료",
         "name": "롯데칠성 펩시 제로슈거 라임, 245ml 30개",
         "desc": "한 캔에 245ml인 업소용 크기 30개 묶음입니다.",
         "benefit": "냉장고에 넣어 두고 하나씩 꺼내 마시는 캔",
@@ -291,7 +296,7 @@ TOSS_ITEMS = [
         "img": "img/toss/toss-pepsi-zero-245.jpg",
     },
     {
-        "no": "04", "tag": "김",
+        "id": "toss-gyangchun-kim", "no": "04", "tag": "김",
         "name": "3대째 달인 광천김, 4g 40봉",
         "desc": "한 봉에 4g씩, 40봉으로 나뉜 조미김입니다.",
         "benefit": "도시락이나 주먹밥에 한 봉씩 뜯어 쓰는 크기",
@@ -300,7 +305,7 @@ TOSS_ITEMS = [
         "img": "img/toss/toss-gyangchun-kim.jpg",
     },
     {
-        "no": "05", "tag": "보리음료",
+        "id": "toss-haeru-oat", "no": "05", "tag": "보리음료",
         "name": "풀무원 하루귀리 무라벨, 500ml 20개",
         "desc": "귀리로 만든 500ml 보리 음료 20병입니다.",
         "benefit": "아이 간식이나 식사 대신으로 냉장고에 두는 병",
@@ -1048,10 +1053,13 @@ def card_html(p, no, label):
         '          <p class="why">{hook}</p>\n'
         '          <a class="buy" href="{link}" target="_blank" rel="noopener noreferrer sponsored">'
         '<span class="bl">쿠팡에서 보기</span><span class="ar" aria-hidden="true">&#8599;</span></a>\n'
+        '{det}'
         '        </div>\n'
         '      </article>\n'
     ).format(pid=pid, cat=esc(p["s"]), purl=esc(p["id"]), img=img, no=f"{no:02d}",
              label=esc(label), title=title, hook=hook, link=esc(p["link"]),
+             det=('<button class="detb" type="button" data-p="%s"><span class="dt">상세 보기</span>'
+                  '<span class="sb">스펙 · 장단점</span></button>\n' % pid) if p["id"] in DETAILS else '',
              reel='<span class="tag reel">릴스</span>' if p.get("video") else '')
 
 
@@ -1129,6 +1137,9 @@ def toss_section():
     <ul class="lgrid">
 ''']
     for it in TOSS_ITEMS:
+        det = (f'          <button class="detb detl" type="button" data-p="{esc(it["id"])}">'
+               f'<span class="dt">상세 보기</span><span class="sb">스펙 · 장단점</span></button>'
+               if it.get("id") in DETAILS else '')
         out.append(f'''      <li class="lc">
         <span class="lph"><img src="{esc(it["img"])}" alt="" width="640" height="640" loading="lazy"></span>
         <p class="lm">{it["no"]}<span class="lt">{esc(it["tag"])}</span></p>
@@ -1138,6 +1149,7 @@ def toss_section():
         <p class="trate"><b>{esc(it["rate"])}</b><span class="d"></span>후기 {esc(it["reviews"])}</p>
         <div class="lact">
           <a class="lgo" href="{esc(it["url"])}" target="_blank" rel="noopener noreferrer sponsored">토스에서 보기<i aria-hidden="true">&#8599;</i></a>
+          {det}
         </div>
       </li>
 ''')
@@ -1457,7 +1469,8 @@ def build():
       <h1 id="dt"></h1>
       <p class="lead" id="dh"></p>
       <div class="reason" id="pw"><h2>이런 물건이에요</h2><ul id="dp"></ul></div>
-      <p class="note">가격과 배송 조건은 쿠팡 상품 페이지에서 확인해 주세요. 판매처에서 바뀔 수 있어요.<br>{FTC}</p>
+      <div class="dx" id="dx" hidden></div>
+      <p class="note"><span id="dnoteL">가격과 배송 조건은 쿠팡 상품 페이지에서 확인해 주세요.</span> 판매처에서 바뀔 수 있어요.<br>{FTC}</p>
       <div id="rw"><h2>같은 장에서 찾아 둔 물건</h2><div class="rel" id="rel"></div><p id="rmore"></p></div>
     </div>
     <div class="cta" id="cta" data-cp="쿠팡에서 보기" data-nv="네이버에서 보기"></div>
@@ -1469,6 +1482,21 @@ def build():
                + json.dumps(data, ensure_ascii=False, separators=(",", ":"))
                + "</script>\n")
 
+    # 상세페이지 데이터(스펙·고르는 기준·장단점·비교)와 토스 상품 — 상세 모달이 이걸 읽는다.
+    toss_js = [{
+        "id": it["id"], "no": it["no"], "toss": True, "s": "toss",
+        "title": it["name"], "hook": it["desc"],
+        "pts": [it["benefit"],
+                f'평점 {it["rate"]} · 후기 {it["reviews"]}개 (2026-12-09 상품 페이지 확인)'],
+        "imgs": [it["img"]], "link": it["url"], "naver": "",
+    } for it in TOSS_ITEMS if it.get("id")]
+    out.append('<script type="application/json" id="dd">'
+               + json.dumps(DETAILS, ensure_ascii=False, separators=(",", ":"))
+               + "</script>\n")
+    out.append('<script type="application/json" id="toss">'
+               + json.dumps(toss_js, ensure_ascii=False, separators=(",", ":"))
+               + "</script>\n")
+
     out.append("""<script>
 (function(){
   "use strict";
@@ -1477,7 +1505,11 @@ def build():
 """)
     for s in SECTIONS:
         out.append(f'  LABEL["{s["slug"]}"] = {json.dumps(s["label"], ensure_ascii=False)};\n')
-    out.append("""  var M = {}, I = {};
+    out.append("""  LABEL['toss'] = '토스 하루특가';
+  var DD = JSON.parse(document.getElementById('dd').textContent);
+  var TOSS = JSON.parse(document.getElementById('toss').textContent);
+  var TM = {}; TOSS.forEach(function(t){ TM[t.id] = t; });
+  var M = {}, I = {};
   D.forEach(function(p, i){ M[p.id] = p; I[p.id] = i + 1; });
 
   /* ---------- 낮도깨비 / 밤도깨비 — 한국 시간으로 06~19는 낮, 20~05는 밤 ---------- */
@@ -1645,6 +1677,90 @@ def build():
 
   /* ---------- 상세 ---------- */
   var dv = $('dv'), nav = 0, last = null, opened = null;
+
+  /* 110% 상세 — 클로드 API로 쓴 스펙·고르는 기준·장단점·비교표를 모달 안에 그린다 */
+  function detailNode(d){
+    var w = el('div', 'dxin');
+    var top = el('div', 'dxhead');
+    top.appendChild(el('p', 'dxk', '상세 안내 · 스펙과 고르는 기준'));
+    if(d.kicker) top.appendChild(el('p', 'dxcat', d.kicker));
+    var h = el('h2', 'dxh');
+    String(d.headline || '').split(String.fromCharCode(10)).forEach(function(line, i){
+      if(i) h.appendChild(document.createElement('br'));
+      if(i === 1){ h.appendChild(el('em', '', line)); } else { h.appendChild(document.createTextNode(line)); }
+    });
+    top.appendChild(h);
+    if(d.reason){ top.appendChild(el('p', 'dxr', d.reason)); }
+    w.appendChild(top);
+
+    if((d.specs || []).length){
+      var s = el('div', 'dxsec');
+      s.appendChild(el('h3', 'dxst', '한눈에 보는 스펙'));
+      var dl = el('dl', 'dxspec');
+      d.specs.forEach(function(r){
+        dl.appendChild(el('dt', '', r[0]));
+        dl.appendChild(el('dd', '', r[1]));
+      });
+      s.appendChild(dl); w.appendChild(s);
+    }
+    if((d.crit || []).length){
+      var c = el('div', 'dxsec');
+      c.appendChild(el('h3', 'dxst', '고르는 기준'));
+      c.appendChild(el('p', 'dxss', '사기 전에 이 순서로 확인해 보세요.'));
+      var ol = el('ol', 'dxcrit');
+      d.crit.forEach(function(r){
+        var li = el('li');
+        li.appendChild(el('b', '', r[0]));
+        li.appendChild(el('span', '', r[1]));
+        ol.appendChild(li);
+      });
+      c.appendChild(ol); w.appendChild(c);
+    }
+    if((d.pros || []).length || (d.cons || []).length){
+      var pc = el('div', 'dxsec');
+      pc.appendChild(el('h3', 'dxst', '장점과 주의점'));
+      var cols = el('div', 'dxpc');
+      if((d.pros || []).length){
+        var ok = el('div', 'ok');
+        ok.appendChild(el('h4', '', '\u2713 장점'));
+        var u1 = el('ul'); d.pros.forEach(function(t){ u1.appendChild(el('li', '', t)); });
+        ok.appendChild(u1); cols.appendChild(ok);
+      }
+      if((d.cons || []).length){
+        var no = el('div', 'no');
+        no.appendChild(el('h4', '', '\u2715 주의점'));
+        var u2 = el('ul'); d.cons.forEach(function(t){ u2.appendChild(el('li', '', t)); });
+        no.appendChild(u2); cols.appendChild(no);
+      }
+      pc.appendChild(cols); w.appendChild(pc);
+    }
+    if(d.compare && (d.compare.rows || []).length){
+      var cm = el('div', 'dxsec');
+      cm.appendChild(el('h3', 'dxst', d.compare.title || '비교'));
+      var wrap = el('div', 'dxtw');
+      var tb = el('table', 'dxcmp');
+      var head = d.compare.head || ['항목', '이 상품', '다른 선택'];
+      var thead = el('thead'), trh = el('tr');
+      head.forEach(function(t, i){ trh.appendChild(el('th', i === 1 ? 'cur' : '', t)); });
+      thead.appendChild(trh); tb.appendChild(thead);
+      var tbody = el('tbody');
+      d.compare.rows.forEach(function(r){
+        var tr = el('tr');
+        r.forEach(function(t, i){ tr.appendChild(el('td', i === 1 ? 'cur' : '', t)); });
+        tbody.appendChild(tr);
+      });
+      tb.appendChild(tbody); wrap.appendChild(tb); cm.appendChild(wrap); w.appendChild(cm);
+    }
+    if((d.who || []).length){
+      var wh = el('div', 'dxwho');
+      if(d.who[0]){ var l1 = el('p', 'fit'); l1.appendChild(el('b', '', '이런 분께')); l1.appendChild(el('span', '', d.who[0])); wh.appendChild(l1); }
+      if(d.who[1]){ var l2 = el('p', 'skip'); l2.appendChild(el('b', '', '한 번 더')); l2.appendChild(el('span', '', d.who[1])); wh.appendChild(l2); }
+      w.appendChild(wh);
+    }
+    if(d.note) w.appendChild(el('p', 'dxnote', d.note));
+    return w;
+  }
+
   function show(p){
     var from = document.activeElement;
     var rb = $('dw'), rv = $('dwv'), rl = $('dwl');
@@ -1660,7 +1776,8 @@ def build():
     (p.imgs || []).forEach(function(u){ var i = el('img'); i.src = u; i.alt = p.title; g.appendChild(i); });
     g.classList.toggle('one', (p.imgs || []).length < 2);
     var nc = document.querySelector('.card[data-id="' + p.id + '"] .no');
-    $('dno').textContent = nc ? nc.textContent : ('No. ' + pad(I[p.id] || 0));
+    $('dno').textContent = p.toss ? ('토스 하루특가 · ' + p.no)
+      : (nc ? nc.textContent : ('No. ' + pad(I[p.id] || 0)));
     $('ds').textContent = LABEL[p.s] || p.st || '';
     $('ds').href = '#s-' + p.s;
     $('dt').textContent = p.title;
@@ -1669,8 +1786,15 @@ def build():
     var u = $('dp'); u.textContent = '';
     (p.pts || []).forEach(function(s){ u.appendChild(el('li', '', s)); });
     $('pw').hidden = !(p.pts || []).length;
+    var dd = DD[p.id] || null;
+    var dxn = $('dx'); dxn.textContent = '';
+    if(dd){ dxn.appendChild(detailNode(dd)); }
+    dxn.hidden = !dd;
+    $('dnoteL').textContent = p.toss
+      ? '가격과 배송 조건은 토스쇼핑 상품 페이지에서 확인해 주세요.'
+      : '가격과 배송 조건은 쿠팡 상품 페이지에서 확인해 주세요.';
     var a = $('cta'); a.textContent = '';
-    [['cp', p.link, a.dataset.cp], ['nv', p.naver, a.dataset.nv]].forEach(function(b){
+    [['cp', p.link, (p.toss ? '토스에서 보기' : a.dataset.cp)], ['nv', p.naver, a.dataset.nv]].forEach(function(b){
       if(b[1]){ var x = el('a', 'btn ' + b[0]);
         x.href = b[1]; x.appendChild(el('span', 'tx', b[2]));
         x.appendChild(el('span', 'ar', '\u2197'));
@@ -1713,7 +1837,8 @@ def build():
   }
   function route(){
     var m = /^#p=(.+)$/.exec(location.hash);
-    var p = m && M[decodeURIComponent(m[1])];
+    var key = m ? decodeURIComponent(m[1]) : '';
+    var p = m && (M[key] || TM[key]);
     if(p) show(p);
     else if(!dv.hidden) closeDv();
   }
@@ -1724,6 +1849,16 @@ def build():
   window.addEventListener('hashchange', function(){ nav++; route(); revealHash(); });
   $('bk').onclick = back;
   document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !dv.hidden) back(); });
+
+  /* 카드의 「상세 보기」 — 쿠팡 카드와 토스 카드 모두 해시(#p=)로 상세 모달을 연다 */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-p]'), function(b){
+    b.addEventListener('click', function(e){
+      e.preventDefault();
+      var id = b.getAttribute('data-p');
+      if(location.hash === '#p=' + encodeURIComponent(id)) route();
+      else location.hash = '#p=' + encodeURIComponent(id);
+    });
+  });
 
   /* ---------- 생활 큐레이션 추천 코드 복사 ---------- */
   Array.prototype.forEach.call(document.querySelectorAll('.lcopy'), function(b){
