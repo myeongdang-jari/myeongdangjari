@@ -266,9 +266,8 @@ TOSS_ITEMS = [
     {
         "no": "01", "tag": "생수",
         "name": "스파클 생수, 무라벨, 500ml 60병",
-        "desc": "라벨을 뗀 500ml 생수 60병 묶음입니다. 아이 물통에 채워 넣기 좋은 크기라 "
-                "집에서 자주 트게 되는 쪽이에요.",
-        "benefit": "내일 도착 · 60병 한 묶음",
+        "desc": "라벨을 뗀 500ml 생수 60병 묶음입니다.",
+        "benefit": "아이 물통에 채우거나 국물 낼 때 자주 트는 크기",
         "rate": "4.9", "reviews": "29,820",
         "url": "https://toss.shopping/_m/3b73GQf",
         "img": "img/toss/toss-sparkle-water.jpg",
@@ -276,9 +275,8 @@ TOSS_ITEMS = [
     {
         "no": "02", "tag": "계란",
         "name": "맛꾼 구운란, 대란, 30구",
-        "desc": "껍질을 깨지 않고 바로 먹는 구운 계란 30구입니다. 아침에 하나씩 집어 먹기 좋게 "
-                "한 판으로 와요.",
-        "benefit": "내일 도착 · 30구 한 판",
+        "desc": "껍질을 깨지 않고 바로 먹는 구운 계란 30구입니다.",
+        "benefit": "아침에 하나씩 집어 먹기 좋은 한 판",
         "rate": "4.7", "reviews": "19,796",
         "url": "https://toss.shopping/_m/TMZOxnJc",
         "img": "img/toss/toss-guwonran-egg.jpg",
@@ -286,9 +284,8 @@ TOSS_ITEMS = [
     {
         "no": "03", "tag": "음료",
         "name": "롯데칠성 펩시 제로슈거 라임, 245ml 30개",
-        "desc": "한 캔에 245ml인 업소용 크기 30개 묶음입니다. 냉장고에 넣어 두고 하나씩 꺼내 "
-                "마시기 좋아요.",
-        "benefit": "내일 도착 · 30캔 한 박스",
+        "desc": "한 캔에 245ml인 업소용 크기 30개 묶음입니다.",
+        "benefit": "냉장고에 넣어 두고 하나씩 꺼내 마시는 캔",
         "rate": "4.8", "reviews": "6,929",
         "url": "https://toss.shopping/_m/bddfiRrl",
         "img": "img/toss/toss-pepsi-zero-245.jpg",
@@ -296,9 +293,8 @@ TOSS_ITEMS = [
     {
         "no": "04", "tag": "김",
         "name": "3대째 달인 광천김, 4g 40봉",
-        "desc": "한 봉에 4g씩, 40봉으로 나뉜 조미김입니다. 도시락이나 주먹밥에 한 봉씩 뜯어 쓰기 "
-                "좋은 크기예요.",
-        "benefit": "내일 도착 · 40봉 한 세트",
+        "desc": "한 봉에 4g씩, 40봉으로 나뉜 조미김입니다.",
+        "benefit": "도시락이나 주먹밥에 한 봉씩 뜯어 쓰는 크기",
         "rate": "4.8", "reviews": "4,822",
         "url": "https://toss.shopping/_m/lywMRQpb",
         "img": "img/toss/toss-gyangchun-kim.jpg",
@@ -306,9 +302,8 @@ TOSS_ITEMS = [
     {
         "no": "05", "tag": "보리음료",
         "name": "풀무원 하루귀리 무라벨, 500ml 20개",
-        "desc": "귀리로 만든 500ml 보리 음료 20병입니다. 아이 간식이나 식사 대신으로 냉장고에 "
-                "두기 좋아요.",
-        "benefit": "내일 도착 · 20병 한 묶음",
+        "desc": "귀리로 만든 500ml 보리 음료 20병입니다.",
+        "benefit": "아이 간식이나 식사 대신으로 냉장고에 두는 병",
         "rate": "4.7", "reviews": "1,410",
         "url": "https://toss.shopping/_m/z3nE9bK2",
         "img": "img/toss/toss-haeru-oat.jpg",
