@@ -257,6 +257,64 @@ BEST_NOTES = {
 LIFE_DISC = ("이 페이지의 추천 링크·코드를 통해 가입하거나 이용하면 일정 수수료를 제공받습니다. "
              "혜택과 조건은 각 서비스 안내를 확인해 주세요.")
 
+# 토스 하루특가 — 쿠팡 130종과 겹치지 않는 토스쇼핑 특가 먹거리 5종.
+# 링크는 토스쇼핑 쉐어링크 콘솔(sharelink.toss.im)에서 상품별로 발급받은 것(2026-12-09).
+# 평점·후기 수는 같은 날 상품 페이지에서 확인한 값이고, 가격 숫자는 쓰지 않는다(브릿지 규칙).
+TOSS_DISC = ("✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, "
+             "이에 따른 일정액의 수수료를 제공받습니다.")
+TOSS_ITEMS = [
+    {
+        "no": "01", "tag": "생수",
+        "name": "스파클 생수, 무라벨, 500ml 60병",
+        "desc": "라벨을 뗀 500ml 생수 60병 묶음입니다. 아이 물통에 채워 넣기 좋은 크기라 "
+                "집에서 자주 트게 되는 쪽이에요.",
+        "benefit": "내일 도착 · 60병 한 묶음",
+        "rate": "4.9", "reviews": "29,820",
+        "url": "https://toss.shopping/_m/3b73GQf",
+        "img": "img/toss/toss-sparkle-water.jpg",
+    },
+    {
+        "no": "02", "tag": "계란",
+        "name": "맛꾼 구운란, 대란, 30구",
+        "desc": "껍질을 깨지 않고 바로 먹는 구운 계란 30구입니다. 아침에 하나씩 집어 먹기 좋게 "
+                "한 판으로 와요.",
+        "benefit": "내일 도착 · 30구 한 판",
+        "rate": "4.7", "reviews": "19,796",
+        "url": "https://toss.shopping/_m/TMZOxnJc",
+        "img": "img/toss/toss-guwonran-egg.jpg",
+    },
+    {
+        "no": "03", "tag": "음료",
+        "name": "롯데칠성 펩시 제로슈거 라임, 245ml 30개",
+        "desc": "한 캔에 245ml인 업소용 크기 30개 묶음입니다. 냉장고에 넣어 두고 하나씩 꺼내 "
+                "마시기 좋아요.",
+        "benefit": "내일 도착 · 30캔 한 박스",
+        "rate": "4.8", "reviews": "6,929",
+        "url": "https://toss.shopping/_m/bddfiRrl",
+        "img": "img/toss/toss-pepsi-zero-245.jpg",
+    },
+    {
+        "no": "04", "tag": "김",
+        "name": "3대째 달인 광천김, 4g 40봉",
+        "desc": "한 봉에 4g씩, 40봉으로 나뉜 조미김입니다. 도시락이나 주먹밥에 한 봉씩 뜯어 쓰기 "
+                "좋은 크기예요.",
+        "benefit": "내일 도착 · 40봉 한 세트",
+        "rate": "4.8", "reviews": "4,822",
+        "url": "https://toss.shopping/_m/lywMRQpb",
+        "img": "img/toss/toss-gyangchun-kim.jpg",
+    },
+    {
+        "no": "05", "tag": "보리음료",
+        "name": "풀무원 하루귀리 무라벨, 500ml 20개",
+        "desc": "귀리로 만든 500ml 보리 음료 20병입니다. 아이 간식이나 식사 대신으로 냉장고에 "
+                "두기 좋아요.",
+        "benefit": "내일 도착 · 20병 한 묶음",
+        "rate": "4.7", "reviews": "1,410",
+        "url": "https://toss.shopping/_m/z3nE9bK2",
+        "img": "img/toss/toss-haeru-oat.jpg",
+    },
+]
+
 # 창틀 네 칸 모티프 — 헤더·푸터 로고 심볼
 MARK = ('<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">'
         '<rect x="2.1" y="2.1" width="15.8" height="15.8" rx="3" stroke="currentColor" stroke-width="1.4"/>'
@@ -585,6 +643,39 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .lgo,.lcopy{height:32px;font-size:11px}
   .lcopy code{font-size:10.5px}
   .ldisc{font-size:9.6px;margin-bottom:11px}
+}
+
+/* 토스 하루특가 — 생활 큐레이션 패널을 그대로 쓰고 색·격자만 토스 블루 계열로 바꾼다 */
+.toss .lin{background:#F1F6FC;border-color:#D7E3F3;box-shadow:0 18px 40px -34px rgba(30,70,120,.40)}
+.toss .leyebrow{color:#2E6BC4}
+.toss .leyebrow::before{background:#BFD3EC}
+.toss .lhead h2{color:#1E2A38}
+.toss .lsub{color:#5B6B7C}
+.toss .ldisc{color:#5F6E7E}
+.toss .lgrid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.toss .lc{background:#FFFFFF;border-color:#DFE8F3}
+.toss .lm{color:#2E6BC4}
+.toss .lm .lt{background:#E6EFFA;color:#2A5E9E}
+.toss .lc h3{font-size:14.5px;line-height:1.45;letter-spacing:-.01em}
+.toss .lph{aspect-ratio:1/1;background:#FFFFFF;border-color:rgba(33,43,54,.07)}
+.toss .lph img{object-fit:contain}
+.toss .lc:hover .lph img{transform:scale(1.02)}
+.toss .lb{color:#2E5F97}
+.toss .lb::before{background:#5B93D8}
+.toss .lgo{background:#3182F6}
+.toss .lgo:hover{background:#1B64DA}
+.trate{display:flex;align-items:center;gap:6px;margin-top:8px;font-size:10.5px;color:#6B7A8B;
+  font-variant-numeric:tabular-nums}
+.trate b{color:#1F2A37;font-weight:700}
+.trate .d{width:3px;height:3px;border-radius:50%;background:#C4CFDB;flex:none}
+.tnote{margin:11px 0 0;font-size:10px;line-height:1.6;color:#6F7C8A}
+@media(max-width:1120px){.toss .lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.toss .lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+  .toss .lin{border-radius:14px;padding:14px 12px 10px}
+  .toss .lc h3{font-size:13.5px}
+  .trate{font-size:10px}
+  .tnote{font-size:9.6px}
 }
 
 /* 요즘 잘 나가는 쿠팡 베스트 — 첫 화면에서 바로 상품 페이지로 나가는 링크 카드 4장 */
@@ -1027,6 +1118,43 @@ def life_section():
     return "".join(out)
 
 
+def toss_section():
+    """「토스 하루특가」 띠 — 생활 큐레이션과 같은 크림 패널 계열에 토스 블루 CTA를 쓴다.
+    쿠팡 상품 데이터·장 구성과 무관하게 그린다(매일 10:00 쿠팡 확장에도 덮어쓰이지 않음)."""
+    out = [f'''<section class="life toss" id="s-toss" aria-labelledby="h-toss">
+  <div class="lin">
+    <div class="lhead">
+      <div>
+        <p class="leyebrow">토스 하루특가 &middot; {len(TOSS_ITEMS)}</p>
+        <h2 id="h-toss">오늘만 특가로 올라온, 우리 집 먹거리 다섯</h2>
+      </div>
+      <p class="lsub">토스쇼핑 하루특가에 올라온 것 중에서 집에서 자주 트는 것들만 골랐습니다. 평점과 후기 수는 상품 페이지에서 확인한 값이에요.</p>
+    </div>
+    <p class="ldisc">{TOSS_DISC}</p>
+    <ul class="lgrid">
+''']
+    for it in TOSS_ITEMS:
+        out.append(f'''      <li class="lc">
+        <span class="lph"><img src="{esc(it["img"])}" alt="" width="640" height="640" loading="lazy"></span>
+        <p class="lm">{it["no"]}<span class="lt">{esc(it["tag"])}</span></p>
+        <h3>{esc(it["name"])}</h3>
+        <p class="ld">{esc(it["desc"])}</p>
+        <p class="lb">{esc(it["benefit"])}</p>
+        <p class="trate"><b>{esc(it["rate"])}</b><span class="d"></span>후기 {esc(it["reviews"])}</p>
+        <div class="lact">
+          <a class="lgo" href="{esc(it["url"])}" target="_blank" rel="noopener noreferrer sponsored">토스에서 보기<i aria-hidden="true">&#8599;</i></a>
+        </div>
+      </li>
+''')
+    out.append(f'''    </ul>
+    <p class="tnote">평점 &middot; 후기 수는 2026-12-09 토스쇼핑 상품 페이지에서 확인한 값입니다. 링크를 누르면 토스쇼핑 앱이나 웹으로 이어집니다.</p>
+  </div>
+</section>
+
+''')
+    return "".join(out)
+
+
 def best_section(data):
     """탭 1에 서는 「요즘 잘 나가는」 4장. 상품 정보는 데이터에서, 상품평·후기는 실측 메모에서."""
     by_id = {p["id"]: p for p in data}
@@ -1167,6 +1295,8 @@ def build():
       <div class="hero-life">
         <a href="#s-life"><span>구독료&middot;사무실&middot;차&middot;매장</span>
           오늘 챙길 생활 혜택 4가지 <i aria-hidden="true">&#8594;</i></a>
+        <a href="#s-toss"><span>생수&middot;계란&middot;김&middot;음료</span>
+          토스 하루특가 먹거리 5가지 <i aria-hidden="true">&#8594;</i></a>
         <a class="mdjp" href="https://myeongdangjari.com" target="_blank" rel="noopener"><b>명당자리</b> 이사 갈 자리 무료 확인 <i aria-hidden="true">&#8599;</i></a>
       </div>
       <aside class="dkb">
@@ -1217,6 +1347,9 @@ def build():
 
     # 요즘 잘 나가는 쿠팡 베스트 4장 — 첫 화면에서 바로 상품 페이지로 나가는 길
     out.append(best_section(data))
+
+    # 토스 하루특가 5종 — 쿠팡과 겹치지 않는 먹거리. 쿠팡 확장 루틴과 분리된 고정 띠
+    out.append(toss_section())
 
     # 이사 갈 자리는 명당자리에서 — 로고 달린 바로가기 배너
     out.append(mdj_banner())
@@ -1306,7 +1439,7 @@ def build():
   <div class="in">
     <div>
       <span class="fb"><span class="mk">{MARK}</span><span data-day="명당 낮도깨비 시장" data-night="명당 밤도깨비 시장">명당 밤도깨비 시장</span></span>
-      <p>{FTC}<br>{LIFE_DISC}<br>가격과 배송 조건은 판매처에서 바뀔 수 있어요.</p>
+      <p>{FTC}<br>{LIFE_DISC}<br>{TOSS_DISC}<br>가격과 배송 조건은 판매처에서 바뀔 수 있어요.</p>
     </div>
     <div class="sig">잠들기 전 구경하는 알짜 온라인 시장<br>VOL. 11 &middot; 2026</div>
   </div>
@@ -1395,7 +1528,7 @@ def build():
   /* 해시(#s-…)로 들어오면 그 장이 있는 탭을 먼저 연다 — 생황·릴스·베스트는 1번, 나머지 장은 2번 */
   function tabForHash(h){
     if(!h || h.indexOf('#s-') !== 0) return null;
-    return (h === '#s-reels' || h === '#s-life' || h === '#s-best') ? 'a' : 'b';
+    return (h === '#s-reels' || h === '#s-life' || h === '#s-best' || h === '#s-toss') ? 'a' : 'b';
   }
   function revealHash(){
     var h = location.hash, want = tabForHash(h);
@@ -1464,6 +1597,8 @@ def build():
     if(band) band.hidden = !!(q || cat !== 'all');
     var life = $('s-life');
     if(life) life.hidden = !!(q || cat !== 'all');
+    var toss = $('s-toss');
+    if(toss) toss.hidden = !!(q || cat !== 'all');
     var terms = q.toLowerCase().replace(/\s+/g, ' ').trim().split(' ').filter(Boolean);
     var total = 0;
     chapters.forEach(function(sec){

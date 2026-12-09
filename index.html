@@ -310,6 +310,39 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .ldisc{font-size:9.6px;margin-bottom:11px}
 }
 
+/* 토스 하루특가 — 생활 큐레이션 패널을 그대로 쓰고 색·격자만 토스 블루 계열로 바꾼다 */
+.toss .lin{background:#F1F6FC;border-color:#D7E3F3;box-shadow:0 18px 40px -34px rgba(30,70,120,.40)}
+.toss .leyebrow{color:#2E6BC4}
+.toss .leyebrow::before{background:#BFD3EC}
+.toss .lhead h2{color:#1E2A38}
+.toss .lsub{color:#5B6B7C}
+.toss .ldisc{color:#5F6E7E}
+.toss .lgrid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.toss .lc{background:#FFFFFF;border-color:#DFE8F3}
+.toss .lm{color:#2E6BC4}
+.toss .lm .lt{background:#E6EFFA;color:#2A5E9E}
+.toss .lc h3{font-size:14.5px;line-height:1.45;letter-spacing:-.01em}
+.toss .lph{aspect-ratio:1/1;background:#FFFFFF;border-color:rgba(33,43,54,.07)}
+.toss .lph img{object-fit:contain}
+.toss .lc:hover .lph img{transform:scale(1.02)}
+.toss .lb{color:#2E5F97}
+.toss .lb::before{background:#5B93D8}
+.toss .lgo{background:#3182F6}
+.toss .lgo:hover{background:#1B64DA}
+.trate{display:flex;align-items:center;gap:6px;margin-top:8px;font-size:10.5px;color:#6B7A8B;
+  font-variant-numeric:tabular-nums}
+.trate b{color:#1F2A37;font-weight:700}
+.trate .d{width:3px;height:3px;border-radius:50%;background:#C4CFDB;flex:none}
+.tnote{margin:11px 0 0;font-size:10px;line-height:1.6;color:#6F7C8A}
+@media(max-width:1120px){.toss .lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.toss .lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+  .toss .lin{border-radius:14px;padding:14px 12px 10px}
+  .toss .lc h3{font-size:13.5px}
+  .trate{font-size:10px}
+  .tnote{font-size:9.6px}
+}
+
 /* 요즘 잘 나가는 쿠팡 베스트 — 첫 화면에서 바로 상품 페이지로 나가는 링크 카드 4장 */
 .best{max-width:var(--w);margin:clamp(18px,2.6vw,30px) auto 0;padding:0 var(--pad);
   scroll-margin-top:calc(var(--hh) + var(--tabh) + 14px)}
@@ -1786,6 +1819,77 @@ body { font-family:var(--sans); letter-spacing:-.012em; }
   <p class="bnote">상품평 수는 2026-12-01 쿠팡 상품 페이지에서 확인한 값이고, 후기는 그 페이지의 ‘베스트순’ 상단 후기를 짧게 줄인 것입니다.</p>
 </section>
 
+<section class="life toss" id="s-toss" aria-labelledby="h-toss">
+  <div class="lin">
+    <div class="lhead">
+      <div>
+        <p class="leyebrow">토스 하루특가 &middot; 5</p>
+        <h2 id="h-toss">오늘만 특가로 올라온, 우리 집 먹거리 다섯</h2>
+      </div>
+      <p class="lsub">토스쇼핑 하루특가에 올라온 것 중에서 집에서 자주 트는 것들만 골랐습니다. 평점과 후기 수는 상품 페이지에서 확인한 값이에요.</p>
+    </div>
+    <p class="ldisc">✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    <ul class="lgrid">
+      <li class="lc">
+        <span class="lph"><img src="img/toss/toss-sparkle-water.jpg" alt="" width="640" height="640" loading="lazy"></span>
+        <p class="lm">01<span class="lt">생수</span></p>
+        <h3>스파클 생수, 무라벨, 500ml 60병</h3>
+        <p class="ld">라벨을 뗀 500ml 생수 60병 묶음입니다. 아이 물통에 채워 넣기 좋은 크기라 집에서 자주 트게 되는 쪽이에요.</p>
+        <p class="lb">내일 도착 · 60병 한 묶음</p>
+        <p class="trate"><b>4.9</b><span class="d"></span>후기 29,820</p>
+        <div class="lact">
+          <a class="lgo" href="https://toss.shopping/_m/3b73GQf" target="_blank" rel="noopener noreferrer sponsored">토스에서 보기<i aria-hidden="true">&#8599;</i></a>
+        </div>
+      </li>
+      <li class="lc">
+        <span class="lph"><img src="img/toss/toss-guwonran-egg.jpg" alt="" width="640" height="640" loading="lazy"></span>
+        <p class="lm">02<span class="lt">계란</span></p>
+        <h3>맛꾼 구운란, 대란, 30구</h3>
+        <p class="ld">껍질을 깨지 않고 바로 먹는 구운 계란 30구입니다. 아침에 하나씩 집어 먹기 좋게 한 판으로 와요.</p>
+        <p class="lb">내일 도착 · 30구 한 판</p>
+        <p class="trate"><b>4.7</b><span class="d"></span>후기 19,796</p>
+        <div class="lact">
+          <a class="lgo" href="https://toss.shopping/_m/TMZOxnJc" target="_blank" rel="noopener noreferrer sponsored">토스에서 보기<i aria-hidden="true">&#8599;</i></a>
+        </div>
+      </li>
+      <li class="lc">
+        <span class="lph"><img src="img/toss/toss-pepsi-zero-245.jpg" alt="" width="640" height="640" loading="lazy"></span>
+        <p class="lm">03<span class="lt">음료</span></p>
+        <h3>롯데칠성 펩시 제로슈거 라임, 245ml 30개</h3>
+        <p class="ld">한 캔에 245ml인 업소용 크기 30개 묶음입니다. 냉장고에 넣어 두고 하나씩 꺼내 마시기 좋아요.</p>
+        <p class="lb">내일 도착 · 30캔 한 박스</p>
+        <p class="trate"><b>4.8</b><span class="d"></span>후기 6,929</p>
+        <div class="lact">
+          <a class="lgo" href="https://toss.shopping/_m/bddfiRrl" target="_blank" rel="noopener noreferrer sponsored">토스에서 보기<i aria-hidden="true">&#8599;</i></a>
+        </div>
+      </li>
+      <li class="lc">
+        <span class="lph"><img src="img/toss/toss-gyangchun-kim.jpg" alt="" width="640" height="640" loading="lazy"></span>
+        <p class="lm">04<span class="lt">김</span></p>
+        <h3>3대째 달인 광천김, 4g 40봉</h3>
+        <p class="ld">한 봉에 4g씩, 40봉으로 나뉜 조미김입니다. 도시락이나 주먹밥에 한 봉씩 뜯어 쓰기 좋은 크기예요.</p>
+        <p class="lb">내일 도착 · 40봉 한 세트</p>
+        <p class="trate"><b>4.8</b><span class="d"></span>후기 4,822</p>
+        <div class="lact">
+          <a class="lgo" href="https://toss.shopping/_m/lywMRQpb" target="_blank" rel="noopener noreferrer sponsored">토스에서 보기<i aria-hidden="true">&#8599;</i></a>
+        </div>
+      </li>
+      <li class="lc">
+        <span class="lph"><img src="img/toss/toss-haeru-oat.jpg" alt="" width="640" height="640" loading="lazy"></span>
+        <p class="lm">05<span class="lt">보리음료</span></p>
+        <h3>풀무원 하루귀리 무라벨, 500ml 20개</h3>
+        <p class="ld">귀리로 만든 500ml 보리 음료 20병입니다. 아이 간식이나 식사 대신으로 냉장고에 두기 좋아요.</p>
+        <p class="lb">내일 도착 · 20병 한 묶음</p>
+        <p class="trate"><b>4.7</b><span class="d"></span>후기 1,410</p>
+        <div class="lact">
+          <a class="lgo" href="https://toss.shopping/_m/z3nE9bK2" target="_blank" rel="noopener noreferrer sponsored">토스에서 보기<i aria-hidden="true">&#8599;</i></a>
+        </div>
+      </li>
+    </ul>
+    <p class="tnote">평점 &middot; 후기 수는 2026-12-09 토스쇼핑 상품 페이지에서 확인한 값입니다. 링크를 누르면 토스쇼핑 앱이나 웹으로 이어집니다.</p>
+  </div>
+</section>
+
 <aside class="mdj" aria-label="명당자리 바로가기">
   <a class="mdja" href="https://myeongdangjari.com" target="_blank" rel="noopener">
     <img class="mdjlogo" src="https://myeongdang-jari.github.io/myeongdangjari/assets/brand/logo.svg" width="46" height="46" alt="" loading="lazy">
@@ -3184,7 +3288,7 @@ body { font-family:var(--sans); letter-spacing:-.012em; }
   <div class="in">
     <div>
       <span class="fb"><span class="mk"><img class="mdj-brand-icon" src="https://myeongdang-jari.github.io/myeongdangjari/assets/brand/logo.svg" width="36" height="36" alt="" decoding="async"></span><span data-day="명당 낮도깨비 시장" data-night="명당 밤도깨비 시장">명당 밤도깨비 시장</span></span>
-      <p>이 페이지의 쿠팡 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>이 페이지의 추천 링크·코드를 통해 가입하거나 이용하면 일정 수수료를 제공받습니다. 혜택과 조건은 각 서비스 안내를 확인해 주세요.<br>가격과 배송 조건은 판매처에서 바뀔 수 있어요.</p>
+      <p>이 페이지의 쿠팡 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>이 페이지의 추천 링크·코드를 통해 가입하거나 이용하면 일정 수수료를 제공받습니다. 혜택과 조건은 각 서비스 안내를 확인해 주세요.<br>✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>가격과 배송 조건은 판매처에서 바뀔 수 있어요.</p>
     </div>
     <div class="sig">잠들기 전 구경하는 알짜 온라인 시장<br>VOL. 11 &middot; 2026</div>
   </div>
@@ -3275,7 +3379,7 @@ body { font-family:var(--sans); letter-spacing:-.012em; }
   /* 해시(#s-…)로 들어오면 그 장이 있는 탭을 먼저 연다 — 생황·릴스·베스트는 1번, 나머지 장은 2번 */
   function tabForHash(h){
     if(!h || h.indexOf('#s-') !== 0) return null;
-    return (h === '#s-reels' || h === '#s-life' || h === '#s-best') ? 'a' : 'b';
+    return (h === '#s-reels' || h === '#s-life' || h === '#s-best' || h === '#s-toss') ? 'a' : 'b';
   }
   function revealHash(){
     var h = location.hash, want = tabForHash(h);
@@ -3344,6 +3448,8 @@ body { font-family:var(--sans); letter-spacing:-.012em; }
     if(band) band.hidden = !!(q || cat !== 'all');
     var life = $('s-life');
     if(life) life.hidden = !!(q || cat !== 'all');
+    var toss = $('s-toss');
+    if(toss) toss.hidden = !!(q || cat !== 'all');
     var terms = q.toLowerCase().replace(/\s+/g, ' ').trim().split(' ').filter(Boolean);
     var total = 0;
     chapters.forEach(function(sec){
