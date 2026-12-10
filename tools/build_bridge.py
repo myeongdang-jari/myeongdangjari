@@ -346,7 +346,10 @@ HEAD = """<!DOCTYPE html>
 <meta name="author" content="명당자리">
 {verification}
 <link rel="canonical" href="{site}">
+<link rel="icon" type="image/png" sizes="32x32" href="{brand}favicon-32.png">
+<link rel="icon" type="image/png" sizes="180x180" href="{brand}favicon-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="{brand}favicon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="{brand}favicon-512.png">
 <link rel="apple-touch-icon" href="{brand}apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="명당 밤도깨비 시장">
