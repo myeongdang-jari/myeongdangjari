@@ -6,6 +6,8 @@ from urllib.parse import urlsplit
 import os
 import re
 
+import shop_front
+
 BASE = "https://myeongdang-jari.github.io/myeongdangjari/"
 CATEGORIES = (
     ("window", "단열·방한", "bm-bubble-wrap"),
@@ -45,7 +47,7 @@ def remove_remote_fonts(page):
     return re.sub(r'(?m)^[ \t]*<link\b[^>\n]*https://fonts\.(?:googleapis|gstatic)\.com[^>\n]*>[ \t]*\n?', '', page)
 
 
-def apply_layout(page, data):
+def apply_layout(page, data, toss_items=None, details=None, best_notes=None):
     folder = Path(__file__).resolve().parent
     by_id = {p["id"]: p for p in data}
     counts = Counter(p["s"] for p in data)
@@ -65,24 +67,12 @@ def apply_layout(page, data):
     original = re.search(r'<section class="hero">.*?</section>', page, re.S)
     if not original:
         raise ValueError("기존 hero 섹션을 찾을 수 없습니다.")
-    def original_text(name):
-        m = re.search(rf'<p class="{name}">(.*?)</p>', original[0], re.S)
-        return m[1] if m else ""
-    cover = f'''<section class="mk-cover" aria-labelledby="mk-title">
-  <div class="mk-lead">
-    <div class="mk-covercopy">
-      <p class="mk-issue">2026년 12월 · 겨울호</p>
-      <h1 id="mk-title"><span data-day="낮도깨비의" data-night="밤도깨비의">밤도깨비의</span>겨울 장보기</h1>
-      <p class="mk-intro">창가의 문풍지부터 책상 위 작은 트리까지. 겨울 살림에 필요한 물건을 한자리에 모았어요.</p>
-      <div class="mk-actions"><a href="#s-reels">릴스 구경하기</a><button type="button" data-mk-category="all">전체 상품 보기</button></div>
-    </div>
-    <figure class="mk-stage"><img src="{BASE}assets/brand/dokkaebi-santa-3d.webp" width="480" height="480" alt="도깨비방망이를 든 산타 도깨비" loading="eager" fetchpriority="high"></figure>
-  </div>
-  <div class="mk-under"><details><summary>이번 호 편집일기</summary><p>{original_text("stand")}</p><p>{original_text("trust")}</p><p class="disc">{original_text("disc")}</p></details>
-    <a href="#s-life">생활 혜택 4가지</a><a href="#s-toss">토스 하루특가 5가지</a><a href="https://myeongdangjari.com" target="_blank" rel="noopener noreferrer">명당자리 바로가기</a>
-  </div>
-</section>
-<nav class="mk-depts" aria-labelledby="mk-dept-title"><h2 id="mk-dept-title">장별로 둘러보기</h2><ul class="mk-deptlist">{"".join(categories)}</ul></nav>'''
+    # 2026-12-10 — 표지(매거진 커버) 자리에 쇼핑몰 히어로와 카테고리 탭·상품 그리드를 세운다.
+    # 상품·링크·장·#p= 딥링크는 손대지 않고 첫 화면의 옷만 바꾼다.
+    labels = {k: v for k, v, _ in CATEGORIES}
+    hero, shop, shop_css, shop_js = shop_front.render(
+        data, labels, toss_items or [], details or {}, best_notes or {})
+    cover = hero + shop + f'''<nav class="mk-depts" aria-labelledby="mk-dept-title"><h2 id="mk-dept-title">장별로 둘러보기</h2><ul class="mk-deptlist">{"".join(categories)}</ul></nav>'''
     page = page[:original.start()] + cover + page[original.end():]
     page = page.replace('<div class="tin" role="tablist">', '<div class="tin"><div class="mk-tabgroup" role="tablist" aria-label="시장 화면">', 1)
     nav_end = page.index("</div>", page.index('id="tab-b"'))
@@ -102,4 +92,7 @@ def apply_layout(page, data):
     page = page.replace('<ul class="rail"', '<ul id="mk-rail" class="rail"',1)
     css = (folder/"market-layout.css").read_text(encoding="utf8")
     js = (folder/"market-layout.js").read_text(encoding="utf8")
-    return configure_stats(apply_brand(remove_remote_fonts(page))).replace("</style>", css+"\n</style>", 1).replace("</body>", "<script>\n"+js+"\n</script>\n</body>", 1)
+    page = (configure_stats(apply_brand(remove_remote_fonts(page)))
+            .replace("</style>", shop_css + "\n" + css + "\n</style>", 1)
+            .replace("</body>", "<script>\n" + shop_js + "\n" + js + "\n</script>\n</body>", 1))
+    return page

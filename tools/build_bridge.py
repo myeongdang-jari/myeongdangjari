@@ -1275,7 +1275,7 @@ def build():
     # 둘째 탭을 알아서 열어 주므로, 기존 #s-… 링크와 검색동작은 그대로 살아 있다.
     out.append(f"""<nav class="tabs" aria-label="화면 고르기">
   <div class="tin" role="tablist">
-    <button class="tab" id="tab-a" type="button" role="tab" aria-selected="true" aria-controls="pane-a">오늘의 릴스 · 혜택</button>
+    <button class="tab" id="tab-a" type="button" role="tab" aria-selected="true" aria-controls="pane-a">쇼핑몰 홈</button>
     <button class="tab" id="tab-b" type="button" role="tab" aria-selected="false" aria-controls="pane-b">전체 상품 <span class="tn">{len(data)}</span></button>
   </div>
 </nav>
@@ -1520,7 +1520,7 @@ def build():
     var t = n.getAttribute(isNight ? 'data-night' : 'data-day');
     if(t) n.textContent = t;
   });
-  document.title = brandName + (isNight ? ' — 잠들기 전, 믿고 둘러보는 살림' : ' — 오늘 하루, 믿고 골라 담는 살림');
+  document.title = brandName + ' — 리뷰로 고른 겨울 살림, 한 번에';
 
   function $(id){ return document.getElementById(id); }
   function el(tag, cls, txt){ var n = document.createElement(tag); if(cls) n.className = cls; if(txt != null) n.textContent = txt; return n; }
@@ -1553,7 +1553,7 @@ def build():
   /* 해시(#s-…)로 들어오면 그 장이 있는 탭을 먼저 연다 — 생황·릴스·베스트는 1번, 나머지 장은 2번 */
   function tabForHash(h){
     if(!h || h.indexOf('#s-') !== 0) return null;
-    return (h === '#s-reels' || h === '#s-life' || h === '#s-best' || h === '#s-toss') ? 'a' : 'b';
+    return (h === '#s-reels' || h === '#s-life' || h === '#s-best' || h === '#s-toss' || h === '#s-deals' || h === '#s-shop-top') ? 'a' : 'b';
   }
   function revealHash(){
     var h = location.hash, want = tabForHash(h);
@@ -1905,7 +1905,7 @@ def build():
     js = (patch_dir / "market.js").read_text(encoding="utf-8")
     page = page.replace("</style>", css + "\n</style>", 1)
     page = page.replace("</body>", "<script>\n" + js + "\n</script>\n</body>", 1)
-    page = apply_layout(page, data)
+    page = apply_layout(page, data, toss_items=TOSS_ITEMS, details=DETAILS, best_notes=BEST_NOTES)
     INDEX.write_text(page, encoding="utf-8")
     print(f"built index.html — {len(data)} items, build:{digest}")
 
