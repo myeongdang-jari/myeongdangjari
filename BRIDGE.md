@@ -38,6 +38,7 @@
 - 2026-12-07 갱신: 유튜브 쇼츠 30일·10만 검증 2건 — 다이소에서 3.5g 앰플형으로 소개된 김정문알로에 큐어 인텐시브 2X 크림 50g과, 다이소 앰플밤으로 소개된 헤어플러스 단백질 본드 앰플 헤어에센스 145ml 2개를 더해 상품 126건·장 10개가 됐습니다. 근거는 「내복 대신 이거 신으세요! 다이소 겨울 필수템 3가지」(210,554회 · 2026-11-27)와 「아직 잘 모르는! 다이소 찐 찐 꿀템 BEST3」(267,641회 · 2026-11-28)입니다. 두 건 모두 파트너스 콘솔 「상품 링크 > 상품 검색」에서 직접 단축 링크를 발급해 상품 ID(4547762840 · 8239472865)를 대조했고, 쿠팡 검색 결과에서 상품평(18,488 · 23,233)·평점(5)·배송(오늘도착) 표시를 확인했습니다. 등록 링크 전수 점검은 자기클릭 금지 지시에 따라 단축 링크를 직접 열지 않았고, 상품 ID와 쿠팡 검색으로 대표 상품만 확인했습니다.
 - 2026-12-08 갱신: 쇼츠 검증 2건 — 유튜브 「쿠팡맨 일주일에 20번 만나는 사람의 쿠팡 추천템!」(뽀큐트 · 조회수 12만회 · 6일 전 · 영상 속 쿠팡 쇼핑좌표 12개 제품)에 걸린 **ORIVO 올스텐 304 접이식 설거지 식기건조대(2단)**와 **유노하나 입욕 파우더 400g 4개**를 더해 상품 128건·장 10개가 됐습니다. 두 건 모두 파트너스 콘솔 「상품 링크 > 상품 검색」에서 직접 단축 링크를 발급해 상품 ID(9709115628 · 84014322)를 대조했고, 이날은 쿠팡 상품 페이지가 열려 상품평(46 · 4,037), 평점 분포(최고 94% · 88%), 배송(내일 12/9 도착 보장·무료배송), 베스트 후기까지 직접 실측해 evidence에 적었습니다. 같은 회차에 `crank-radio`의 만료된 배송값(12/4 도착 예정)을 2026-12-08 실측값(상품평 818 · 최고 76% · 무료배송 12/12(토) 도착 예정 · 한 달 7,000명 이상 구매, 로켓직구)으로 갱신했습니다. 또 evidence에 **`last_used`(마지막 SNS 사용일)** 항목을 새로 두어 `heated-boots`·`crank-radio`는 2026-12-08, `lantern-powerbank`는 2026-12-07로 적었습니다 — 다음 상품 글에서 가장 오래 안 쓴 상품을 고를 때 이 값을 씁니다.
 - 2026-12-09 갱신: 대표님 지시「토스 있잖아 바로 깃에도 상품 등록해주고」에 따라 **「토스 하루특가」 띠(`#s-toss`)** 를 첫 화면 「오늘의 횡재칸」 아래에 새로 세웠습니다. 쿠팡 130건과 겹치지 않는 토스쇼핑 특가 먹거리 5종 — 스파클 생수 무라벨 500ml 60병 · 맛꾼 구운란 대란 30구 · 롯데칠성 펩시 제로슈거 라임 245ml 30개 · 3대째 달인 광천김 4g 40봉 · 풀무원 하루귀리 무라벨 500ml 20개입니다. 링크 5건은 토스쇼핑 쉐어링크 콘솔(sharelink.toss.im)의 「추천 링크 > 링크 발급」에서 직접 발급했고, 각 링크를 열어 상품명·평점·상품평 수가 일치하는 것을 확인했습니다. 평점과 상품평 수는 2026-12-09 상품 페이지 실측값만 적었고 가격 숫자는 쓰지 않았습니다. 토스 링크는 쿠팡 상품 카드와 달리 「토스에서 보기」 버튼과 토스쇼핑 쉐어링크 대가성 고지를 따로 답니다. 상품 데이터는 쿠팡 JSON(#d)이 아니라 `tools/build_bridge.py`의 `TOSS_ITEMS`에 있으므로, 매일 10:00 쿠팡 상품을 늘려 다시 빌드해도 이 띠는 그대로 남습니다.
+- 2026-12-10 갱신: 겨울 외출 2건 — **스탠리 휴대용 커피 보온병 236ml(화이트)**와 **스피디 양면발열 손난로 겸용 보조배터리 5200mAh(SPE-B2DHWP01, 블루)** 를 더해 상품 132건·장 10개가 됐습니다. 두 건 모두 파트너스 콘솔 「상품 링크 > 상품 검색」에서 직접 단축 링크를 발급해 302 목적지 상품 ID(8721944737 · 9284687817)와 itemId·vendorItemId를 대조했고, 콘솔 표시 가격(21,960원 ← 23,810원 · 8,990원 ← 29,660원)과 상품 사진(492x492)을 확인했습니다. ①은 대표님이 지정한 스탠리 미니 보틀 7oz(207ml) 레퍼런스(@pickvault9 `Dguu6s6Eqms`)를 확인하려 했으나 그 영상이 이날 재생 불가(비공개·지역 제한)였고, 쿠팡 국내 카탈로그에도 207ml가 없어 **같은 브랜드의 236ml 병형 모델로 등록**했습니다(용량·모델이 다르다는 점을 카드·상세에 명시). ②는 「손난로 보조배터리」 콘솔 검색 60건 중 쿠팡랭킹순 상위권이면서 만 원 이하인 항목으로 골랐습니다. 이날은 쿠팡 상품 페이지가 IP 단위로 차단되어 두 건 모두 상품평·배송·재고를 실측하지 못했고, 그 사실을 evidence의 `unverified`에 적었습니다. 등록 링크는 자기클릭 금지 지시에 따라 직접 열지 않았습니다.
 - 문구 규칙: 가격 숫자·최저가·써 본 척·효과 장담·이모지 없이 씁니다.
 - 2026-12-09 갱신(2차): 대표님 지시「우리 캐러셀(v3 스튜디오)은 계속 깎아서 git에 파는 것들도 상세 페이지 우리가 다 바꾸고」에 따라 **상품 상세를 110%로 넓혔습니다(1차 10종)**. 상세 데이터는 `data/details.json`에 상품 id별로 두고(kicker·두 줄 헤드라인·이유·스펙·고르는 기준·장점/주의점·비교표·이런 분께·출처 각주), 클로드 API(`claude-sonnet-5-5`)로 초안을 쓴 뒤 응답의 수치·구성만 실측값으로 대조했습니다. 이 파일은 `tools/build_bridge.py`가 읽어 페이지에 `<script id="dd">`로 싣고, 토스 5종은 `TOSS_ITEMS`에 `id`를 붙여 `<script id="toss">`로 함께 내보냅니다. 상품 카드의 「쿠팡에서 보기」 아래에 **「상세 보기 · 스펙·장단점」** 버튼이 생겼고(카드 사진·상품명 클릭은 지금처럼 상세 시트), 상세 모달의 「이런 물건이에요」 아래에 스펙 표·번호형 고르는 기준·✓장점/✕주의점·비교표·이런 분께·각주가 이어집니다. 1차 대상은 쿠팡 5종(한경희 욕실 온풍기 HAAN-4000 · 유니맥스 UPT-B3205W · 코멧 아기물티슈 100매 · 도브 크림바 12개입 · 하루온 붙이는 핫팩 20개)과 토스 하루특가 5종입니다. 이 10종은 스펙 표에 적힌 값이 상품명·상품 페이지 표기와 일치하고, 후기 인용문은 새로 만들지 않고 확인된 평점·상품평 수만 썼으며, 비교표는 경쟁사 수치 대신 “어떤 경우에 어느 쪽”이라는 선택 기준으로 썼습니다. 토스 카드의 상세 모달은 CTA가 「토스에서 보기」, 아래 고지도 토스쇼핑 쉐어링크 문구로 바뀝니다. 카드·장·상품 수(130건·10장·토스 5종)와 `#p=` 딥링크는 그대로이고, 새 상품에 상세를 붙일 때는 `data/details.json`에 id를 추가한 뒤 다시 빌드하면 됩니다.
 - 문구 규칙: 가격 숫자·최저가·써 본 척·효과 장담·이모지 없이 씁니다.- 2026-12-01 갱신(3차): 대표님 지시「배너 걸려면 광고쪽 이미지도 붙여야지 · 첫페이지 릴스랑 배너만 놓고 다른 탭에서 구매 · 쿠팡 파트너스 고지 · 낮도깨비/밤도깨비」를 한 번에 반영했습니다. ① 생활 큐레이션 4장에 배너 이미지(`img/life/life-pickleplus.jpg` · `life-fastfive.jpg` · `life-towncar.jpg` · `life-hanwha.jpg`, 1200×750 JPEG)를 붙이고 피클플러스 카드에 공식 사이트(https://pickle.plus, 2026-12-01 200 확인) 링크를 더했습니다. ② 첫 화면을 「오늘의 릴스 · 혜택」과 「전체 상품 102」 두 탭으로 나눠 히어로·릴스·생활 배너·쿠팡 베스트 4장만 보이게 했습니다. ③ 상품평이 가장 많은 4종(화장지 270,420 · 꿀호떡 14,035 · 온수매트 11,069 · 동파 열선 1,146)을 「오늘의 횡재칸 — 먼저 집는 사람이 임자」 베스트 후기 한 줄과 함께 첫 화면 링크 카드로 놓았습니다. ④ 쿠팡 파트너스 고지 문구를 「이 페이지의 쿠팡 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.」로 상단 바·푸터·상세에 통일했습니다. ⑤ 한국 시간 06~19시는 「명당 낮도깨비 시장」, 20~05시는 「명당 밤도깨비 시장」으로 헤더·히어로·타이틀이 자동으로 바뀝니다. 상품 102건·장 9개·릴스 46편은 그대로입니다.
@@ -1181,2667 +1182,2722 @@
 - 상품 링크: https://link.coupang.com/a/jiQM5gzVYW
 - 사진: img/products/yunohana-bath-powder-400g-4.jpg
 
-```json[[
- {
-  "id": "partition-heater",
-  "name": "홈플래닛 접이식 파티션 히터, D2401, 그레이",
-  "partners_link": "https://link.coupang.com/a/iIEIHsSHfM",
-  "image": "img/products/partition-heater.jpg",
-  "account": "ads",
-  "category": "겨울 난방·방풍",
-  "hook": "책상 아래로 시린 발목과 무릎만 따로 감싸 주는 접이식 발난로입니다.",
-  "summary": [
-   "삼면을 세워 찬 공기를 막고 원적외선 면발열로 데우는 방식이라 바람이 일지 않습니다. 쓰지 않을 때는 접어 세워 둘 수 있습니다."
-  ],
-  "search_keyword": "접이식 파티션 히터"
- },
- {
-  "id": "electric-blanket",
-  "name": "HanilMedical 탄소열선 고급 전기요 HL-D205(25), 북극곰, M",
-  "partners_link": "https://link.coupang.com/a/iCGTm4Ipcy",
-  "image": "img/products/electric-blanket.jpg",
-  "account": "ads",
-  "category": "겨울 난방·방풍",
-  "hook": "잠자리에 들기 전 이불 속을 미리 데워 두는 탄소열선 전기요입니다.",
-  "summary": [
-   "탄소 열선을 촘촘히 넣어 온도가 고르게 퍼지고, 켜 둔 지 오래되면 스스로 꺼집니다. 세탁이 되는 소재라 겨울이 끝난 뒤 손질도 간단합니다."
-  ],
-  "search_keyword": "한일의료기 전기요"
- },
- {
-  "id": "wind-pack",
-  "name": "에코와이드 끼우는 문풍지 창문 틈새막이 외풍 창틀 바람막이 L, 4개",
-  "partners_link": "https://link.coupang.com/a/iCGEleYKcK",
-  "image": "img/products/wind-pack.jpg",
-  "account": "ads",
-  "category": "겨울 난방·방풍",
-  "hook": "창틀 홈에 끼워 넣기만 하면 창문 틈으로 드는 바람을 줄여 줍니다.",
-  "summary": [
-   "접착제나 공구 없이 창틀 레일 홈에 끼우는 방식이라 이사 갈 때도 떼어 다시 쓸 수 있습니다. 네 개들이라 방마다 나눠 끼우기 좋습니다."
-  ],
-  "search_keyword": "창문 틈새막이"
- },
- {
-  "id": "bubble-wrap",
-  "name": "뽁순이 3중 뽁뽁이 단열에어캡, 1개",
-  "partners_link": "https://link.coupang.com/a/iIEMwhrXoW",
-  "image": "img/products/bubble-wrap.jpg",
-  "account": "ads",
-  "category": "겨울 난방·방풍",
-  "hook": "창유리에 붙여 방 안 온기가 밖으로 빠져나가는 것을 줄이는 단열 시트입니다.",
-  "summary": [
-   "3중 에어캡 구조가 공기층을 만들어 유리에서 오는 냉기를 덜어 줍니다. 물만 뿌려 붙이는 방식이라 뜯어낼 때도 자국이 남지 않습니다."
-  ],
-  "search_keyword": "단열 뽁뽁이"
- },
- {
-  "id": "door-curtain",
-  "name": "유미코 겨울 현관 자석 방풍커튼, 1개",
-  "partners_link": "https://link.coupang.com/a/iIEQEbGvW8",
-  "image": "img/products/door-curtain.jpg",
-  "account": "ads",
-  "category": "겨울 난방·방풍",
-  "hook": "문을 여닫을 때마다 복도 한기가 밀려오는 현관에 두르는 자석 커튼입니다.",
-  "summary": [
-   "가운데가 자석으로 붙어 사람이 지나가면 스스로 닫히고, 문틀에 벨크로로 걸어 못을 쓰지 않습니다. 안감이 두툼해 바람을 막아 줍니다."
-  ],
-  "search_keyword": "현관 방풍커튼"
- },
- {
-  "id": "weatherstrip",
-  "name": "코멧 국내생산 사계절 우레탄 문풍지 3M, 5개",
-  "partners_link": "https://link.coupang.com/a/iIESNRkMGO",
-  "image": "img/products/weatherstrip.jpg",
-  "account": "ads",
-  "category": "겨울 난방·방풍",
-  "hook": "문과 창문 틈에 붙여 바람이 새는 자리를 막는 접착식 우레탄 폼입니다.",
-  "summary": [
-   "말랑한 우레탄이라 울퉁불퉁한 틈에도 모양대로 밀착되고 계절 상관없이 쓸 수 있습니다. 3M씩 다섯 롤이라 문마다 나눠 붙이기 좋습니다."
-  ],
-  "search_keyword": "문풍지"
- },
- {
-  "id": "humidifier",
-  "name": "홈플래닛 초음파 가습기 4L, RD210/화이트",
-  "partners_link": "https://link.coupang.com/a/iIE620JWfI",
-  "image": "img/products/humidifier.jpg",
-  "account": "ads",
-  "category": "겨울 난방·방풍",
-  "hook": "난방으로 건조해진 방 공기에 물안개를 채우는 4L 초음파 가습기입니다.",
-  "summary": [
-   "물통을 위에서 열어 바로 채우고, 본체와 통이 분리돼 안쪽까지 씻을 수 있습니다. 통이 커서 물을 채우는 일이 잦지 않습니다."
-  ],
-  "search_keyword": "가습기 4L"
- },
- {
-  "id": "hand-warmer",
-  "name": "하루온 군인핫팩 포켓용 대용량 핫팩 160g, 30개",
-  "partners_link": "https://link.coupang.com/a/iCGMOaYd52",
-  "image": "img/products/hand-warmer.jpg",
-  "account": "ads",
-  "category": "출퇴근·차량",
-  "hook": "주머니에 넣고 하루를 버티는 대용량 포켓 핫팩입니다.",
-  "summary": [
-   "160g 큰 사이즈라 온기가 오래갑니다. 30개입 한 상자라 아침에 하나씩 챙겨 나가기 좋습니다."
-  ],
-  "search_keyword": "하루온 핫팩"
- },
- {
-  "id": "balaclava",
-  "name": "라세르 겨울 방한 기모 바라클라바",
-  "partners_link": "https://link.coupang.com/a/iIEUEDeUua",
-  "image": "img/products/balaclava.jpg",
-  "account": "ads",
-  "category": "출퇴근·차량",
-  "hook": "목부터 정수리까지 한 번에 감싸는 기모 바라클라바입니다.",
-  "summary": [
-   "얼굴 둘레에 기모 안감을 넣어 찬 바람이 목덜미로 들어오는 것을 줄입니다. 헬멧이나 모자 안에 같이 쓸 수 있는 두께입니다."
-  ],
-  "search_keyword": "방한 바라클라바"
- },
- {
-  "id": "anti-fog",
-  "name": "소낙스 김서림 방지제 관리용품, 500ml, 1개",
-  "partners_link": "https://link.coupang.com/a/iIE2GCK1TM",
-  "image": "img/products/anti-fog.jpg",
-  "account": "ads",
-  "category": "출퇴근·차량",
-  "hook": "겨울 아침 차에 오르면 앞유리에 서리는 김을 줄여 주는 코팅제입니다.",
-  "summary": [
-   "유리 안쪽에 뿌려 닦아 두면 수증기가 맺히는 자리가 줄어듭니다. 500ml라 한 겨울 내내 차 한 대에 쓰기 넉넉합니다."
-  ],
-  "search_keyword": "김서림 방지제"
- },
- {
-  "id": "ice-scraper",
-  "name": "깔끔조아 스크래치 없는 회전형 길이조절 차량용 성에제거기, 1개",
-  "partners_link": "https://link.coupang.com/a/iIE47Fx8DY",
-  "image": "img/products/ice-scraper.jpg",
-  "account": "ads",
-  "category": "출퇴근·차량",
-  "hook": "손이 닿지 않는 앞유리 가운데까지 밀어 내는 길이조절 스크래퍼입니다.",
-  "summary": [
-   "손잡이 각도가 돌아가고 길이가 늘어나 차 높이에 맞춰 쓸 수 있습니다. 브러시가 함께 달려 눈과 성에를 한 번에 정리합니다."
-  ],
-  "search_keyword": "차량 성에제거기"
- },
- {
-  "id": "sink-splash",
-  "name": "달팽이리빙 퀴진드마망 실리콘 씽크대 물막이, 크림화이트, 1개",
-  "partners_link": "https://link.coupang.com/a/iIEWfbNl0e",
-  "image": "img/products/sink-splash.jpg",
-  "account": "ads",
-  "category": "주방·살림",
-  "hook": "설거지할 때 튀는 물이 옷과 바닥으로 가지 않게 세우는 실리콘 판입니다.",
-  "summary": [
-   "하단 흡착판으로 상판에 붙여 세우고, 말랑한 실리콘 재질이라 부딪혀도 소리가 나지 않습니다. 물때가 끼면 통째로 씻어 말리면 됩니다."
-  ],
-  "search_keyword": "싱크대 물막이"
- },
- {
-  "id": "oil-screen",
-  "name": "시샘 연마제없는 스텐 다용도 기름방지망, 33cm, 1개",
-  "partners_link": "https://link.coupang.com/a/iIEXV8gHw4",
-  "image": "img/products/oil-screen.jpg",
-  "account": "ads",
-  "category": "주방·살림",
-  "hook": "고기를 굽거나 튀길 때 튀는 기름을 막아 두는 스테인리스 망입니다.",
-  "summary": [
-   "촘촘한 망이라 김은 빠져나가고 기름은 막아 줍니다. 손잡이가 달려 있어 조리 중에도 집기 편합니다."
-  ],
-  "search_keyword": "기름튐 방지망"
- },
- {
-  "id": "drain-filter",
-  "name": "코멧 싱크대 배수구 거름망, 500개",
-  "partners_link": "https://link.coupang.com/a/iIFajZuk5A",
-  "image": "img/products/drain-filter.jpg",
-  "account": "take",
-  "category": "주방·살림",
-  "hook": "배수구에 끼워 음식물 찌꺼기와 머리카락을 한 번에 걸러 내는 망입니다.",
-  "summary": [
-   "한 장씩 끼워 쓰고 가득 차면 그대로 버리면 됩니다. 500장이라 몇 달은 다시 사러 가지 않아도 됩니다."
-  ],
-  "search_keyword": "배수구 거름망"
- },
- {
-  "id": "diatomite-mat",
-  "name": "코멧 홈 빨아쓰는 규조토 발매트, 베이지 타원, 1개",
-  "partners_link": "https://link.coupang.com/a/iIE0nWcz24",
-  "image": "img/products/diatomite-mat.jpg",
-  "account": "take",
-  "category": "욕실·위생",
-  "hook": "욕실에서 나와 젖은 발을 한 번만 디디면 물기를 빨아들이는 발매트입니다.",
-  "summary": [
-   "규조토가 섞인 연질 소재라 돌처럼 단단하지 않고 발에 부드럽습니다. 빨아서 말릴 수 있어 눅눅한 냄새 걱정이 덜합니다."
-  ],
-  "search_keyword": "규조토 발매트"
- },
- {
-  "id": "mold-gel",
-  "name": "홈스타 바르는 곰팡이 싹 세정제, 120ml, 2개",
-  "partners_link": "https://link.coupang.com/a/iIE8F8LqqO",
-  "image": "img/products/mold-gel.jpg",
-  "account": "take",
-  "category": "욕실·위생",
-  "hook": "줄눈과 실리콘 틈에 발라 두면 문지르지 않아도 곰팡이가 들뜨는 젤형 세정제입니다.",
-  "summary": [
-   "흘러내리지 않는 젤이라 벽면에도 붙어 있습니다. 뾰족한 노즐로 좁은 틈에 바로 짜 넣을 수 있습니다."
-  ],
-  "search_keyword": "곰팡이 제거 젤"
- },
- {
-  "id": "fish-cake",
-  "name": "효성어묵 부산옛날어묵 종합 (냉동), 1kg, 1개",
-  "partners_link": "https://link.coupang.com/a/iCGPZ9URPM",
-  "image": "img/products/fish-cake.jpg",
-  "account": "take",
-  "category": "겨울간식·식품",
-  "hook": "냉동실에 두고 국이나 떡볶이에 꺼내 쓰는 종합 어묵입니다.",
-  "summary": [
-   "사각·봉·야채 어묵이 섞여 있어 요리마다 골라 쓰기 좋습니다. 1kg이라 몇 번 나눠 먹을 양입니다."
-  ],
-  "search_keyword": "효성어묵 종합"
- },
- {
-  "id": "hoppang",
-  "name": "삼립 호빵 발효미종 단팥 + 피자, 97g, 12개입, 1세트",
-  "partners_link": "https://link.coupang.com/a/iSh2YrMnUi",
-  "image": "img/products/hoppang.jpg",
-  "account": "take",
-  "category": "겨울간식·식품",
-  "hook": "전자레인지나 찜기에 데워 겨울 저녁에 먹는 단팥, 피자 호빵입니다",
-  "summary": [
-   "단팥과 피자가 반씩 들어 있어 골라 먹기 좋습니다. 낱개 포장이라 먹을 만큼만 데우면 되고, 로켓프레시로 다음 날 새벽에 도착합니다."
-  ],
-  "search_keyword": "삼립 호빵"
- },
- {
-  "id": "boongeoppang",
-  "name": "비비고 단팥붕어빵 (냉동), 300g, 1개",
-  "partners_link": "https://link.coupang.com/a/iIFdE5NoCO",
-  "image": "img/products/boongeoppang.jpg",
-  "account": "take",
-  "category": "겨울간식·식품",
-  "hook": "에어프라이어에 돌리면 겉은 바삭하고 속은 뜨거운 냉동 붕어빵입니다.",
-  "summary": [
-   "팬에 기름을 두르지 않고 에어프라이어로 데울 수 있습니다. 300g 한 봉이라 아이 간식으로 부담 없는 양입니다."
-  ],
-  "search_keyword": "비비고 붕어빵"
- },
- {
-  "id": "hot-choco",
-  "name": "미떼 핫초코 오리지날, 30g, 30개입, 1개",
-  "partners_link": "https://link.coupang.com/a/iIFf8a2pjg",
-  "image": "img/products/hot-choco.jpg",
-  "account": "take",
-  "category": "겨울간식·식품",
-  "hook": "우유에 한 봉 풀면 되는 핫초코 30봉입니다.",
-  "summary": [
-   "개별 포장이라 한 잔씩 뜯어 타면 됩니다. 사무실이나 아이 간식으로 두고 쓰기 좋은 구성입니다."
-  ],
-  "search_keyword": "미떼 핫초코"
- },
- {
-  "id": "music-box",
-  "name": "홀리해요 크리스마스 오르골 무드등 플랫 스노우볼, 산타",
-  "partners_link": "https://link.coupang.com/a/iCIEE8o6uW",
-  "image": "img/products/music-box.jpg",
-  "account": "take",
-  "category": "홈·데코",
-  "hook": "손잡이를 들면 눈이 내리고 음악이 흐르는 납작한 스노우볼입니다.",
-  "summary": [
-   "세워 두거나 들고 다닐 수 있는 형태라 선반과 식탁 어디에나 놓입니다. 불을 켜면 은은한 무드등으로도 쓸 수 있습니다."
-  ],
-  "search_keyword": "크리스마스 오르골 스노우볼"
- },
- {
-  "id": "music-box-lamp",
-  "name": "스네몬 오르골 오로라 무드등, 핑크화이트",
-  "partners_link": "https://link.coupang.com/a/iIFhNLDGpw",
-  "image": "img/products/music-box-lamp.jpg",
-  "account": "take",
-  "category": "홈·데코",
-  "hook": "오로라 빛이 돌아가며 방 천장까지 물들이는 오르골 무드등입니다.",
-  "summary": [
-   "음악이 나오는 오르골에 오로라 조명이 함께 들어 있어 아이 방 취침등으로도 쓸 수 있습니다. 밝기를 낮춰 잠들 때 켜 두기 좋습니다."
-  ],
-  "search_keyword": "오르골 무드등"
- },
- {
-  "id": "mini-tree",
-  "name": "트윙클 크리스마스 미니 트리 풀세트 눈꽃 장식세트, 45cm",
-  "partners_link": "https://link.coupang.com/a/i5z0L7H14u",
-  "image": "img/products/mini-tree-45.jpg",
-  "account": "take",
-  "category": "홈·데코",
-  "hook": "45cm 미니트리, 장식까지 한 상자에 담아 오는 세트",
-  "summary": [
-   "45cm와 60cm 두 높이에 골드·레드·화이트 색을 골라 주문하는 미니 트리 풀세트입니다. 구매 후기에는 별·리본·눈꽃 오너먼트와 전구까지 함께 와서 따로 사러 갈 것이 없었다고 적혀 있고, 상품평이 사백 건 넘게 쌓였습니다. 내일 도착·무료배송으로 표시되며, 전구는 AA 건전지 두 개로 켜는 방식이라고 판매자가 답변했습니다."
-  ],
-  "search_keyword": "트윙클 크리스마스 미니 트리 풀세트 45cm",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측(2026-12-02 재확인)",
-   "checked": "2026-12-02",
-   "product_id": "9751935010",
-   "review_count": 507,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수와 분포(400명 이상 만족)만 확인했습니다.",
-   "price": "33,800원(웰컴백 쿠폰 표시가, 4일 남음)으로 표시 — 2026-11-30의 22,800원보다 올랐습니다. 결제 칸이 '100% 0원'으로 깨져 보이는 표시 오류가 있어 실제 결제가는 확정하지 못했습니다.",
-   "shipping": "무료배송 · 내일(12/3) 도착 예정 · 재고 있음(수량 선택 가능)",
-   "origin_note": "필수 표기 정보의 제조국 칸이 '한글로 기재해주세요'라는 안내문으로만 남아 있어 원산지는 확인하지 못했습니다.",
-   "replace_reason": "기존 `크리스마스 40cm 설레는 밤 완제 트리 풀세트`(6174854715)가 2026-11-30 일시품절(재입고 알림신청 상태)이라, 같은 05장에서 정상 판매 중인 미니 트리 풀세트로 교체했습니다."
-  }
- },
- {
-  "id": "fleece-blanket",
-  "name": "더자리 마이블랭킷 극세사 담요",
-  "partners_link": "https://link.coupang.com/a/iIFk7hUsDs",
-  "image": "img/products/fleece-blanket.jpg",
-  "account": "take",
-  "category": "홈·데코",
-  "hook": "소파에 두고 무릎 덮기 좋은 극세사 담요입니다.",
-  "summary": [
-   "촘촘한 극세사라 가볍고 부드럽습니다. 이불 위에 한 겹 더 덮거나 차에 두고 쓰기 좋습니다."
-  ],
-  "search_keyword": "극세사 담요"
- },
- {
-  "id": "electric-seat",
-  "name": "HanilMedical 1인용 전기방석 HL-100(20), 네이비, 450 x 450 mm",
-  "partners_link": "https://link.coupang.com/a/iJZa0xMjV6",
-  "image": "img/products/electric-seat.jpg",
-  "account": "take",
-  "category": "잠자리",
-  "hook": "소파나 의자에 앉아 있는 동안 엉덩이부터 따뜻하게 데우는 1인용 전기방석입니다.",
-  "summary": [
-   "전원을 넣으면 열선이 골고루 퍼지고, 쓰지 않을 때는 돌돌 말아 두면 됩니다. 등받이 의자나 소파 한쪽에 깔아 두기 좋은 크기입니다."
-  ],
-  "search_keyword": "전기방석 1인용"
- },
- {
-  "id": "k2-gloves",
-  "name": "K2 세이프티 히트플렉스 니트 장갑, 1세트, 블랙",
-  "partners_link": "https://link.coupang.com/a/iJZgIrr1O0",
-  "image": "img/products/k2-gloves.jpg",
-  "account": "ads",
-  "category": "출퇴근길",
-  "hook": "자전거 손잡이나 버스 손잡이를 잡는 아침, 손끝이 시린 것을 덜어 주는 니트 장갑입니다.",
-  "summary": [
-   "니트로 짠 장갑이라 손등에 닿는 감촉이 부드럽고, 두께가 두껍지 않아 가방이나 코트 주머니에 넣어 두기 좋습니다."
-  ],
-  "search_keyword": "K2 방한장갑"
- },
- {
-  "id": "kimchi",
-  "name": "종가 포기김치, 2.3kg, 1개",
-  "partners_link": "https://link.coupang.com/a/iJZojEkCYe",
-  "image": "img/products/kimchi.jpg",
-  "account": "take",
-  "category": "겨울 야식",
-  "hook": "김장을 직접 담그지 않는 집에서 겨울 내내 꺼내 먹기 좋은 포기김치입니다.",
-  "summary": [
-   "한 통으로 와서 김치통에 옮겨 담아 두면 됩니다. 국이나 찌개에 넣을 때도 한 포기씩 꺼내 쓰기 좋습니다."
-  ],
-  "search_keyword": "종가 포기김치"
- },
- {
-  "id": "radiator",
-  "name": "신일 컴팩트 라디에이터 5핀, SER-D5500KP",
-  "partners_link": "https://link.coupang.com/a/iJZvbm24om",
-  "image": "img/products/radiator.jpg",
-  "account": "take",
-  "category": "겨울 준비",
-  "hook": "보일러를 켜기엔 아까운 날, 방 하나만 데우는 전기 라디에이터입니다.",
-  "summary": [
-   "기름이 도는 방식이라 바람이 일지 않고 소리가 크지 않습니다. 바퀴가 달려 있어 방과 거실 사이를 옮겨 가며 쓸 수 있습니다."
-  ],
-  "search_keyword": "신일 라디에이터"
- },
- {
-  "id": "tokyotomi-heater",
-  "name": "토요토미 팬히터 LC-L53 풀세트 (국내 정품 A/S 가능) 도요토미, BLACK",
-  "partners_link": "https://link.coupang.com/a/iJZycVPxSu",
-  "image": "img/products/tokyotomi-heater.jpg",
-  "account": "ads",
-  "category": "별별템",
-  "hook": "캠핑하는 사람들이 먼저 찾는 일본식 팬히터입니다. 쿠팡에 정품으로 올라와 있습니다.",
-  "summary": [
-   "기름을 넣고 쓰는 난로라 환기에 신경 써야 하고, 무게가 있어 한 번 자리를 잡으면 거실 한쪽에 두고 쓰게 됩니다."
-  ],
-  "search_keyword": "토요토미 팬히터"
- },
- {
-  "id": "drone",
-  "name": "DJI Neo 2 플라이 모어 콤보 드론, 혼합색상, 1세트",
-  "partners_link": "https://link.coupang.com/a/iJZCB6mDYq",
-  "image": "img/products/drone.jpg",
-  "account": "ads",
-  "category": "별별템",
-  "hook": "손바닥만 한 크기로 하늘 사진을 남기는 드론입니다. 쿠팡 가전 코너에 이런 것도 있습니다.",
-  "summary": [
-   "본체와 조종기, 배터리가 함께 오는 구성입니다. 겨울 여행에서 위에서 찍은 사진을 남기고 싶을 때 눈에 들어오는 세트입니다."
-  ],
-  "search_keyword": "DJI Neo 2 드론"
- },
- {
-  "id": "premiere-projector",
-  "name": "삼성전자 The Premiere 프로젝터 웜 화이트 254~330cm 방문설치, SP-LPDU9SAXXKR",
-  "partners_link": "https://link.coupang.com/a/iJZGHOUWlM",
-  "image": "img/products/premiere-projector.jpg",
-  "account": "ads",
-  "category": "별별템",
-  "hook": "벽에 붙여 두고 쓰는 삼성 초단초점 프로젝터입니다. 장바구니에 담아 둘 수 있는 가전으로 쿠팡에 올라와 있습니다.",
-  "summary": [
-   "방문 설치로 배송되는 모델이라 자리를 잡아 주는 과정까지 포함되어 있습니다. 거실 벽 한 면을 화면으로 쓰고 싶을 때 비교해 볼 만한 상품입니다."
-  ],
-  "search_keyword": "삼성 더 프리미어 프로젝터"
- },
- {
-  "id": "frost-cover",
-  "name": "카템 3중 차단 마그네틱 성에방지 커버, 전차종, 1세트",
-  "partners_link": "https://link.coupang.com/a/iLFf9cx10m",
-  "image": "img/products/frost-cover.jpg",
-  "account": "take",
-  "category": "출퇴근길",
-  "hook": "아침에 성에를 긁는 대신 밤에 덮어 두는 앞유리 커버입니다.",
-  "summary": [
-   "자석과 문틈 고정 방식이라 덮어 두고 아침에 걷어 내면 됩니다. 사이드미러까지 함께 덮는 구성이라 유리에 앉은 성에를 밀어 내는 시간을 줄이는 쪽입니다."
-  ],
-  "search_keyword": "차량 성에방지커버"
- },
- {
-  "id": "heating-vest",
-  "name": "에쉬울프 USB 발열조끼 스마트 온열조끼, DR013",
-  "partners_link": "https://link.coupang.com/a/iLFuzgsa9k",
-  "image": "img/products/heating-vest.jpg",
-  "account": "take",
-  "category": "출퇴근길",
-  "hook": "보조배터리를 꽂으면 앞판과 뒷판이 데워지는 조끼입니다.",
-  "summary": [
-   "패딩 안에 껴입거나 단독으로 입고 다닐 수 있는 두께입니다. USB 연결 방식이라 쓰는 보조배터리 용량에 따라 사용 시간이 달라지고, KC 인증 표기가 있는지 확인해 두는 편이 좋습니다."
-  ],
-  "search_keyword": "USB 발열조끼"
- },
- {
-  "id": "electric-grill",
-  "name": "홈플래닛 반반 멀티 전기그릴(개별 온도 조절), AD-SK18",
-  "partners_link": "https://link.coupang.com/a/iLEWQmy5U4",
-  "image": "img/products/electric-grill.jpg",
-  "account": "take",
-  "category": "연말 홈파티",
-  "hook": "한쪽은 굽고 한쪽은 끓이는 반반 상판 전기그릴입니다.",
-  "summary": [
-   "좌우 온도를 따로 조절해 고기와 국물 요리를 같이 올려 둘 수 있습니다. 상판이 넓어 식탁 가운데에 두고 여러 명이 둘러앉기 좋습니다."
-  ],
-  "search_keyword": "반반 전기그릴"
- },
- {
-  "id": "fishbread-maker",
-  "name": "위즈웰 간식 메이커 3종 세트 붕어빵 + 와플 + 샌드위치, WSW-6137",
-  "partners_link": "https://link.coupang.com/a/iLE0sQqZEq",
-  "image": "img/products/fishbread-maker.jpg",
-  "account": "take",
-  "category": "겨울 간식",
-  "hook": "플레이트를 바꿔 끼우면 붕어빵, 와플, 샌드위치가 되는 전기 메이커입니다.",
-  "summary": [
-   "붕어빵틀과 와플판, 샌드위치판이 한 세트로 옵니다. 아이와 같이 반죽을 붓고 기다리는 겨울 방학 간식용입니다."
-  ],
-  "search_keyword": "붕어빵 메이커"
- },
- {
-  "id": "home-sauna",
-  "name": "[휴먼사우나] 로벤스 편백나무+히노끼 스톤찜질+좌훈+족욕찜질 원적외선 반신욕기, LPH-300",
-  "partners_link": "https://link.coupang.com/a/iLFmqwxj0C",
-  "image": "img/products/home-sauna.jpg",
-  "account": "ads",
-  "category": "별별템",
-  "hook": "집에 들이는 1인용 반신욕기입니다. 편백나무 안에서 앉는 자리와 스톤을 데우는 구조입니다.",
-  "summary": [
-   "원적외선 방식이라 물을 끓이지 않고 앉는 자리와 스톤을 데웁니다. 크기와 무게가 있어 둘 자리와 문 폭을 먼저 재 보고 정하는 편이 좋습니다."
-  ],
-  "search_keyword": "1인용 가정용 사우나"
- },
- {
-  "id": "snow-blower",
-  "name": "클라빈다 충전식 무선 전동 리튬 배터리 제설기 소형 다기능 휴대용 가정용 고출력 접이식, 1세트",
-  "partners_link": "https://link.coupang.com/a/iLF6x1Pvky",
-  "image": "img/products/snow-blower.jpg",
-  "account": "ads",
-  "category": "별별템",
-  "hook": "눈이 온 날 아침, 삽 대신 미는 충전식 제설기입니다.",
-  "summary": [
-   "충전 배터리로 눈을 밀어 내는 소형 제설기입니다. 배터리 포함 여부와 날개 폭이 값을 가릅니다. 같은 검색에 손에 드는 송풍기형이 섞여 나오니 상품 구분을 확인해 보세요."
-  ],
-  "search_keyword": "무선 제설기"
- },
- {
-  "id": "mini-dehumidifier",
-  "name": "EXTEDRG 제습기 2.8L 강력제습 가정용 저소음 원룸 미니 제습기, D9",
-  "partners_link": "https://link.coupang.com/a/iNjEeRx34C",
-  "image": "img/products/mini-dehumidifier.jpg",
-  "account": "take",
-  "category": "결로·습기",
-  "hook": "창틀에 물방울이 맺히는 날, 방 안 물을 물통으로 모으는 작은 제습기입니다.",
-  "summary": [
-   "옷장이나 욕실처럼 좁은 자리에 두는 2.8L 소형입니다. 물통이 차면 표시가 뜨고, 습도가 내려가면 스스로 멈춥니다."
-  ],
-  "search_keyword": "미니 제습기"
- },
- {
-  "id": "dehumidifier-12l",
-  "name": "롯데알미늄 제습기 12L, LDH-7000N",
-  "partners_link": "https://link.coupang.com/a/iNjUwx2rpA",
-  "image": "img/products/dehumidifier-12l.jpg",
-  "account": "take",
-  "category": "결로·습기",
-  "hook": "빨래를 널어 둔 방의 물을 하루 12L까지 빼내는 컴프레서 제습기입니다.",
-  "summary": [
-   "일일 제습량 12L, 사용면적 약 10평으로 표기된 모델입니다. 물통은 2L이고 연속배수 호스를 연결할 수 있어 물 비우는 일을 줄일 수 있습니다."
-  ],
-  "search_keyword": "가정용 제습기 12L"
- },
- {
-  "id": "winter-duvet",
-  "name": "코멧 홈 양면 극세사 솔리드 차렵이불",
-  "partners_link": "https://link.coupang.com/a/iNjFeUXyNw",
-  "image": "img/products/winter-duvet.jpg",
-  "account": "take",
-  "category": "겨울 침구",
-  "hook": "커버를 씌우지 않고 바로 덮는 겨울 극세사 차렵이불입니다.",
-  "summary": [
-   "솜이 안에 누벼 있어 이불커버 없이 쓰고, 빨래도 한 장만 하면 됩니다. 앞뒤 색이 달라 뒤집어 덮을 수 있습니다."
-  ],
-  "search_keyword": "극세사 차렵이불"
- },
- {
-  "id": "bathroom-heater",
-  "name": "한경희생활과학 PTC 온풍기 욕실 난방기 스탠드 벽걸이 전기히터, HAAN-4000(블랙)",
-  "partners_link": "https://link.coupang.com/a/iNkaGmHDW0",
-  "image": "img/products/bathroom-heater.jpg",
-  "account": "take",
-  "category": "욕실 난방",
-  "hook": "욕실 벽에 걸거나 세워 두고 샤워 전에 켜 두는 온풍기입니다.",
-  "summary": [
-   "벽에 걸거나 세워 두는 겸용형이라 좁은 욕실에서 놓을 자리를 골라 쓸 수 있습니다. 물이 닿는 곳에 두는 제품이라 설치 위치와 전원은 설명서를 따라 확인해 두는 편이 좋습니다."
-  ],
-  "search_keyword": "욕실 온풍기"
- },
- {
-  "id": "foot-spa",
-  "name": "이노크아든 사파이어 스파 족욕기, FM-505, 화이트",
-  "partners_link": "https://link.coupang.com/a/iNjK48KKbs",
-  "image": "img/products/foot-spa.jpg",
-  "account": "take",
-  "category": "겨울 발 보온",
-  "hook": "물을 받아 온도를 맞춰 두는 습식 족욕기입니다.",
-  "summary": [
-   "온도를 정해 두면 맞춰 가열하고, 바닥에 지압 롤러와 거품 기능이 있습니다. 고정형이라 둘 자리와 콘센트 위치를 먼저 정하는 편이 좋습니다."
-  ],
-  "search_keyword": "가정용 족욕기"
- },
- {
-  "id": "neck-massager",
-  "name": "제스파 플러스 목어깨 등 허리 마사지기, ZP187, 퍼플",
-  "partners_link": "https://link.coupang.com/a/iNjJRe2DPU",
-  "image": "img/products/neck-massager.jpg",
-  "account": "take",
-  "category": "겨울 몸풀기",
-  "hook": "목에 걸치고 기대서 쓰는 목·어깨 마사지기입니다.",
-  "summary": [
-   "4개의 안마볼이 돌아가며 방향을 바꾸고, 온열을 함께 켤 수 있습니다. 15분이 지나면 스스로 꺼지고, 차량용 전원선이 함께 들어 있습니다."
-  ],
-  "search_keyword": "목어깨 마사지기"
- },
- {
-  "id": "filter-shower",
-  "name": "코멧 홈 파워수압 필터 샤워기 본품 + 필터 2개입, 실버",
-  "partners_link": "https://link.coupang.com/a/iNjGtwDojc",
-  "image": "img/products/filter-shower.jpg",
-  "account": "take",
-  "category": "욕실",
-  "hook": "헤드 안쪽 필터로 물을 한 번 거르는 샤워기입니다.",
-  "summary": [
-   "본체와 필터 2개가 한 세트로 옵니다. 필터는 2~3개월 주기로 갈아 끼우고, 수압을 올려 주는 판이 들어 있습니다."
-  ],
-  "search_keyword": "필터 샤워기"
- },
- {
-  "id": "firewood-stove",
-  "name": "아웃도어웍스 화목난로, OW200",
-  "partners_link": "https://link.coupang.com/a/iNjIJWmvVk",
-  "image": "img/products/firewood-stove.jpg",
-  "account": "ads",
-  "category": "별별템",
-  "hook": "장작을 넣고 불을 보는 캠핑용 화목난로입니다.",
-  "summary": [
-   "연통과 함께 세팅하는 스테인리스 난로입니다. 불을 쓰는 제품이라 실내에서는 환기와 설치 자리, 소방 안전을 먼저 확인해야 합니다."
-  ],
-  "search_keyword": "캠핑 화목난로"
- },
- {
-  "id": "thermos-lunchbox",
-  "name": "써모스 일체형 대용량 보온도시락 + 보온백 + 수저 세트, 샌드베이지, 1개",
-  "partners_link": "https://link.coupang.com/a/iNGqzfSzhA",
-  "image": "img/products/thermos-lunchbox.jpg",
-  "account": "take",
-  "category": "주방·도시락",
-  "hook": "국물이나 반찬이 식지 않게 싸 가는 보온도시락입니다.",
-  "summary": [
-   "1500ml를 네 단으로 나눠 담는 일체형이고 보온백과 수저가 같이 옵니다. 보냉도 되는 제품으로 표기돼 있습니다."
-  ],
-  "search_keyword": "써모스 보온도시락"
- },
- {
-  "id": "advent-calendar",
-  "name": "오리온 크리스마스 어드벤트 캘린더 과자세트, 9종, 1세트",
-  "partners_link": "https://link.coupang.com/a/iNGrtQRPe8",
-  "image": "img/products/advent-calendar.jpg",
-  "account": "myeongjanae",
-  "category": "크리스마스",
-  "hook": "12월에 하루씩 열어 보는 크리스마스 달력입니다.",
-  "summary": [
-   "과자 9종이 들어 있는 혼합 세트입니다. 상자 겉면에 작은 문들이 있어 12월에 하나씩 열어 보는 방식입니다."
-  ],
-  "search_keyword": "어드벤트 캘린더"
- },
- {
-  "id": "heating-tent",
-  "name": "따수미 패브릭 난방텐트 3인용",
-  "partners_link": "https://link.coupang.com/a/iNGssAUnfM",
-  "image": "img/products/heating-tent.jpg",
-  "account": "take",
-  "category": "겨울 난방·방풍",
-  "hook": "침대 위에 씌워 방 하나만 덥히는 난방텐트입니다.",
-  "summary": [
-   "지퍼로 여닫고 바닥이 없는 구조라 침대 위에 덮어 쓰는 방식입니다. 3인용(킹) 크기로 나온 제품입니다."
-  ],
-  "search_keyword": "패브릭 난방텐트"
- },
- {
-  "id": "baby-wipes",
-  "name": "코멧 오리지널 유아용 아기물티슈 캡형, 100매입",
-  "partners_link": "https://link.coupang.com/a/iNGtoaNmy4",
-  "image": "img/products/baby-wipes.jpg",
-  "account": "myeongjanae",
-  "category": "생필품",
-  "hook": "한 장씩 뽑아 쓰는 아기물티슈입니다.",
-  "summary": [
-   "캡을 눌러 한 장씩 뽑는 캡형 100매입입니다. 상품평이 49만 개가 넘고 한 달에 10만 명 이상이 산 상품입니다."
-  ],
-  "search_keyword": "코멧 아기물티슈"
- },
- {
-  "id": "kids-balaclava",
-  "name": "우드피카 유아용 패치 바라클라바 넥워머",
-  "partners_link": "https://link.coupang.com/a/iNGukGGgi4",
-  "image": "img/products/kids-balaclava.jpg",
-  "account": "take",
-  "category": "겨울 방한",
-  "hook": "목부터 머리까지 한 번에 덮는 아동용 넥워머입니다.",
-  "summary": [
-   "단추로 여미는 아크릴 니트라 목도리처럼 풀리지 않습니다. 아동·유아용으로 나온 제품입니다."
-  ],
-  "search_keyword": "유아 바라클라바"
- },
- {
-  "id": "socks-5set",
-  "name": "퍼니스코 여성 겨울 수면 양말 5종 SET",
-  "partners_link": "https://link.coupang.com/a/iO8Bl4KKOa",
-  "image": "img/products/socks-5set.jpg",
-  "account": "take",
-  "category": "겨울 침구·수면",
-  "hook": "밤에 발이 시려 양말을 신고 자는 집에 두는 무압박 수면양말입니다.",
-  "summary": [
-   "밴딩을 세게 조이지 않아 신고 자도 발목에 자국이 덜 남습니다. 다섯 켤레가 한 세트라 빨아 가며 돌려 신기 좋습니다."
-  ],
-  "search_keyword": "여성 수면양말 5종"
- },
- {
-  "id": "socks-4set",
-  "name": "이지하임 4켤레 털빠짐없는 편안한 무압박 남녀공용 수면양말 세트",
-  "partners_link": "https://link.coupang.com/a/iO8FgfqG8O",
-  "image": "img/products/socks-4set.jpg",
-  "account": "take",
-  "category": "겨울 침구·수면",
-  "hook": "수면양말을 신고 나면 털이 묻어 나와 고민이던 집에 두는 네 켤레 세트입니다.",
-  "summary": [
-   "상품명에 털 빠짐을 줄인 소재로 표기돼 있습니다. 남녀공용으로 나와 온 가족이 나눠 신을 수 있습니다."
-  ],
-  "search_keyword": "무압박 수면양말 4켤레"
- },
- {
-  "id": "hotpack-attach",
-  "name": "하루온 붙이는 핫팩 50g 10개입, 2개",
-  "partners_link": "https://link.coupang.com/a/iO8CicdLVc",
-  "image": "img/products/hotpack-attach.jpg",
-  "account": "take",
-  "category": "겨울 방한",
-  "hook": "옷 안쪽에 붙여 두면 손에 쥐지 않아도 등과 배가 따뜻한 핫팩입니다.",
-  "summary": [
-   "10개입 봉지 두 개로 오는 구성입니다. 상품평이 5만 2천 개가 넘고, 최근 한 달 사이 7천 명 이상이 산 것으로 표시돼 있습니다."
-  ],
-  "search_keyword": "하루온 붙이는 핫팩"
- },
- {
-  "id": "dish-soap",
-  "name": "순샘 구연산 자몽향 주방세제 리필, 1.4L, 3개",
-  "partners_link": "https://link.coupang.com/a/iO8DtBKacu",
-  "image": "img/products/dish-soap.jpg",
-  "account": "take",
-  "category": "살림·세제",
-  "hook": "설거지할 때 기름이 잘 빠지지 않아 세제를 더 짜게 되는 집에 두는 리필입니다.",
-  "summary": [
-   "1.4L 리필 세 통 구성입니다. 구연산이 들어간 자몽향 세제로 표기돼 있습니다."
-  ],
-  "search_keyword": "순샘 주방세제 리필"
- },
- {
-  "id": "drying-rack",
-  "name": "코멧 홈 접이식 대형 빨래건조대, 그레이, 1개",
-  "partners_link": "https://link.coupang.com/a/iO8Eo2uBq0",
-  "image": "img/products/drying-rack.jpg",
-  "account": "take",
-  "category": "살림·빨래",
-  "hook": "겨울엔 밖에 못 널어 거실에 건조대를 펴 두게 되는 집에 두는 접이식 건조대입니다.",
-  "summary": [
-   "쓰지 않을 때는 접어 세워 둘 수 있습니다. 상품평이 2만 2천 개가 넘는 상품입니다."
-  ],
-  "search_keyword": "코멧 접이식 빨래건조대"
- },
- {
-  "id": "dyson-airwrap",
-  "name": "다이슨 에어랩 id 멀티 스타일러 앤 드라이어, 161845-01, 블루 + 코퍼",
-  "partners_link": "https://link.coupang.com/a/iO8Gt4yyfk",
-  "image": "img/products/dyson-airwrap.jpg",
-  "account": "ads",
-  "category": "뷰티·가전",
-  "hook": "겨울 외출 전에 머리를 말리고 모양까지 잡고 싶다는 말이 나올 때 눈에 들어오는 기계입니다.",
-  "summary": [
-   "본체와 여러 가지 헤드가 함께 오는 구성입니다. 머리를 말리는 일과 모양을 잡는 일을 한 자리에서 끝내는 쪽입니다."
-  ],
-  "search_keyword": "다이슨 에어랩"
- },
- {
-  "id": "massage-chair",
-  "name": "제스파 컴포르테 안마의자 + 전용 러그 방문설치, ZPC2034(안마의자), ZP540(러그), 퓨어화이트",
-  "partners_link": "https://link.coupang.com/a/iO8HqggG16",
-  "image": "img/products/massage-chair.jpg",
-  "account": "ads",
-  "category": "가전·설치",
-  "hook": "퇴근하고 소파 대신 앉겠다고 하는 자리에 놓는 전신 안마의자입니다.",
-  "summary": [
-   "안마의자와 전용 러그가 함께 오고 방문 설치로 배송됩니다. 크기와 무게가 있어 둘 자리와 문 폭을 먼저 재 보고 정하는 편이 좋습니다."
-  ],
-  "search_keyword": "제스파 컴포르테 안마의자"
- },
- {
-  "id": "homstar-pink",
-  "name": "홈스타 핑크파워 욕실 찌든때 클리너, 750ml, 2개",
-  "partners_link": "https://link.coupang.com/a/iQCW1zM8US",
-  "image": "img/products/homstar-pink.jpg",
-  "account": "take",
-  "category": "욕실·위생",
-  "hook": "욕실 타일과 줄눈의 찌든 때에 뿌려 두는 거품형 세정제입니다.",
-  "summary": [
-   "분사대가 달린 750ml 두 통 구성입니다. 거품을 붙여 두었다가 물로 헹구는 방식으로 쓰고, 욕실과 주방에 한 통씩 나눠 둘 수 있습니다."
-  ],
-  "search_keyword": "홈스타 핑크파워",
-  "evidence": {
-   "shorts_url": "https://www.youtube.com/shorts/ln-Zo04IiU4",
-   "views": 5600000,
-   "uploaded": "2026-08-12",
-   "store_word": "다이소",
-   "why_coupang": "영상에서 이 제품은 다이소보다 쿠팡이 더 저렴하다고 짚었습니다. 두 통 구성으로 한 번에 받는 쪽입니다."
-  }
- },
- {
-  "id": "shower-rod-shelf",
-  "name": "물빠짐 샤워봉 거치 선반 + 보조캡 3종 + 방수테이프 세트, 화이트, 1세트",
-  "partners_link": "https://link.coupang.com/a/iQC1PH3waW",
-  "image": "img/products/shower-rod-shelf.jpg",
-  "account": "take",
-  "category": "욕실 수납",
-  "hook": "샤워봉에 걸어 물이 빠지는 자리에 두는 선반입니다.",
-  "summary": [
-   "샤워봉에 걸어 고정하는 방식이라 타공 없이 설치합니다. 바닥이 물빠짐 구조라 샴푸병 밑에 물이 고이지 않고, 보조캡과 방수테이프가 함께 옵니다."
-  ],
-  "search_keyword": "샤워봉 선반",
-  "evidence": {
-   "shorts_url": "https://www.youtube.com/shorts/ln-Zo04IiU4",
-   "views": 5600000,
-   "uploaded": "2026-08-12",
-   "store_word": "다이소",
-   "why_coupang": "샤워봉에 거는 방식이라 타공 없이 쓰고, 보조캡과 방수테이프까지 한 세트로 옵니다."
-  }
- },
- {
-  "id": "bathroom-shelf-set",
-  "name": "다용도 무타공 욕실 수납선반 6종 세트 일자형 드라이기 거치대 비누받침대 칫솔걸이, 화이트, 1세트",
-  "partners_link": "https://link.coupang.com/a/iQC5PCoQuq",
-  "image": "img/products/bathroom-shelf-set.jpg",
-  "account": "take",
-  "category": "욕실 수납",
-  "hook": "못을 쓰지 않고 붙이는 욕실 수납 6종 세트입니다.",
-  "summary": [
-   "일자형 선반과 비누받침, 칫솔걸이, 드라이기 거치대를 한 세트로 묶은 구성입니다. 물이 빠지는 구조라 세면대 옆에 두기 좋습니다."
-  ],
-  "search_keyword": "무타공 욕실선반 세트",
-  "evidence": {
-   "shorts_url": "https://www.youtube.com/shorts/ln-Zo04IiU4",
-   "views": 5600000,
-   "uploaded": "2026-08-12",
-   "store_word": "다이소",
-   "why_coupang": "6종을 한 세트로 묶어 욕실 수납을 한 번에 맞추는 구성입니다."
-  }
- },
- {
-  "id": "kobukchip-sanghu",
-  "name": "오리온 꼬북칩 얼얼한 샹궈맛, 102g, 12개",
-  "partners_link": "https://link.coupang.com/a/iQESmpr2vQ",
-  "image": "img/products/kobukchip-sanghu.jpg",
-  "account": "ads",
-  "category": "편의점 간식·과자",
-  "hook": "편의점에서 한 봉씩 집어 오던 매운 과자를 열두 봉 한 번에 받는 구성입니다.",
-  "summary": [
-   "샹궈 향과 얼얼한 매운맛이 도는 102g 봉입니다. 열두 봉이라 야식이나 간식으로 하나씩 꺼내 먹기 좋고, 편의점에 들러 낱봉으로 사 모으는 일이 줄어듭니다. 신상이라 상품평은 아직 적습니다."
-  ],
-  "search_keyword": "꼬북칩 얼얼한 샹궈맛",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측(2026-12-03)",
-   "checked": "2026-12-03",
-   "product_id": "9804602605",
-   "review_count": 14,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자는 없고 상품평 수만 확인했습니다.",
-   "price": "12개 구성 22,900원으로 표시",
-   "shipping": "무료배송 · 모레(토) 12/5 도착 예정 · 재고 있음(수량 선택 가능)",
-   "shorts_url": "https://www.youtube.com/shorts/x02aTqykcHY",
-   "views": 104537,
-   "uploaded": "2026-11-05",
-   "store_word": "편의점",
-   "why_coupang": "편의점에서 낱봉으로 집어 오는 102g을 열두 봉 묶음으로 받습니다. 신상이라 상품평이 적어 리뷰 인용 줄은 빼고 구성만 쓰는 편이 좋습니다."
-  }
- },
- {
-  "id": "abc-choco-187",
-  "name": "롯데웰푸드 ABC 초콜릿, 187g, 4개",
-  "partners_link": "https://link.coupang.com/a/iQEVKNmeo8",
-  "image": "img/products/abc-choco-187.jpg",
-  "account": "ads",
-  "category": "간식·초콜릿",
-  "hook": "마트에서 한 봉씩 사 오던 ABC 초콜릿을 네 봉 묶어 받는 구성입니다.",
-  "summary": [
-   "187g 봉지 네 개로 옵니다. 상품 페이지 기본 노출이 4개 구성이고 2개·8개 옵션도 함께 있습니다.",
-   "책상 서랍이나 가방에 나눠 두고 하나씩 꺼내 먹기 좋고, 상품평이 사만 오천 건 넘게 쌓였으며 로켓배송으로 다음 날 도착합니다."
-  ],
-  "search_keyword": "롯데 ABC 초콜릿 187g",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-12-03",
-   "product_id": "26459835",
-   "review_count": 45161,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수만 확인했습니다.",
-   "price": "기본 4개 구성 15,980원(웰컴백 쿠폰할인 3일 남음)으로 표시. 결제 칸에 0원이 함께 보이는 표시 오류가 있어 실제 결제가는 확정하지 못했습니다.",
-   "shipping": "무료배송 · 내일(금) 12/4 도착 · 재고 있음(2개·4개·8개 옵션)",
-   "shorts_url": "https://www.youtube.com/shorts/ztY8I1H1tVI",
-   "views": 151571,
-   "uploaded": "2026-11-11",
-   "store_word": "마트",
-   "why_coupang": "영상은 마트 신상 ABC 소프트밀크 187g 한 봉을 소개합니다. 쿠팡에서는 같은 187g 봉을 네 개 묶음으로 받고 로켓배송으로 다음 날 옵니다.",
-   "note": "2026-12-03 확인 결과 기본 노출 옵션이 3개에서 4개(15,980원)로 바뀌어 상품명·후킹·요약을 4개 기준으로 고쳤습니다."
-  }
- },
- {
-  "id": "ediya-toffe-nut",
-  "name": "이디야 비니스트 토피넛 라떼분말, 20g, 30개입, 1개",
-  "partners_link": "https://link.coupang.com/a/iQEYy7kS3E",
-  "image": "img/products/ediya-toffe-nut.jpg",
-  "account": "take",
-  "category": "겨울 음료·커피",
-  "hook": "코스트코에서 상자째 사 오던 토피넛 라떼 스틱을 서른 봉으로 받는 구성입니다.",
-  "summary": [
-   "20g 스틱 30개입 한 상자입니다. 뜨거운 물에 한 봉 풀면 되고 상품평이 8천 개가 넘습니다. 코스트코에 가지 않아도 로켓배송으로 다음 날 도착합니다."
-  ],
-  "search_keyword": "이디야 토피넛 라떼",
-  "evidence": {
-   "shorts_url": "https://www.youtube.com/shorts/kJlODeg5_hQ",
-   "views": 125233,
-   "uploaded": "2026-11-19",
-   "store_word": "코스트코",
-   "why_coupang": "영상은 코스트코에서 이디야 토피넛 라떼 한 상자를 장바구니에 담습니다. 쿠팡 같은 30개입 상자가 할인가로 올라와 있고, 회원이 아니어도 다음 날 도착합니다."
-  }
- },
- {
-  "id": "led-thermo-clock",
-  "name": "샤오미 디지털 대화면 LCD 시계 온습도계(건전지포함), 화이트, 2개",
-  "partners_link": "https://link.coupang.com/a/iShBc92TL2",
-  "image": "img/products/led-thermo-clock.jpg",
-  "account": "ads",
-  "category": "자취 살림",
-  "hook": "원룸 책상 위에 두고 온도와 습도, 시각을 한 화면으로 보는 시계입니다.",
-  "summary": [
-   "숫자가 크게 뜨는 LCD 화면에 온도와 습도, 시각이 함께 나옵니다. 건전지가 들어 있어 콘센트 없이 두면 되고, 두 개라 방과 거실에 하나씩 나눠 둘 수 있습니다."
-  ],
-  "search_keyword": "샤오미 온습도계 시계",
-  "evidence": {
-   "shorts_url": "https://www.youtube.com/shorts/QXoij_61VqA",
-   "views": 248370,
-   "uploaded": "2026-11-17",
-   "store_word": "쿠팡",
-   "why_coupang": "영상 첫 번째 항목이 습도와 온도, 요일을 보여 주는 무선 시계입니다. 쿠팡에서는 같은 화면 구성의 온습도계를 두 개 묶음으로 받습니다."
-  }
- },
- {
-  "id": "slim-power-strip",
-  "name": "필립스 고용량 멀티탭 3구 홈탭 납작멀티탭, 그레이 CHP1134G, 1개, 1.5m",
-  "partners_link": "https://link.coupang.com/a/iShJgZ75vU",
-  "image": "img/products/slim-power-strip.jpg",
-  "account": "ads",
-  "category": "자취 살림",
-  "hook": "소파 뒤나 책상 밑 좁은 틈에 밀어 넣는 납작 플러그 멀티탭입니다.",
-  "summary": [
-   "플러그가 꺾여 있어 벽과 가구 사이 좁은 자리에도 들어갑니다. 3구에 선 길이 1.5m이고, 필립스 브랜드로 나온 제품입니다."
-  ],
-  "search_keyword": "필립스 납작 멀티탭 3구",
-  "evidence": {
-   "shorts_url": "https://www.youtube.com/shorts/QXoij_61VqA",
-   "views": 248370,
-   "uploaded": "2026-11-17",
-   "store_word": "쿠팡",
-   "why_coupang": "영상 열 번째 항목이 소파 뒤 좁은 틈의 콘센트를 쓰는 납작 멀티탭입니다. 쿠팡에서는 KC 인증을 받은 같은 납작형 3구를 상품평 856개·다음 날 배송으로 받습니다.",
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-12-01",
-   "product_id": "9371201862",
-   "review_count": 856,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자는 없고 최고 86%·좋음 9% 분포와 항목 평가(편리성 아주 편리 87%·견고함 아주 견고 85%)만 표시됩니다.",
-   "price": "17,900원(웰컴백 쿠폰 적용가, 5일 남음 · 3구 1.5m 그레이 기준)",
-   "shipping": "무료배송 · 내일(12/2) 도착 예정 · 판매자 (주)릴라이블(인천 연수구)",
-   "cert": "KC 전기용품 안전인증 SU04362-25006",
-   "buyers": "한 달간 1,000명 이상 구매"
-  }
- },
- {
-  "id": "dove-cream-bar",
-  "name": "도브 뷰티 크림바, 90g, 12개입",
-  "partners_link": "https://link.coupang.com/a/iShGQwqRzM",
-  "image": "img/products/dove-cream-bar.jpg",
-  "account": "ads",
-  "category": "욕실·비누",
-  "hook": "샤워할 때 한 개씩 꺼내 쓰는 도브 비누를 열두 개 묶어 받는 구성입니다.",
-  "summary": [
-   "90g 낱개 열두 개가 한 상자로 옵니다. 상품평이 7만 건을 넘고 최근 한 달 사이 만 명 이상이 산 것으로 표시된 상품입니다."
-  ],
-  "search_keyword": "도브 뷰티 크림바 90g",
-  "evidence": {
-   "shorts_url": "https://www.youtube.com/shorts/BLHLS0toKYE",
-   "views": 276427,
-   "uploaded": "2026-11-15",
-   "store_word": "다이소",
-   "why_coupang": "영상은 다이소에서 산 작은 도브 비누를 짜서 쓰는 용기에 옮겨 담는 장면을 보여 줍니다. 쿠팡에서는 같은 90g 비누를 열두 개 한 상자로 받습니다."
-  }
- },
- {
-  "id": "veg-spinner",
-  "name": "벨라쿠진 무연마제 올스텐 304 짤순이 파스타망, 1세트",
-  "partners_link": "https://link.coupang.com/a/iShEQzGA68",
-  "image": "img/products/veg-spinner.jpg",
-  "account": "take",
-  "category": "주방 살림",
-  "hook": "데친 나물의 물을 손으로 짜지 않아도 되는 스테인리스 짤순이입니다.",
-  "summary": [
-   "바스켓에 데친 나물이나 불린 두부를 넣고 뚜껑을 눌러 물을 빼는 방식입니다. 파스타 삶은 물을 빼는 망으로도 쓰는 구성이고, 로켓배송으로 다음 날 도착합니다."
-  ],
-  "search_keyword": "벨라쿠진 짤순이",
-  "evidence": {
-   "shorts_url": "https://www.youtube.com/shorts/VHdqdcscMbw",
-   "views": 196064,
-   "uploaded": "2026-11-16",
-   "store_word": "쿠팡",
-   "why_coupang": "영상 첫 번째 항목이 뚜껑을 눌러 물을 빼는 스테인리스 짤순이입니다. 쿠팡에서 같은 방식의 올스텐 짤순이를 로켓배송으로 받습니다."
-  }
- },
- {
-  "id": "thermal-pot",
-  "name": "키친아트 대용량 보온 티포트 1.8L, KAEP-8520",
-  "partners_link": "https://link.coupang.com/a/iTWvfu4RvE",
-  "image": "img/products/thermal-pot.jpg",
-  "account": "take",
-  "category": "주방 살림",
-  "hook": "대추나 과일을 넣고 버튼만 누르면 차가 우러나고, 마실 만큼 따라내는 전기 티포트입니다.",
-  "summary": [
-   "1.8L 유리 용기에 스테인리스 스트레이너가 들어 있는 전기 티포트입니다. 다이소 제품처럼 버튼으로 차를 내리지만 용량이 커서 식구가 여럿인 집이나 손님이 오는 날 한 번에 끓여 두기 좋습니다. 로켓배송 배지가 붙은 상품입니다."
-  ],
-  "search_keyword": "키친아트 보온 티포트 1.8L",
-  "evidence": {
-   "shorts_url": "https://www.youtube.com/shorts/tCPkJV_6a3I",
-   "views": 1109289,
-   "uploaded": "2026-11-11",
-   "store_word": "다이소",
-   "why_coupang": "영상은 다이소에서 산 보온 주전자에 차를 넣고 버튼을 눌러 따라내는 장면을 보여 줍니다. 쿠팡에서는 같은 버튼식에 용량이 더 큰 1.8L 티포트를 로켓배송으로 받습니다."
-  }
- },
- {
-  "id": "silicone-container-set",
-  "name": "실리샵 국산 플래티넘 실리콘 밀폐용기 세트 (3colors), 대형+중형+소형, 미들그레이, 1개",
-  "partners_link": "https://link.coupang.com/a/iTWx799ftk",
-  "image": "img/products/silicone-container-set.jpg",
-  "account": "take",
-  "category": "주방 수납",
-  "hook": "다이소에서 하나씩 사 모으던 실리콘 밀폐용기를 대·중·소 한 세트로 받는 구성입니다.",
-  "summary": [
-   "국산 플래티넘 실리콘으로 만든 대형·중형·소형 세트입니다. 남은 반찬이나 밥을 소분해 담아 두는 용도로 쓰고, 세 가지 색상 중에 고를 수 있습니다. 낱개로 사 모으는 것과 달리 크기가 다른 세 개가 한 번에 옵니다."
-  ],
-  "search_keyword": "실리콘 밀폐용기 세트",
-  "evidence": {
-   "shorts_url": "https://www.youtube.com/shorts/Uc74lPPnfOE",
-   "views": 228297,
-   "uploaded": "2026-11-17",
-   "store_word": "다이소",
-   "why_coupang": "영상은 다이소 보관용기 아홉 가지를 소개하며 네 번째로 실리콘 100mL·200mL 용기를 보여 줍니다. 쿠팡에서는 같은 실리콘 용기를 대·중·소 세트로 받습니다."
-  }
- },
- {
-  "id": "stain-tissue",
-  "name": "고릴라랩 의류 얼룩 클리너 쏙티슈 10매입, 혼합색상, 1개",
-  "partners_link": "https://link.coupang.com/a/iTWA56cFZ6",
-  "image": "img/products/stain-tissue.jpg",
-  "account": "take",
-  "category": "살림·빨래",
-  "hook": "외출 중 옷에 묻은 얼룩을 그 자리에서 닦아 내는 휴대용 얼룩 제거 티슈입니다.",
-  "summary": [
-   "한 장씩 개별 포장된 열 매가 한 상자로 옵니다. 가방에 넣어 다니다가 식사 중 튄 기름이나 커피 자국에 바로 쓰고, 세탁 전에 목깃이나 소매 얼룩에 먼저 문질러 두는 용도로도 씁니다. 로켓배송 배지가 붙은 상품입니다."
-  ],
-  "search_keyword": "고릴라랩 얼룩 클리너 쏙티슈",
-  "evidence": {
-   "shorts_url": "https://www.youtube.com/shorts/zFQLZMHtk1Q",
-   "views": 200093,
-   "uploaded": "2026-11-16",
-   "store_word": "쿠팡",
-   "why_coupang": "영상 첫 번째 항목이 낱개로 포장돼 열 개씩 오는 얼룩 제거 티슈입니다. 쿠팡에서 같은 열 매입 구성을 로켓배송으로 받습니다."
-  }
- },
- {
-  "id": "heated-boots",
-  "name": "Mochae 발열 신발 USB충전 온열부츠 대용량 4000mAh 배터리 2개 3단계온도조절 물세탁가능 겨울 가정 사무실 야외, 화이트(260~265mm), NJB-01",
-  "partners_link": "https://link.coupang.com/a/iTWD6spgUC",
-  "image": "img/products/heated-boots.jpg",
-  "account": "ads",
-  "category": "출퇴근길",
-  "hook": "신발 안쪽에서 열이 나는 부츠라, 아침 등원길처럼 서서 기다리는 시간에 발이 덜 시립니다.",
-  "summary": [
-   "4000mAh 배터리 두 개가 함께 오고 3단계로 온도를 맞추는 충전식 온열부츠입니다. 물세탁이 되는 재질로 표기돼 있고, 집이나 사무실, 야외에서 신는 부츠형입니다. 화이트 260~265mm 사이즈로 나온 상품입니다."
-  ],
-  "search_keyword": "Mochae 온열부츠",
-  "evidence": {
-   "shorts_url": "https://www.youtube.com/shorts/O418_3awTW8",
-   "views": 146297,
-   "uploaded": "2026-11-13",
-   "store_word": "다이소",
-   "last_used": "2026-12-08",
-   "why_coupang": "영상 마지막 항목이 옆 주머니에 배터리를 넣어 하루 종일 발을 데우는 발열 부츠입니다. 쿠팡에서는 같은 방식의 충전식 온열부츠를 배터리 두 개 구성으로 받습니다."
-  }
- },
- {
-  "id": "music-frame-xmas",
-  "name": "노래나오는 냉장고자석 인테리어소품 크리스마스 선물 뮤직박스 액자 인스타히트, 세트 1 메인 + 9 자기테이프",
-  "partners_link": "https://link.coupang.com/a/iTZsVkfR0K",
-  "image": "img/products/music-frame-xmas.jpg",
-  "account": "take",
-  "category": "크리스마스·선물",
-  "hook": "냉장고 문에 붙여 두고 레코드판을 올리면 노래가 나오는 액자형 뮤직박스입니다.",
-  "summary": [
-   "액자 본체 하나에 자기테이프 레코드판 9개가 한 세트로 옵니다. 레코드판을 액자에 대면 노래가 나오는 방식으로 상품평에 적혀 있고, USB-C로 충전해 씁니다. 크리스마스 S1~S5 디자인과 할로윈 테마 중에 고를 수 있으며, 해외직구로 12/11 도착 예정으로 표시됩니다. 단순 변심 반품에는 왕복 배송비가 따로 붙습니다."
-  ],
-  "search_keyword": "노래나오는 냉장고자석 뮤직박스 액자",
-  "evidence": {
-   "source": "스레드 광고 레퍼런스 + 쿠팡 상품 페이지 실측",
-   "ad_reference": "2026-11-23 스레드에서 같은 구성(미니 레코드 냉장고 자석 뮤직박스) 상품이 58,100원에 광고되고 있었습니다.",
-   "price_merit": "이 리스팅은 45,800원으로 표시되어 광고가보다 낮고 무료배송입니다.",
-   "checked": "2026-11-23",
-   "product_id": "9735352404",
-   "review_count": 23,
-   "rating": 4.5,
-   "shipping": "무료배송 · 12/11 도착 예정 · 해외직구",
-   "return_note": "교환/반품 왕복비용 30,000원(고객 변심). 무료반품 아님.",
-   "substituted_for": "원래 확인한 상품(크리스마스 냉장고 자석 뮤직 플레이어 9종 NFC, productId 9714878008, 48,500원 · 상품평 21 · 무료배송 · 교환/반품 왕복 0원)은 파트너스 간편 링크 만들기에서 '법적으로 또는 판매자의 요청에 따라 링크 생성이 제한된 상품'으로 두 번 거절되어, 같은 구성의 링크 가능한 리스팅으로 담았습니다.",
-   "why_coupang": "같은 구성의 상품이 쿠팡에 여러 판매자로 올라와 있고, 그중 상품평이 23개 쌓인 리스팅입니다. 상품평에는 레코드판을 대면 노래가 나오고 자석이 잘 붙는다는 내용과 함께, 노래가 뒤바뀌어 붙어 있거나 아는 캐럴이 아니라는 불만도 있습니다."
-  }
- },
- {
-  "id": "survival-kit-12",
-  "name": "서바이벌 12종 생존키트 생존가방 야영 캠핑 비상용품 재난대비, 1세트, 블랙",
-  "partners_link": "https://link.coupang.com/a/iVBniEXBoy",
-  "image": "img/products/survival-kit-12.jpg",
-  "account": "take",
-  "category": "재난·비상",
-  "hook": "남편이 사 오자던 생존가방. 손전등과 공구, 구급용품까지 12가지가 한 가방에 들어 있습니다",
-  "summary": [
-   "칼과 멀티툴, 손전등, 구급용품까지 12가지가 한 가방에 담긴 세트입니다. 평점 4.5에 상품평이 760개 넘게 쌓였고, 무료배송으로 11/27 도착 예정으로 표시됩니다. 도구를 하나씩 사 모으는 대신 한 번에 갖추는 쪽입니다."
-  ],
-  "search_keyword": "생존가방 12종 생존키트",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-11-24",
-   "product_id": "4704405737",
-   "review_count": 767,
-   "rating": 4.5,
-   "shipping": "무료배송 · 11/27(금) 도착 예정",
-   "shorts_url": "https://www.youtube.com/shorts/fvHD3uk5_eA",
-   "views": 814169,
-   "uploaded": "2026-10-31",
-   "shorts_title": "남편이 비상물품을 사들이기 시작했다",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
-   "why_coupang": "생존도구를 하나씩 사 모으지 않고 12종을 한 세트로 갖출 수 있고, 상품평이 760개 넘게 쌓인 상품입니다."
-  }
- },
- {
-  "id": "survival-kit-ctm",
-  "name": "CTM 재난 생존 키트 서바이벌 가방 캠핑 야영 비상용품 40종, 1세트, 블랙(혼합)",
-  "partners_link": "https://link.coupang.com/a/iVBzsc8Lts",
-  "image": "img/products/survival-kit-ctm.jpg",
-  "account": "ads",
-  "category": "재난·비상",
-  "hook": "40가지가 한 가방에. 재난 대비 키트를 통째로 갖춘 구성입니다",
-  "summary": [
-   "구급·생존 도구 40종이 한 가방에 담긴 키트입니다. 무료배송으로 다음 날 도착 예정으로 표시되며, 상품평은 10여 개뿐이라 다른 키트와 구성을 견줘 보고 고르는 편이 좋습니다."
-  ],
-  "search_keyword": "CTM 재난 생존 키트 40종",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-11-26",
-   "product_id": "8719695106",
-   "review_count": 16,
-   "rating": null,
-   "shipping": "무료배송 · 내일(11/27) 도착 예정",
-   "shorts_url": "https://www.youtube.com/shorts/fvHD3uk5_eA",
-   "views": 814169,
-   "uploaded": "2026-10-31",
-   "shorts_title": "남편이 비상물품을 사들이기 시작했다",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
-   "why_coupang": "40종 구성이라 1인 가구가 재난가방을 처음 갖출 때 한 번에 채우기 좋습니다. 다만 상품평은 10여 개뿐이고 표시 가격이 정가 대비 크게 낮게 잡혀 있어, 다른 키트와 구성을 견줘 보는 편이 좋습니다.",
-   "rating_note": "상품 페이지에 평균 평점 숫자가 표시되지 않고 별점 분포만 있습니다(최고 82%·좋음 6%).",
-   "price": "정가 47,500원 · 일반할인가 91% 3,900원 · 와우 가입 쿠폰 적용 시 0원으로 표시",
-   "note": "11/26 10:06 재확인: 상품평 16개 그대로, 3,900원(91%) 그대로, 수량 더하기 비활성(1개 한도)이지만 판매 중이고 내일 도착 예정으로 표시됩니다. 교체 후보(아이리즈 40종)는 상품평 14개·배송비 3,000원·11/28 도착으로 오히려 조건이 나빠 교체하지 않고 그대로 두었습니다."
-  }
- },
- {
-  "id": "emergency-food-rice",
-  "name": "이지밥 진격의 비상식량 1식단 쇠고기비빔밥, 110g, 5개",
-  "partners_link": "https://link.coupang.com/a/iVBAJgjCdE",
-  "image": "img/products/emergency-food-rice.jpg",
-  "account": "take",
-  "category": "재난·비상",
-  "hook": "상온에 그대로 두고 먹는 비상식량. 쇠고기비빔밥 다섯 개 묶음입니다",
-  "summary": [
-   "비상식량으로 나온 110g 즉석밥 쇠고기비빔밥 다섯 개 묶음입니다. 상품평이 1,500개 넘고, 로켓배송으로 다음 날 도착 보장에 무료반품까지 붙어 있습니다. 집에 두고 오래 두는 용도라 유통기한은 받은 뒤 확인해 두는 편이 좋습니다."
-  ],
-  "search_keyword": "이지밥 진격의 비상식량 쇠고기비빔밥",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-11-24",
-   "product_id": "8327054230",
-   "review_count": 1532,
-   "rating": 4.5,
-   "shipping": "내일(11/25) 도착 보장 · 무료배송 · 무료반품",
-   "shorts_url": "https://www.youtube.com/shorts/2d5RWonYtZo",
-   "views": 1009378,
-   "uploaded": "2026-11-04",
-   "shorts_title": "비상 식량 준비 '이것'부터 하세요..!",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
-   "why_coupang": "비상식량으로 나온 즉석밥이라 상온 보관이 되고, 다섯 개 묶음이라 한 끼씩 돌려 먹기 좋습니다. 상품평이 1,500개 넘게 쌓인 상품입니다."
-  }
- },
- {
-  "id": "foil-blanket-10",
-  "name": "알뜰공식 비상용 보온 은박 담요 대 160 x 210 cm, 실버, 10개",
-  "partners_link": "https://link.coupang.com/a/iVBHZhUlRk",
-  "image": "img/products/foil-blanket-10.jpg",
-  "account": "take",
-  "category": "재난·비상",
-  "hook": "가방마다 한 장씩 넣어 둘 은박 담요. 열 장이 한 묶음입니다",
-  "summary": [
-   "160 x 210cm 큰 사이즈 은박 보온 담요 열 장이 한 묶음으로 옵니다. 상품평이 1,900개 넘게 쌓였고 다음 날 도착 예정입니다. 한 장씩 접어 차와 가방, 집 안 곳곳에 나눠 두는 용도입니다."
-  ],
-  "search_keyword": "비상용 은박 담요 대형",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-11-24",
-   "product_id": "6957933231",
-   "review_count": 1903,
-   "rating": 4.5,
-   "shipping": "내일(11/25) 도착 예정 · 무료배송",
-   "shorts_url": "https://www.youtube.com/shorts/2d5RWonYtZo",
-   "views": 1009378,
-   "uploaded": "2026-11-04",
-   "shorts_title": "비상 식량 준비 '이것'부터 하세요..!",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
-   "why_coupang": "은박 담요는 낱장으로도 팔지만, 여기는 160x210cm 큰 사이즈를 열 장 묶어 두기 때문에 차와 가방, 집에 나눠 둘 수 있습니다."
-  }
- },
- {
-  "id": "first-aid-pouch",
-  "name": "바이오플러스 EVA 구급낭 + 15종 구급약품, 1개",
-  "partners_link": "https://link.coupang.com/a/iVBGSMjp4C",
-  "image": "img/products/first-aid-pouch.jpg",
-  "account": "take",
-  "category": "재난·비상",
-  "hook": "반창고부터 소독약까지 15종을 한 파우치에 담은 가정용 구급낭입니다",
-  "summary": [
-   "EVA 소재 파우치에 구급용품 15종이 들어 있는 가정용 구급낭입니다. 상품평이 740개 넘고 다음 날 도착 예정입니다. 안에 든 약품의 종류와 유효기간은 받은 뒤 한 번 확인해 두는 편이 좋습니다."
-  ],
-  "search_keyword": "EVA 구급낭 15종",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-11-24",
-   "product_id": "8401243307",
-   "review_count": 743,
-   "rating": 4.5,
-   "shipping": "내일(11/25) 도착 예정 · 무료배송",
-   "shorts_url": "https://www.youtube.com/shorts/-0aGEPRe5-w",
-   "views": 657641,
-   "uploaded": "2026-11-15",
-   "shorts_title": "한국에서 비상사태 터졌을때 생존법",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
-   "why_coupang": "구급용품 15종을 한 파우치에 담아 두어 하나씩 사 모으지 않아도 됩니다. 상품평이 740개 넘게 쌓인 상품입니다."
-  }
- },
- {
-  "id": "lantern-powerbank",
-  "name": "코멧 휴대용 충전식 아웃도어 LED 캠핑 랜턴 + 보조배터리 10000mAh 세트, 블랙, 1개",
-  "partners_link": "https://link.coupang.com/a/iVBEAAHfoW",
-  "image": "img/products/lantern-powerbank.jpg",
-  "account": "ads",
-  "category": "재난·비상",
-  "hook": "정전된 밤 방을 밝히는 랜턴에, 휴대폰을 살리는 보조배터리까지 붙은 세트입니다",
-  "summary": [
-   "충전식 LED 랜턴과 10000mAh 보조배터리가 한 세트로 오는 구성입니다. 상품평이 370개 넘고 다음 날 도착 예정입니다. 켜 두는 시간에 따라 배터리가 줄어드니 밝기 단계를 낮춰 두는 편이 오래갑니다."
-  ],
-  "search_keyword": "충전식 캠핑 랜턴 보조배터리 세트",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-11-24",
-   "product_id": "8512052937",
-   "review_count": 374,
-   "rating": 5.0,
-   "shipping": "내일(11/25) 도착 예정 · 무료배송",
-   "shorts_url": "https://www.youtube.com/shorts/-0aGEPRe5-w",
-   "views": 657641,
-   "uploaded": "2026-11-15",
-   "shorts_title": "한국에서 비상사태 터졌을때 생존법",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
-   "last_used": "2026-12-07",
-   "why_coupang": "랜턴과 보조배터리를 따로 사면 두 개가 되지만, 이 세트는 랜턴에 10000mAh 배터리가 붙어 있어 정전 때 한 손에 들고 쓸 수 있습니다."
-  }
- },
- {
-  "id": "powerbank-30000",
-  "name": "YINTO 대용량 보조배터리 고속충전 30000mAh PD 22.5W QC3.0 잔량표시, 블랙, JM5",
-  "partners_link": "https://link.coupang.com/a/iVBFN75lw4",
-  "image": "img/products/powerbank-30000.jpg",
-  "account": "ads",
-  "category": "재난·비상",
-  "hook": "콘센트가 끊긴 날에도 휴대폰을 여러 번 채우는 30000mAh 보조배터리입니다",
-  "summary": [
-   "30000mAh에 PD 22.5W·QC3.0 고속충전, 남은 양을 숫자로 보여 주는 화면이 달린 보조배터리입니다. 상품평이 1만 7천 개 넘고 최근 한 달 사이 2천 명 이상이 산 것으로 표시돼 있으며, 다음 날 도착 보장·무료배송입니다."
-  ],
-  "search_keyword": "30000mAh 대용량 보조배터리",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-11-24",
-   "product_id": "8259885955",
-   "review_count": 17133,
-   "rating": 5.0,
-   "shipping": "내일(11/25) 도착 보장 · 무료배송",
-   "shorts_url": "https://www.youtube.com/shorts/-0aGEPRe5-w",
-   "views": 657641,
-   "uploaded": "2026-11-15",
-   "shorts_title": "한국에서 비상사태 터졌을때 생존법",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
-   "why_coupang": "30000mAh는 대용량 쪽이라 정전이 길어질 때 휴대폰을 여러 번 채울 수 있고, 남은 양이 숫자로 보여 미리 가늠할 수 있습니다. 상품평이 1만 7천 개 넘는 상품입니다."
-  }
- },
- {
-  "id": "crank-radio",
-  "name": "AKRUA 랜턴라디오 수동라디오 비상라디오 자가발전손전등, 블랙, 1개",
-  "partners_link": "https://link.coupang.com/a/iVBKwAUSfQ",
-  "image": "img/products/crank-radio.jpg",
-  "account": "ads",
-  "category": "재난·비상",
-  "hook": "건전지가 없어도 손으로 돌려 켜는 라디오 겸 랜턴입니다",
-  "summary": [
-   "크랭크를 돌려 충전하는 자가발전 방식에 라디오와 랜턴, 경고음이 붙은 비상용 라디오입니다. 상품평이 550개 넘게 쌓였고, 해외에서 들어오는 상품이라 12/4 도착 예정으로 표시됩니다."
-  ],
-  "search_keyword": "자가발전 비상 라디오",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-12-08",
-   "product_id": "7440466133",
-   "review_count": 818,
-   "rating": "최고 76% · 좋음 11% · 보통 7% · 별로 1% · 나쁨 5% (700명 이상 만족)",
-   "shipping": "무료배송 · 12/12(토) 도착 예정 (로켓직구·해외직구)",
-   "monthly_purchases": "한 달간 7,000명 이상 구매",
-   "last_used": "2026-12-08",
-   "shorts_url": "https://www.youtube.com/shorts/-0aGEPRe5-w",
-   "views": 657641,
-   "uploaded": "2026-11-15",
-   "shorts_title": "한국에서 비상사태 터졌을때 생존법",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
-   "why_coupang": "건전지를 넣어 두지 않아도 손으로 돌려 쓸 수 있는 자가발전 방식이라 정전이 길어질 때를 대비하는 쪽입니다. 해외배송이라 도착까지 열흘 남짓 걸린다고 표시돼 있습니다."
-  }
- },
- {
-  "id": "heattech-marunfive",
-  "name": "마른파이브 남성용 히트터치 기모 발열내의 세트",
-  "partners_link": "https://link.coupang.com/a/iXg4Th085s",
-  "image": "img/products/heattech-marunfive.jpg",
-  "account": "ads",
-  "category": "출근길",
-  "hook": "셔츠 위로 찬 바람이 들어올 때 안에 한 겹 더 받쳐 입는 기모 내의입니다",
-  "summary": [
-   "기모를 넣은 상의·하의가 한 세트로 오는 발열내의입니다. 사이즈와 색상을 골라 주문하고, 상품평이 1만 8천 개 넘게 쌓였으며 로켓배송으로 다음 날 도착 보장·무료배송으로 표시됩니다. 셔츠 안에 받쳐 입는 용도라 두꺼운 겉옷을 줄이는 쪽입니다."
-  ],
-  "search_keyword": "마른파이브 히트터치 발열내의 세트",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-12-03",
-   "product_id": "161859966",
-   "review_count": 18956,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수와 구매 수 표시만 확인했습니다.",
-   "price": "정가 25,800원 · 웰컴백 쿠폰 적용 15,900원으로 표시(3일 남음)",
-   "shipping": "로켓배송 · 무료배송 · 내일(금) 12/4 도착 보장",
-   "buyers": "한 달간 500명 이상 구매",
-   "shorts_url": "https://www.youtube.com/shorts/u_X91tdblO8",
-   "views": 119726,
-   "uploaded": "2026-11-13",
-   "shorts_title": "인생 겨울 내복을 발견했다... #겨울필수템 #히트텍 내복추천",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-25 집계값입니다.",
-   "why_coupang": "얇은 발열 내의 한 벌로 겨울 출근길을 버티는 영상과 같은 용도입니다. 쿠팡에서는 상의·하의가 한 세트로 오고 사이즈·색상 선택 폭이 넓으며, 상품평이 1만 8천 개 넘게 쌓인 상품을 로켓배송으로 받습니다.",
-   "origin_note": "필수 표기 정보의 제조국은 중국으로 적혀 있습니다."
-  }
- },
- {
-  "id": "winter-slipper-balcance",
-  "name": "발캉스 겨울 남여공용 무중력 리커버리 쿠션 경량 방한 털 샌들",
-  "partners_link": "https://link.coupang.com/a/iXg6Bw6zyC",
-  "image": "img/products/winter-slipper-balcance.jpg",
-  "account": "ads",
-  "category": "겨울 실내화",
-  "hook": "난방을 낮춰 둔 저녁에도 발끝만은 따뜻하게, 털 안감 클로그형 실내화입니다",
-  "summary": [
-   "안쪽에 털을 덮은 클로그형 실내화입니다. 남녀공용으로 사이즈와 색상을 골라 주문하고, 상품평이 216개 쌓였으며 내일 도착 보장·무료배송으로 표시됩니다. 난방을 낮춘 방에서 발만 따로 데우는 용도입니다."
-  ],
-  "search_keyword": "발캉스 방한 털 샌들",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-11-25",
-   "product_id": "9147599755",
-   "review_count": 216,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자가 표시되지 않고 별점 분포만 있습니다(최고 79%·좋음 12%).",
-   "price": "정가 29,900원 · 웰컴백 쿠폰 적용 14,900원으로 표시",
-   "shipping": "로켓배송 · 무료배송 · 내일(11/26) 도착 보장",
-   "shorts_url": "https://www.youtube.com/shorts/FGlaHG2fQe4",
-   "views": 152839,
-   "uploaded": "2026-11-07",
-   "shorts_title": "난방비 아낄려면 이거 신으세요",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-25 집계값입니다.",
-   "why_coupang": "난방비를 아끼려고 실내에서 신는 신발을 찾는 영상과 같은 용도입니다. 쿠팡에서는 남녀공용 사이즈와 색상을 골라 로켓배송으로 받고, 안쪽 털이 들어간 클로그형이라 신고 벗기가 쉽습니다."
-  }
- },
- {
-  "id": "mop-sheet-cheongso",
-  "name": "청소엔구띠 물걸레청소포 캡형 30매, 10개",
-  "partners_link": "https://link.coupang.com/a/iXg9uDsqxU",
-  "image": "img/products/mop-sheet-cheongso.jpg",
-  "account": "ads",
-  "category": "살림·청소",
-  "hook": "밀대에 끼워 한 장씩 뽑아 쓰는 물걸레 청소포, 30매가 열 팩 옵니다",
-  "summary": [
-   "캡형 30매 물걸레 청소포가 10팩 묶음으로 오는 상품입니다. 물기가 넉넉한 편이라는 상품평이 많고, 국내에서 만든 제품으로 표시됩니다. 무료배송에 다음 날 도착 예정이며, 단순 변심 반품은 7일 이내에 왕복 배송비가 붙습니다."
-  ],
-  "search_keyword": "물걸레 청소포 30매 10팩",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-12-04",
-   "product_id": "1261126408",
-   "review_count": 465,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자가 표시되지 않고 별점 분포만 있습니다(최고 83%·좋음 13%).",
-   "price": "정가 21,900원 · 웰컴백 쿠폰 적용가 19,900원(2일 남음)",
-   "shipping": "무료배송 · 내일(토) 12/5 도착 예정",
-   "shorts_url": "https://www.youtube.com/shorts/C_yw9ScmcJM",
-   "views": 134002,
-   "uploaded": "2026-11-09",
-   "shorts_title": "2시간 컷 6평 자취방 주말 청소 루틴",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-25 집계값입니다.",
-   "why_coupang": "주말에 자취방을 한 번에 미는 청소 루틴 영상과 같은 용도입니다. 다이소에서 30매씩 낱개로 사 모으는 것과 달리 30매가 10팩 묶음으로 와서, 밀대 옆에 두고 오래 쓰는 쪽입니다.",
-   "seller": "(주)일동엘앤비 · 판매자 평가 97%(345)"
-  }
- },
- {
-  "id": "mini-heater-homplant",
-  "name": "홈플래닛 미니 전기 히터, NDFKT2101",
-  "partners_link": "https://link.coupang.com/a/iYVby7jFbE",
-  "image": "img/products/homplant-mini-heater.jpg",
-  "account": "ads",
-  "category": "겨울 난방",
-  "hook": "보일러를 켜기엔 아까운 날, 책상 아래 발치만 데우는 소형 히터입니다",
-  "summary": [
-   "책상이나 발치에 두고 쓰는 스탠드형 소형 전기 히터입니다. 상품평이 3,600개 넘게 쌓였고 한 달간 2,000명 이상이 구매한 상품으로 표시되며, 로켓배송으로 다음 날 도착 보장·무료배송으로 표시됩니다. 방 전체를 데우는 대신 앉아 있는 자리만 데우는 쪽이라, 보일러를 켜기 아까운 낮 시간에 꺼내 두기 좋습니다."
-  ],
-  "search_keyword": "홈플래닛 미니 전기 히터",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-12-03",
-   "product_id": "6135662035",
-   "review_count": 3743,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자가 표시되지 않았습니다.",
-   "price": "정가 29,900원 · 웰컴백 쿠폰 적용 11,990원으로 표시(3일 남음)",
-   "shipping": "로켓배송 · 무료배송 · 내일(금) 12/4 도착 보장",
-   "buyers": "한 달간 2,000명 이상 구매",
-   "shorts_url": "https://www.youtube.com/shorts/CaZ1nNm93yQ",
-   "views": 102218,
-   "uploaded": "2026-11-05",
-   "shorts_title": "활용도 미친 겨울 필수템! #전기난로 #겨울살림템",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-26 집계값입니다.",
-   "why_coupang": "겨울에 꺼내 두고 쓰는 소형 난방기 영상과 같은 용도입니다. 쿠팡에서는 로켓배송으로 다음 날 받고, 상품평이 3,700개 넘게 쌓인 상품을 고를 수 있습니다."
-  }
- },
- {
-  "id": "half-walltree-outing",
-  "name": "아웃팅 하프벽트리, 브릭레드",
-  "partners_link": "https://link.coupang.com/a/iYVke5REya",
-  "image": "img/products/outing-half-walltree.jpg",
-  "account": "take",
-  "category": "크리스마스",
-  "hook": "트리를 세울 자리가 없을 때 벽에 걸어 두는 60cm 하프 트리입니다",
-  "summary": [
-   "나무 트리와 USB LED 전구, 장식, 부착고리가 한 세트로 오는 하프 벽트리입니다. 높이 60cm의 반쪽 형태라 바닥을 차지하지 않고 벽에 걸어 두는 방식이며, 상품평이 2,800개 넘게 쌓였습니다. 로켓배송으로 다음 날 도착 보장·무료배송으로 표시됩니다."
-  ],
-  "search_keyword": "아웃팅 하프벽트리",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-11-26",
-   "product_id": "9261990037",
-   "review_count": 2804,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자가 표시되지 않았습니다.",
-   "price": "정가 31,900원 · 웰컴백 쿠폰 적용 20,390원으로 표시(3일 남음)",
-   "shipping": "로켓배송 · 무료배송 · 내일(11/27) 도착 보장",
-   "shorts_url": "https://www.youtube.com/shorts/EBKyr1hVPCI",
-   "views": 364708,
-   "uploaded": "2026-11-21",
-   "shorts_title": "다이소 1만원대로 크리스마스트리 만들었습니다ㅋㅋ",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-26 집계값입니다.",
-   "why_coupang": "다이소 재료로 1만원대에 트리를 꾸미는 영상과 같은 목적입니다. 쿠팡에서는 트리·전구·장식·고리가 한 세트로 오고, 나무를 세울 자리가 없는 집은 벽에 걸어 두는 하프 형태를 로켓배송으로 받습니다."
-  }
- },
- {
-  "id": "medien-toothbrush",
-  "name": "메디안 국내 제조 성인용 365DAYS 칫솔, 12개입, 1개",
-  "partners_link": "https://link.coupang.com/a/iZl6RE7hnw",
-  "image": "img/products/medien-toothbrush.jpg",
-  "account": "take",
-  "category": "국내 생산",
-  "hook": "한 달에 하나씩 바꿔 쓰기 좋은 국내 제조 칫솔 열두 개입입니다",
-  "summary": [
-   "상품명에 '국내 제조'가 붙은 칫솔로, 상품 상세의 제조국(원산지) 표기도 대한민국입니다. 12개입 한 묶음이라 한 달에 하나씩 바꿔 쓰는 쪽으로 사 두기 좋습니다."
-  ],
-  "search_keyword": "메디안 365DAYS 칫솔 12개입",
-  "evidence": {
-   "source": "쿠팡 파트너스 콘솔 상품 검색 + 쿠팡 상품 페이지 실측",
-   "checked": "2026-11-26",
-   "product_id": "7216804753",
-   "origin": "대한민국(상품 상세 제조국 표기 확인)",
-   "shipping": "로켓배송 · 무료배송",
-   "why_coupang": "칫솔은 낱개로 사면 금방 모자라고, 쿠팡에서는 12개입 묶음을 로켓배송으로 받습니다."
-  }
- },
- {
-  "id": "pure-sunday-dishcloth",
-  "name": "퓨어썬데이 국내제조 빨아쓰는 데일리 행주, 50개입, 3개",
-  "partners_link": "https://link.coupang.com/a/iZmdoXnFKK",
-  "image": "img/products/pure-sunday-dishcloth.jpg",
-  "account": "take",
-  "category": "국내 생산",
-  "hook": "빨아서 다시 쓰는 행주를 넉넉히 쟁여 두고 싶을 때",
-  "summary": [
-   "상품명에 '국내제조'가 붙은 행주로, 50개입을 세 보따리 묶어 보냅니다. 빨아서 다시 쓰는 타월형이라 주방에 걸어 두고 돌려 쓰기 좋습니다."
-  ],
-  "search_keyword": "퓨어썬데이 데일리 행주 50개입",
-  "evidence": {
-   "source": "쿠팡 파트너스 콘솔 상품 검색 + 쿠팡 상품 페이지 실측",
-   "checked": "2026-11-26",
-   "product_id": "1553290823",
-   "origin": "상품명 표기 '국내제조'(제조국 표기 미확인)",
-   "shipping": "로켓배송 · 무료배송",
-   "why_coupang": "행주는 자주 갈아야 해서, 50개입을 세 묶음으로 받아 두면 일주일에 몇 장씩 부담 없이 바꿀 수 있습니다."
-  }
- },
- {
-  "id": "riond-microwave-set",
-  "name": "리온드 국내생산 BPA프리 안전한 전자레인지 접시뚜껑세트 용기, 1개, 그린화이트",
-  "partners_link": "https://link.coupang.com/a/iZmeyJztnM",
-  "image": "img/products/riond-microwave-container.jpg",
-  "account": "take",
-  "category": "국내 생산",
-  "hook": "전자레인지에 그대로 넣고 돌려도 되는 국내 생산 용기 세트입니다",
-  "summary": [
-   "상품명에 '국내생산'이 붙은 전자레인지용 접시·뚜껑 세트입니다. BPA프리 표기를 단 제품이라 데우는 용도로 찾을 때 눈에 들어옵니다."
-  ],
-  "search_keyword": "리온드 전자레인지 접시뚜껑 세트",
-  "evidence": {
-   "source": "쿠팡 파트너스 콘솔 상품 검색 + 쿠팡 상품 페이지 실측",
-   "checked": "2026-11-26",
-   "product_id": "9616611475",
-   "origin": "상품명 표기 '국내생산'(제조국 표기 미확인)",
-   "shipping": "판매처 조건 확인 필요",
-   "why_coupang": "반찬을 그릇째 데우는 집은 뚜껑까지 덮을 수 있는 세트를 찾게 됩니다. 국내 생산 표기를 단 제품을 쿠팡에서 바로 받습니다."
-  }
- },
- {
-  "id": "hannune-pantry-box",
-  "name": "한누네 국내생산 다용도 팬트리 정리함, 4개, 아이보리",
-  "partners_link": "https://link.coupang.com/a/iZmgjeSWTA",
-  "image": "img/products/hannune-pantry-box.jpg",
-  "account": "take",
-  "category": "국내 생산",
-  "hook": "냉장고 옆, 팬트리 선반에 맞춰 넣어 두는 국내 생산 정리함입니다",
-  "summary": [
-   "상품명에 '국내생산'이 붙은 다용도 정리함 4개 세트입니다. 아이보리 색이라 팬트리나 냉장고 옆처럼 눈에 보이는 자리에 놓기 좋습니다."
-  ],
-  "search_keyword": "한누네 다용도 팬트리 정리함 4개",
-  "evidence": {
-   "source": "쿠팡 파트너스 콘솔 상품 검색 + 쿠팡 상품 페이지 실측",
-   "checked": "2026-11-26",
-   "product_id": "9581674413",
-   "origin": "상품명 표기 '국내생산'(제조국 표기 미확인)",
-   "shipping": "판매처 조건 확인 필요",
-   "why_coupang": "네 개를 나란히 두면 선반 한 칸이 통째로 정리되는 식이라, 낱개로 사는 것보다 쿠팡 묶음 구성이 낫습니다."
-  }
- },
- {
-  "id": "prieel-pillow-cover",
-  "name": "쁘리엘르 국내생산 코튼캔디 피그먼트 베개 커버",
-  "partners_link": "https://link.coupang.com/a/iZl8cPJv5M",
-  "image": "img/products/prieel-pillow-cover.jpg",
-  "account": "take",
-  "category": "국내 생산",
-  "hook": "원산지가 국내로 찍힌 순면 베개커버, 색을 골라 담는 재미가 있습니다",
-  "summary": [
-   "상품명에 '국내생산'이 붙은 순면 베개커버이고, 상품 상세의 제조국 표기도 대한민국((주)데코원)입니다. 40x60과 50x70 두 사이즈에 색이 여러 가지라 베개 크기에 맞춰 고르면 됩니다. 피그먼트 염색이라 처음 몇 번은 단독 세탁을 권하는 안내가 붙어 있습니다."
-  ],
-  "search_keyword": "쁘리엘르 코튼캔디 피그먼트 베개커버",
-  "evidence": {
-   "source": "쿠팡 파트너스 콘솔 상품 검색 + 쿠팡 상품 페이지 실측",
-   "checked": "2026-11-26",
-   "product_id": "8492099707",
-   "origin": "대한민국(상품 상세 제조국 표기 확인, 제조자 (주)데코원)",
-   "shipping": "로켓배송 · 무료배송",
-   "why_coupang": "베개커버는 자주 갈고 색을 맞춰 여러 장 두게 됩니다. 쿠팡에서는 사이즈·색을 골라 1~2장씩 담고 로켓배송으로 받습니다."
-  }
- },
- {
-  "id": "sock-maker-49",
-  "name": "49년양말장인 국산 남자 스포츠 단목 중목 무지 밴딩 양말 10켤레 세트",
-  "partners_link": "https://link.coupang.com/a/iZmcd2GIyO",
-  "image": "img/products/sock-maker-49.jpg",
-  "account": "take",
-  "category": "국내 생산",
-  "hook": "국산 무지 양말 열 켤레, 아침에 아무거나 집어 신기 좋은 기본입니다",
-  "summary": [
-   "상품명에 '국산'이 붙은 무지 양말 10켤레 세트입니다. 단목과 중목을 함께 묶은 구성이라 계절과 신발에 맞춰 골라 신을 수 있습니다."
-  ],
-  "search_keyword": "49년양말장인 국산 무지 양말 10켤레",
-  "evidence": {
-   "source": "쿠팡 파트너스 콘솔 상품 검색 + 쿠팡 상품 페이지 실측",
-   "checked": "2026-11-26",
-   "product_id": "8339311728",
-   "origin": "상품명 표기 '국산'(제조국 표기 미확인)",
-   "shipping": "판매처 조건 확인 필요",
-   "why_coupang": "양말은 돌려 신다 보면 금방 줄어서, 열 켤레 묶음을 한 번에 받아 두는 쪽이 편합니다."
-  }
- },
- {
-  "id": "kimjang-cabbage",
-  "name": "해남 땅끝산들 절임배추, 20kg",
-  "partners_link": "https://link.coupang.com/a/i0zY3Gq8bY",
-  "image": "img/products/kimjang-cabbage.jpg",
-  "account": "take",
-  "category": "김장·겨울 저장",
-  "hook": "김장 날, 절이고 소금 빼는 일까지 끝난 배추를 스무 킬로로 받는 구성입니다",
-  "summary": [
-   "해남 땅끝산들 절임배추 20kg 한 박스입니다. 받는 날짜를 지정해 주문하는 방식이라 김장 날에 맞춰 두기 좋고, 락앤락 김치통 두 통에 나눠 담는 짝으로 함께 올려 두었습니다."
-  ],
-  "search_keyword": "해남 땅끝산들 절임배추 20kg",
-  "pair_with": "kimchi-container",
-  "evidence": {
-   "source": "유튜브 최근 30일 인기 영상(절임배추 20kg 김장김치) + 쿠팡 파트너스 콘솔 상품 검색·링크 발급 실측",
-   "shorts_url": "https://www.youtube.com/watch?v=0bf7oUbGBpE",
-   "views": 526129,
-   "uploaded": "2026-11-16경",
-   "store_word": "김장철(시즌 라운드업)",
-   "checked": "2026-12-02",
-   "product_id": "7583865134",
-   "review_count": 5176,
-   "buyers": "한 달간 500명 이상 구매",
-   "price": "36,900원(쿠폰 적용 표시가, 정가 51,600원) · 판매자 쿠팡(주)",
-   "stock_note": "2026-12-02 상품 페이지에서 품절 표시 없이 내일(12/3) 새벽 도착으로 표시돼 판매 중입니다.",
-   "origin": "국내산(상품명 '해남 땅끝산들', 콘솔 상품명 기준)",
-   "shipping": "로켓프레시(파트너스 콘솔 배지 확인)",
-   "why_coupang": "절임배추는 절이고 소금 빼는 시간이 관건이라, 산지에서 절인 것을 받는 날짜를 정해 받는 쪽이 편합니다."
-  }
- },
- {
-  "id": "kimchi-container",
-  "name": "락앤락 직사각 김치통 투핸들, 16L, 2개",
-  "partners_link": "https://link.coupang.com/a/i0z25EE72W",
-  "image": "img/products/kimchi-container.jpg",
-  "account": "take",
-  "category": "주방·김장 보관",
-  "hook": "김장 한 통 담아 두고 꺼내 먹을 김치통, 손잡이 달린 십육 리터 두 개입니다",
-  "summary": [
-   "락앤락 직사각 김치통 16L 두 개 구성입니다. 사각형이라 김치냉장고나 선반에 밀어 넣기 좋고, 절임배추 20kg을 두 통에 나눠 담는 짝으로 함께 올렸습니다."
-  ],
-  "search_keyword": "락앤락 직사각 김치통 16L 2개",
-  "pair_with": "kimjang-cabbage",
-  "evidence": {
-   "source": "유튜브 최근 30일 인기 영상(김장김치 담그는 법) + 쿠팡 파트너스 콘솔 상품 검색·링크 발급 실측",
-   "shorts_url": "https://www.youtube.com/watch?v=BE4oP2FzDYA",
-   "views": 2649483,
-   "uploaded": "2026-11-13경",
-   "store_word": "김장철(시즌 라운드업)",
-   "checked": "2026-11-27",
-   "product_id": "107647",
-   "origin": "상품명 표기 없음(제조국 미확인)",
-   "shipping": "판매처 조건 확인 필요",
-   "why_coupang": "김치통은 크기와 뚜껑 잠금이 관건이라, 16L 두 통을 한 번에 받아 김장 양에 맞춰 나눠 쓰는 쪽이 편합니다."
-  }
- },
- {
-  "id": "water-heating-mat",
-  "name": "일월 숲속애 온수매트, 싱글(100 x 200 cm)",
-  "partners_link": "https://link.coupang.com/a/i2eHdlY4iW",
-  "image": "img/products/water-heating-mat.jpg",
-  "account": "take",
-  "category": "겨울 난방·침구",
-  "hook": "보일러를 낮춘 밤, 이불 속만 따뜻하면 되는 집이라면",
-  "summary": [
-   "물이 도는 방식으로 이불 속을 데우는 온수매트입니다. 싱글과 더블 사이즈를 골라 주문하고, 커버를 벗겨 세탁할 수 있으며 조절기가 따로 붙어 있습니다. 상품평이 만 천 개 넘게 쌓였고 한 달 새 구매가 사천 건 넘게 잡힌 상품으로, 무료배송에 다음 날 도착 예정으로 표시됩니다."
-  ],
-  "search_keyword": "일월 숲속애 온수매트 싱글",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-11-30",
-   "product_id": "6746447827",
-   "review_count": 11045,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수만 확인했습니다.",
-   "price": "와우 가입 쿠폰할인가 75,800원(더블 기준, 68%) · 싱글 -3,930원 · 일반할인가 82,930원(65%) · 정가 237,700원으로 표시(킹 일시품절)",
-   "shipping": "무료배송 · 내일(12/1) 도착 예정 · KC 인증 XH070101-15010S · (주)일월",
-   "shorts_url": "https://www.youtube.com/shorts/7UEp79s8hwg",
-   "views": 544835,
-   "uploaded": "2026-11-10",
-   "shorts_title": "온수매트 써본 사람만 아는 빡치는 상황...",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-28 집계값입니다.",
-   "why_coupang": "전기요와 달리 물을 돌려 데우는 방식이라, 이불 속 온도를 오래 끌고 가려는 쪽입니다. 쿠팡에서는 싱글·더블 사이즈를 골라 받고 커버를 벗겨 세탁하는 구성이며, 상품평이 만 천 개 넘게 쌓여 있습니다.",
-   "price_note": "11/28 기록(싱글 와우 쿠폰가 53,050원)보다 표시가가 올라 있습니다. 쿠폰 조건이 달라진 것으로 보이나 확인하지 못했습니다."
-  }
- },
- {
-  "id": "frozen-hotteok",
-  "name": "호떡당 꿀호떡 (냉동), 70g, 20개입",
-  "partners_link": "https://link.coupang.com/a/i2eMN43cBg",
-  "image": "img/products/frozen-hotteok.jpg",
-  "account": "take",
-  "category": "겨울간식·식품",
-  "hook": "겨울 저녁, 프라이팬에 한 장 올리면 집 안이 먼저 따뜻해지는 간식",
-  "summary": [
-   "냉동 상태로 오는 꿀호떡 20개입입니다. 프라이팬에 기름을 두르고 한 장씩 올려 굽는 방식이라, 먹을 만큼만 꺼내 쓰기 좋습니다. 상품평이 만 사천 개 넘게 쌓였고 로켓프레시로 다음 날 새벽 도착 예정으로 표시됩니다."
-  ],
-  "search_keyword": "호떡당 꿀호떡 냉동 20개입",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-12-01",
-   "product_id": "8692925476",
-   "review_count": 14033,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수만 확인했습니다.",
-   "price": "정가 26,800원 · 할인 24,100원(10%, 70g 20개입 1개 기준) — 파트너스 콘솔 표시가. 2개 묶음 옵션은 48,200원",
-   "shipping": "로켓프레시 · 15,000원 이상 무료배송 · 내일(12/2) 새벽 7시 전 도착 예정(밤 12시 전 주문 시)",
-   "shorts_url": "https://www.youtube.com/shorts/4ZkltrAo3Tg",
-   "views": 127782,
-   "uploaded": "2026-11-16",
-   "shorts_title": "아는사람만 쟁여두는 겨울간식 top3",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-28 집계값입니다.",
-   "why_coupang": "겨울에 냉동실에 쟁여 두고 하나씩 구워 먹는 간식 영상과 같은 자리입니다. 쿠팡에서는 스무 개가 한 봉지로 와서, 호빵이나 붕어빵과 함께 냉동실 한 칸에 나눠 넣기 좋습니다.",
-   "stock_note": "20개입 옵션 기본 재고 정상, 5개입·10개입 옵션도 함께 판매 중",
-   "buyers": "한 달간 100명 이상 구매",
-   "price_checked": "2026-12-04",
-   "price_source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」 색인 확인(2026-12-04) — 쿠팡 상품 페이지 접근 차단으로 상품평·배송은 재실측하지 못했습니다."
+```json[
+ [
+  {
+   "id": "partition-heater",
+   "name": "홈플래닛 접이식 파티션 히터, D2401, 그레이",
+   "partners_link": "https://link.coupang.com/a/iIEIHsSHfM",
+   "image": "img/products/partition-heater.jpg",
+   "account": "ads",
+   "category": "겨울 난방·방풍",
+   "hook": "책상 아래로 시린 발목과 무릎만 따로 감싸 주는 접이식 발난로입니다.",
+   "summary": [
+    "삼면을 세워 찬 공기를 막고 원적외선 면발열로 데우는 방식이라 바람이 일지 않습니다. 쓰지 않을 때는 접어 세워 둘 수 있습니다."
+   ],
+   "search_keyword": "접이식 파티션 히터"
   },
-  "pair_with": "hoppang"
- },
- {
-  "id": "usb-heating-blanket",
-  "name": "한일메디컬 네모 USB 전기담요, 150 x 80 cm, 그레이",
-  "partners_link": "https://link.coupang.com/a/i2eR06DzBA",
-  "image": "img/products/usb-heating-blanket.jpg",
-  "account": "ads",
-  "category": "자취 살림",
-  "hook": "책상 앞에 앉은 지 한 시간, 무릎부터 시려올 때",
-  "summary": [
-   "USB 케이블로 전원을 넣는 담요형 전기 담요입니다. 어깨에 걸치거나 무릎에 덮는 식으로 쓰고, 목둘레 단추로 여며 입을 수 있습니다. 상품평이 예닐곱백 개 쌓였고 한 달 새 구매가 이천 건 넘게 잡혔으며, 무료배송으로 다음 주 수요일 도착 예정으로 표시됩니다."
-  ],
-  "search_keyword": "한일메디컬 USB 전기담요",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-11-28",
-   "product_id": "9042228033",
-   "review_count": 679,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수만 확인했습니다.",
-   "price": "정가 21,590원 · 웰컴백 쿠폰 적용 20,590원으로 표시",
-   "shipping": "무료배송 · 12/2(수) 도착 예정 · 롯데택배 · 판매자 한일전기(주)",
-   "shorts_url": "https://www.youtube.com/shorts/9cmAnEW8pbE",
-   "views": 147542,
-   "uploaded": "2026-11-23",
-   "shorts_title": "자취 10년차가 강추하는 겨울 필수템 3가지",
-   "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-28 집계값입니다.",
-   "why_coupang": "난방을 켜기 아까운 시간에 몸만 데우는 영상과 같은 자리입니다. 쿠팡에서는 어깨에 걸치는 형태로 상품평이 예닐곱백 개 쌓인 것을 무료배송으로 받습니다."
-  }
- },
- {
-  "id": "touch-gloves",
-  "name": "라세르 스마트폰 터치 기모 스포츠 방한 장갑",
-  "partners_link": "https://link.coupang.com/a/i3TYJEgLYa",
-  "image": "img/products/touch-gloves.jpg",
-  "account": "ads",
-  "category": "출근길",
-  "hook": "장갑을 낀 채로 지하철 앱을 열어야 하는 아침, 손끝만 열려 있는 장갑입니다.",
-  "summary": [
-   "검지와 엄지 끝에 터치용 패널을 넣어 장갑을 벗지 않고 화면을 누르는 방식으로 표시돼 있습니다. 안쪽에 기모를 덮은 스포츠형이라 자전거나 러닝처럼 손이 트인 채로 움직일 때 두르는 쪽이고, 목에 거는 줄이 함께 달려 있습니다. 상품평이 천백 개 넘게 쌓였고 한 달 새 구매가 천 건 넘게 잡혔으며, 무료배송으로 다음 날 도착 예정으로 표시됩니다."
-  ],
-  "search_keyword": "라세르 스마트폰 터치 방한 장갑",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-11-29",
-   "product_id": "8354359389",
-   "review_count": 1115,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수만 확인했습니다.",
-   "price": "정가 40,000원 · 할인 적용 8,900원으로 표시(상품 페이지 가격 칸이 0원으로 깨져 보여 파트너스 상품 목록의 표시값을 적었습니다)",
-   "shipping": "무료배송 · 내일(11/30) 도착 예정 · 판매자 블루소프트 · 제조국 중국 · S/M/L",
-   "shorts_url": "https://www.youtube.com/shorts/w7gJFv7Z35M",
-   "views": 157339,
-   "uploaded": "2026-11-20",
-   "shorts_title": "다이소 가면 핫팩 말고 이거부터 챙기세요",
-   "match": "장갑을 낀 손으로 휴대폰 화면을 누르는 장면이 중심인 영상이라 터치 장갑 주제로 붙였습니다. 영상에 이 상품이 나온 것은 아니고, 조회수는 2026-11-29 집계값입니다.",
-   "why_coupang": "출근길에 장갑을 벗었다 껴야 했던 번거로움을 줄이는 쪽입니다. 쿠팡에서는 안감 기모에 목걸이 줄까지 붙은 장갑을 상품평 천 건 넘게 쌓인 상태로 무료배송으로 받습니다."
+  {
+   "id": "electric-blanket",
+   "name": "HanilMedical 탄소열선 고급 전기요 HL-D205(25), 북극곰, M",
+   "partners_link": "https://link.coupang.com/a/iCGTm4Ipcy",
+   "image": "img/products/electric-blanket.jpg",
+   "account": "ads",
+   "category": "겨울 난방·방풍",
+   "hook": "잠자리에 들기 전 이불 속을 미리 데워 두는 탄소열선 전기요입니다.",
+   "summary": [
+    "탄소 열선을 촘촘히 넣어 온도가 고르게 퍼지고, 켜 둔 지 오래되면 스스로 꺼집니다. 세탁이 되는 소재라 겨울이 끝난 뒤 손질도 간단합니다."
+   ],
+   "search_keyword": "한일의료기 전기요"
   },
-  "pair_with": "balaclava"
- },
- {
-  "id": "zepspa-heating-pad",
-  "name": "제스파 국내제조 전기 온열 찜질기, SHP6751, 블랙스트라이프",
-  "partners_link": "https://link.coupang.com/a/i3TWdl6txI",
-  "image": "img/products/zepspa-heating-pad.jpg",
-  "account": "ads",
-  "category": "겨울 난방",
-  "hook": "보일러를 켜기엔 아까운 저녁, 앉은 자리만 데우는 전기 찜질기입니다.",
-  "summary": [
-   "전원을 넣으면 면 전체가 따뜻해지는 매트형이라 허리나 배 위에 펴서 덮는 식으로 씁니다. 온도와 시간을 맞추는 조절기가 달려 있고, 상품 페이지에 전기용품 안전인증 번호가 표시돼 있습니다. 상품평이 만 육천 개 넘게 쌓였고 로켓배송으로 다음 날 도착 예정으로 표시되며, 침대 매트리스 위에서는 쓰지 말라는 안내가 판매자 답변에 있습니다."
-  ],
-  "search_keyword": "제스파 전기 온열 찜질기 SHP6751",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-11-29",
-   "product_id": "7041169364",
-   "review_count": 16239,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수만 확인했습니다.",
-   "price": "정가 110,000원 · 할인 35,400원(67%) — 파트너스 콘솔 표시가, 11/29 실측과 같음",
-   "shipping": "로켓배송 · 무료배송 · 내일(11/30) 도착 예정 · 판매자 쿠팡(주) · KC 인증 HH07976-18009B",
-   "shorts_url": "https://www.youtube.com/shorts/HM7DfsBB660",
-   "views": 207578,
-   "uploaded": "2026-11-16",
-   "shorts_title": "껴입기 싫어서 찾은 겨울필수템 3가지",
-   "match": "겹쳐 입는 대신 몸을 데우는 쪽으로 겨울 필수템을 소개하는 영상이라 온열 찜질기 주제로 붙였습니다. 영상에 이 상품이 나온 것은 아니고, 조회수는 2026-11-29 집계값입니다.",
-   "why_coupang": "난방을 켜기 아까운 자리에서 몸만 데우는 영상과 같은 자리입니다. 쿠팡에서는 로켓배송으로 상품평 만 육천 개가 쌓인 찜질기를 다음 날 받습니다.",
-   "origin_note": "상품 이름에 국내 제조로 적혀 있지만 필수 표기 정보의 제조국 칸은 '컨텐츠 참조'로만 표시돼 원산지 자체는 확인하지 못했습니다. 그래서 09장 국내 생산이 아니라 03장 난방·이불에 넣었습니다.",
-   "price_checked": "2026-12-04",
-   "price_source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」 색인 확인(2026-12-04) — 쿠팡 상품 페이지 접근 차단으로 상품평·배송은 재실측하지 못했습니다."
+  {
+   "id": "wind-pack",
+   "name": "에코와이드 끼우는 문풍지 창문 틈새막이 외풍 창틀 바람막이 L, 4개",
+   "partners_link": "https://link.coupang.com/a/iCGEleYKcK",
+   "image": "img/products/wind-pack.jpg",
+   "account": "ads",
+   "category": "겨울 난방·방풍",
+   "hook": "창틀 홈에 끼워 넣기만 하면 창문 틈으로 드는 바람을 줄여 줍니다.",
+   "summary": [
+    "접착제나 공구 없이 창틀 레일 홈에 끼우는 방식이라 이사 갈 때도 떼어 다시 쓸 수 있습니다. 네 개들이라 방마다 나눠 끼우기 좋습니다."
+   ],
+   "search_keyword": "창문 틈새막이"
   },
-  "pair_with": "electric-blanket"
- },
- {
-  "id": "pipe-heat-cable",
-  "name": "국산 KC안전인증 과열방지 센서형 동파방지 열선 히팅케이블, 3M",
-  "partners_link": "https://link.coupang.com/a/i5zed0TTQO",
-  "image": "img/products/pipe-heat-cable.jpg",
-  "account": "ads",
-  "category": "겨울 살림·배관",
-  "hook": "수도관이 얼기 전에, 배관에 감아 두는 열선",
-  "summary": [
-   "수도관이나 계량기에 감아 두고 콘센트에 꽂아 쓰는 열선입니다. 1m부터 30m까지 길이를 골라 주문하고, 상품명에 과열방지 자동 센서형과 일반형이 함께 적혀 있습니다. 상품평이 1,143개로 쌓였고 무료배송으로 다음 날 도착 예정으로 표시되며, 판매자는 청주의 (주)블루라이텍입니다."
-  ],
-  "search_keyword": "동파방지 열선 히팅케이블 3M",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-12-03",
-   "product_id": "8629243534",
-   "review_count": 1155,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자는 없고 상품평 수와 분포(최고 77%·좋음 13%)만 표시됩니다.",
-   "price": "정가 8,700원 · 웰컴백 쿠폰 적용가 7,350원으로 표시(쿠폰 3일 남음, 일반형 2M 기본 노출)",
-   "shipping": "무료배송 · 내일(금) 12/4 도착 · 판매자 (주)블루라이텍(청주)",
-   "shorts_url": "https://www.youtube.com/shorts/gMW9upSvzlA",
-   "views": 999124,
-   "uploaded": "2026-11-20",
-   "shorts_title": "수도관 속 물을 빼서 겨울철 동파 막는 방법!",
-   "match": "동파를 막는 법을 다루는 영상이라 같은 자리의 열선으로 붙였습니다. 영상에 이 상품이 나온 것은 아니고, 조회수는 2026-11-30 집계값입니다.",
-   "why_coupang": "수도관이 얼어 터지기 전에 감아 두는 쪽입니다. 쿠팡에서는 1m부터 30m까지 길이를 골라 상품평 천 건이 넘는 열선을 다음 날 받습니다.",
-   "origin_note": "상품명은 국산·KC 안전인증을 내세우지만 필수 표기 정보의 제조국 칸이 '상품 상세페이지 참조'로만 적혀 있어 원산지 자체는 확인하지 못했습니다. 그래서 09장이 아닌 06장에 넣었습니다.",
-   "note": "2026-12-03 확인 시 기본 노출 옵션이 일반형 2M(7,350원)로 바뀌었고, 1M·3M·센서형 2M·5M 등 옵션과 재고는 그대로입니다."
+  {
+   "id": "bubble-wrap",
+   "name": "뽁순이 3중 뽁뽁이 단열에어캡, 1개",
+   "partners_link": "https://link.coupang.com/a/iIEMwhrXoW",
+   "image": "img/products/bubble-wrap.jpg",
+   "account": "ads",
+   "category": "겨울 난방·방풍",
+   "hook": "창유리에 붙여 방 안 온기가 밖으로 빠져나가는 것을 줄이는 단열 시트입니다.",
+   "summary": [
+    "3중 에어캡 구조가 공기층을 만들어 유리에서 오는 냉기를 덜어 줍니다. 물만 뿌려 붙이는 방식이라 뜯어낼 때도 자국이 남지 않습니다."
+   ],
+   "search_keyword": "단열 뽁뽁이"
   },
-  "pair_with": "weatherstrip"
- },
- {
-  "id": "toilet-paper",
-  "name": "깨끗한나라 순수 프리미엄 더 퍼스트 천연펄프 3겹 고급롤화장지, 30m, 30롤",
-  "partners_link": "https://link.coupang.com/a/i5zfNZlLps",
-  "image": "img/products/toilet-paper.jpg",
-  "account": "take",
-  "category": "생필품·대용량",
-  "hook": "욕실 한 칸을 한 번에 채우는 30롤 한 팩",
-  "summary": [
-   "30m 길이의 3겹 롤 30개가 한 팩으로 오는 천연펄프 화장지입니다. 상품평이 이십칠만 건 넘게 쌓였고 로켓배송으로 다음 날 도착 예정으로 표시됩니다. 무료배송과 무료반품은 와우 회원 기준이며, 올라온 날은 골드박스 특가라 판매가가 바뀔 수 있습니다."
-  ],
-  "search_keyword": "깨끗한나라 순수 프리미엄 더 퍼스트 3겹 30롤",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-12-01",
-   "product_id": "8261290138",
-   "review_count": 270385,
-   "rating": null,
-   "rating_note": "검색 목록에는 별점 5로 표시되나 상품 페이지에서 평균 평점 숫자는 확인하지 않고 상품평 수만 적었습니다.",
-   "price": "19,350원(정가 32,900원의 41%) — 파트너스 콘솔 표시가, 12/1 실측 21,500원에서 내려간 값",
-   "shipping": "로켓배송 · 내일(12/2) 도착 예정 · 무료배송·무료반품은 와우 회원 기준",
-   "shorts_url": "https://www.youtube.com/shorts/TQgIIeL44rE",
-   "views": 115700,
-   "uploaded": "2026-11-28",
-   "shorts_title": "코스트코 18년차 회원이 이번주 구경하고 온 제품들",
-   "match": "코스트코에서 대용량 생필품을 장바구니에 담는 영상이라, 집에서 한 번에 채우는 대용량 화장지 자리로 붙였습니다. 영상에 이 상품이 나온 것은 아니고, 조회수는 2026-11-30 집계값입니다.",
-   "why_coupang": "코스트코까지 가지 않고 30롤을 문 앞에서 받는 쪽입니다. 쿠팡에서는 상품평 이십칠만 건이 쌓인 3겹 화장지를 다음 날 받습니다.",
-   "buyers": "한 달간 6만명 이상 구매",
-   "price_checked": "2026-12-04",
-   "price_source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」 색인 확인(2026-12-04) — 쿠팡 상품 페이지 접근 차단으로 상품평·배송은 재실측하지 못했습니다."
+  {
+   "id": "door-curtain",
+   "name": "유미코 겨울 현관 자석 방풍커튼, 1개",
+   "partners_link": "https://link.coupang.com/a/iIEQEbGvW8",
+   "image": "img/products/door-curtain.jpg",
+   "account": "ads",
+   "category": "겨울 난방·방풍",
+   "hook": "문을 여닫을 때마다 복도 한기가 밀려오는 현관에 두르는 자석 커튼입니다.",
+   "summary": [
+    "가운데가 자석으로 붙어 사람이 지나가면 스스로 닫히고, 문틀에 벨크로로 걸어 못을 쓰지 않습니다. 안감이 두툼해 바람을 막아 줍니다."
+   ],
+   "search_keyword": "현관 방풍커튼"
   },
-  "pair_with": "dish-soap"
- },
- {
-  "id": "bm-wearable-blanket",
-  "name": "극세사 똑딱이 체크 망토 담요, 중형(80 x 130 cm), 1개",
-  "partners_link": "https://link.coupang.com/a/i7d43pIJG0",
-  "image": "img/products/bm-wearable-blanket.png",
-  "account": "take",
-  "category": "겨울 난방·이불",
-  "hook": "어깨에 걸치고 똑딱이만 채우면, 손은 비워 둔 채로 따뜻한 담요입니다.",
-  "summary": [
-   "목에 두르는 목도리가 아니라 어깨에 걸치는 망토형이라, 앞쪽 똑딱이 단추를 채우면 앉은 자리에서 흘러내리지 않습니다. 중형 80 x 130 cm와 대형 100 x 140 cm 중에 고르고, 소재는 폴리에스테르 100% 극세사로 표시돼 있습니다.",
-   "상품평이 이천팔백 건 넘게 쌓였고 쿠팡이 판매하는 상품으로 무료배송·다음 날 도착 예정입니다. 학교와 사무실에서 무릎에 덮었다는 사용기가 많고, 아주 추운 야외에서는 보온이 아쉽다는 평도 함께 있습니다."
-  ],
-  "search_keyword": "극세사 똑딱이 체크 망토 담요",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-12-04",
-   "product_id": "8528523115",
-   "review_count": 2888,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자는 없고 최고 85%·좋음 10% 분포만 표시됩니다.",
-   "price": "6,790원(웰컴백 쿠폰 적용가, 2일 남음 · 중형 80 x 130 cm 그린 기준)",
-   "shipping": "무료배송 · 내일(토) 12/5 도착 예정 · 판매자 쿠팡(주)",
-   "material": "폴리에스테르 100% · 제조국 중국 · 제조자 거리무역oem",
-   "buyers": "한 달간 1,000명 이상 구매",
-   "shorts_url": "https://www.youtube.com/shorts/jKxFYW6awgw",
-   "views": 3055878,
-   "uploaded": "2026-11-05",
-   "shorts_title": "담요 한 장으로 난방비 아끼는 법! 입는 후드 망토 초간단 접기 꿀팁",
-   "match": "입는 담요를 걸치고 접는 법을 다룬 영상이라 같은 자리의 망토형 담요로 붙였습니다. 영상에 이 상품이 나온 것은 아니고, 조회수는 2026-12-01 집계값입니다.",
-   "why_coupang": "난방을 올리는 대신 어깨와 무릎만 덮는 쪽입니다. 쿠팡에서는 상품평 이천팔백 건이 쌓인 망토형 담요를 다음 날 받습니다.",
-   "stock_note": "2026-12-03 밤 '재고 1개' 표시에서 다시 판매가 열린 상태(재고 있음)로 확인"
+  {
+   "id": "weatherstrip",
+   "name": "코멧 국내생산 사계절 우레탄 문풍지 3M, 5개",
+   "partners_link": "https://link.coupang.com/a/iIESNRkMGO",
+   "image": "img/products/weatherstrip.jpg",
+   "account": "ads",
+   "category": "겨울 난방·방풍",
+   "hook": "문과 창문 틈에 붙여 바람이 새는 자리를 막는 접착식 우레탄 폼입니다.",
+   "summary": [
+    "말랑한 우레탄이라 울퉁불퉁한 틈에도 모양대로 밀착되고 계절 상관없이 쓸 수 있습니다. 3M씩 다섯 롤이라 문마다 나눠 붙이기 좋습니다."
+   ],
+   "search_keyword": "문풍지"
   },
-  "pair_with": "usb-heating-blanket"
- },
- {
-  "id": "bm-insulation-pad",
-  "name": "케이리얼 바른텍스 착붙 단열패드, 1개",
-  "partners_link": "https://link.coupang.com/a/i7d28LEPwO",
-  "image": "img/products/bm-insulation-pad.jpg",
-  "account": "take",
-  "category": "국내 생산",
-  "hook": "뽁뽁이 대신, 붙였다 떼는 창문 단열패드입니다.",
-  "summary": [
-   "창틀에 붙여 둔 벨크로에 패드를 대고 튀어나온 부분을 가위로 잘라 쓰는 방식이라, 환기할 때 패드 한 장만 떼면 됩니다. 뽁뽁이처럼 물을 뿌려 붙이는 과정이 없습니다.",
-   "상품 페이지 필수 표기 정보의 제조국 칸이 대한민국으로 적혀 있습니다. 상품평 수는 마흔 건에 못 미치지만 최고 평가 비율이 98%로 표시되고, 쿠팡이 판매해 다음 날 도착 예정입니다."
-  ],
-  "search_keyword": "케이리얼 바른텍스 착붙 단열패드",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 직접 등장",
-   "checked": "2026-12-01",
-   "product_id": "9311820465",
-   "review_count": 37,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자는 없고 최고 평가 98% 분포만 표시됩니다.",
-   "price": "14,270원(웰컴백 쿠폰 적용가, 5일 남음 · 1개 기준)",
-   "shipping": "무료배송 · 내일(12/2) 도착 예정 · 판매자 쿠팡(주) · 로켓배송",
-   "origin_note": "필수 표기 정보 제조국 대한민국, 품명 케이리얼 바른텍스 단열시트로 표시됩니다.",
-   "shorts_url": "https://www.youtube.com/shorts/9cmAnEW8pbE",
-   "views": 171478,
-   "uploaded": "2026-11-23",
-   "shorts_title": "자취 10년차가 강추하는 겨울 필수템 3가지",
-   "match": "영상에서 두 번째로 소개하는 제품이 이 단열패드입니다. 국내 생산이라고 말하며 벨크로로 붙이는 방식을 직접 보여 줍니다. 조회수는 2026-12-01 집계값입니다.",
-   "why_coupang": "창문 단열을 뽁뽁이 대신 붙였다 떼는 패드로 바꾸는 쪽입니다. 쿠팡에서는 국내 생산으로 표기된 이 패드를 다음 날 받습니다."
+  {
+   "id": "humidifier",
+   "name": "홈플래닛 초음파 가습기 4L, RD210/화이트",
+   "partners_link": "https://link.coupang.com/a/iIE620JWfI",
+   "image": "img/products/humidifier.jpg",
+   "account": "ads",
+   "category": "겨울 난방·방풍",
+   "hook": "난방으로 건조해진 방 공기에 물안개를 채우는 4L 초음파 가습기입니다.",
+   "summary": [
+    "물통을 위에서 열어 바로 채우고, 본체와 통이 분리돼 안쪽까지 씻을 수 있습니다. 통이 커서 물을 채우는 일이 잦지 않습니다."
+   ],
+   "search_keyword": "가습기 4L"
   },
-  "pair_with": "bubble-wrap"
- },
- {
-  "id": "bm-food-waste-bin",
-  "name": "락앤락 투 핸들 음식물 쓰레기통, 다크그레이, 1개",
-  "partners_link": "https://link.coupang.com/a/i8TdNLCxW0",
-  "image": "img/products/bm-food-waste-bin.jpg",
-  "account": "take",
-  "category": "크리스마스 선물",
-  "hook": "음식물 쓰레기 냄새가 부엌까지 올라오는 집이라면",
-  "summary": [
-   "뚜껑 네 면을 클립으로 눌러 닫는 구조라 냄새와 날파리가 새는 틈을 줄인 음식물 전용 통입니다. 3L라 하루 이틀 모아 두고 버리기 좋습니다.",
-   "안쪽 통이 따로 빠져 통째로 비우고 씻을 수 있고, 옆에 붙은 손잡이로 한 손에 들고 나가기 편합니다. 상품평이 삼천팔백 건 넘게 쌓였고 쿠팡이 직접 판매해 다음 날 도착합니다."
-  ],
-  "search_keyword": "락앤락 투 핸들 음식물 쓰레기통",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측",
-   "checked": "2026-12-02",
-   "product_id": "7608115523",
-   "review_count": 3859,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자 없이 항목별 평가 비율만 표시됩니다.",
-   "price": "11,500원(웰컴백 쿠폰 적용가, 4일 남음 · 3L 다크그레이 1개 기준)",
-   "shipping": "무료배송 · 내일(12/3) 도착 예정 · 판매자 쿠팡(주) · 쿠팡 랭킹 1위",
-   "origin_note": "제조국은 필수 표기 정보에 별도 문구가 없어 확인하지 못했습니다.",
-   "buyers": "한 달간 1,000명 이상 구매",
-   "shorts_url": null,
-   "views": null,
-   "uploaded": null,
-   "match": "쇼츠가 아니라 실시간 베스트·상품평으로 고른 건입니다. 쿠팡 파트너스 상품 검색 '음식물 쓰레기통' 쿠팡랭킹 1위, 상품평 3,859건, 한 달 1,000명 이상 구매 표시를 확인했습니다.",
-   "why_coupang": "음식물을 모아 두는 통은 뚜껑 밀폐와 세척 편의가 관건입니다. 쿠팡이 직접 판매하는 이 통은 다음 날 도착하고, 안쪽 통이 분리돼 씻기 쉽습니다."
+  {
+   "id": "hand-warmer",
+   "name": "하루온 군인핫팩 포켓용 대용량 핫팩 160g, 30개",
+   "partners_link": "https://link.coupang.com/a/iCGMOaYd52",
+   "image": "img/products/hand-warmer.jpg",
+   "account": "ads",
+   "category": "출퇴근·차량",
+   "hook": "주머니에 넣고 하루를 버티는 대용량 포켓 핫팩입니다.",
+   "summary": [
+    "160g 큰 사이즈라 온기가 오래갑니다. 30개입 한 상자라 아침에 하나씩 챙겨 나가기 좋습니다."
+   ],
+   "search_keyword": "하루온 핫팩"
+  },
+  {
+   "id": "balaclava",
+   "name": "라세르 겨울 방한 기모 바라클라바",
+   "partners_link": "https://link.coupang.com/a/iIEUEDeUua",
+   "image": "img/products/balaclava.jpg",
+   "account": "ads",
+   "category": "출퇴근·차량",
+   "hook": "목부터 정수리까지 한 번에 감싸는 기모 바라클라바입니다.",
+   "summary": [
+    "얼굴 둘레에 기모 안감을 넣어 찬 바람이 목덜미로 들어오는 것을 줄입니다. 헬멧이나 모자 안에 같이 쓸 수 있는 두께입니다."
+   ],
+   "search_keyword": "방한 바라클라바"
+  },
+  {
+   "id": "anti-fog",
+   "name": "소낙스 김서림 방지제 관리용품, 500ml, 1개",
+   "partners_link": "https://link.coupang.com/a/iIE2GCK1TM",
+   "image": "img/products/anti-fog.jpg",
+   "account": "ads",
+   "category": "출퇴근·차량",
+   "hook": "겨울 아침 차에 오르면 앞유리에 서리는 김을 줄여 주는 코팅제입니다.",
+   "summary": [
+    "유리 안쪽에 뿌려 닦아 두면 수증기가 맺히는 자리가 줄어듭니다. 500ml라 한 겨울 내내 차 한 대에 쓰기 넉넉합니다."
+   ],
+   "search_keyword": "김서림 방지제"
+  },
+  {
+   "id": "ice-scraper",
+   "name": "깔끔조아 스크래치 없는 회전형 길이조절 차량용 성에제거기, 1개",
+   "partners_link": "https://link.coupang.com/a/iIE47Fx8DY",
+   "image": "img/products/ice-scraper.jpg",
+   "account": "ads",
+   "category": "출퇴근·차량",
+   "hook": "손이 닿지 않는 앞유리 가운데까지 밀어 내는 길이조절 스크래퍼입니다.",
+   "summary": [
+    "손잡이 각도가 돌아가고 길이가 늘어나 차 높이에 맞춰 쓸 수 있습니다. 브러시가 함께 달려 눈과 성에를 한 번에 정리합니다."
+   ],
+   "search_keyword": "차량 성에제거기"
+  },
+  {
+   "id": "sink-splash",
+   "name": "달팽이리빙 퀴진드마망 실리콘 씽크대 물막이, 크림화이트, 1개",
+   "partners_link": "https://link.coupang.com/a/iIEWfbNl0e",
+   "image": "img/products/sink-splash.jpg",
+   "account": "ads",
+   "category": "주방·살림",
+   "hook": "설거지할 때 튀는 물이 옷과 바닥으로 가지 않게 세우는 실리콘 판입니다.",
+   "summary": [
+    "하단 흡착판으로 상판에 붙여 세우고, 말랑한 실리콘 재질이라 부딪혀도 소리가 나지 않습니다. 물때가 끼면 통째로 씻어 말리면 됩니다."
+   ],
+   "search_keyword": "싱크대 물막이"
+  },
+  {
+   "id": "oil-screen",
+   "name": "시샘 연마제없는 스텐 다용도 기름방지망, 33cm, 1개",
+   "partners_link": "https://link.coupang.com/a/iIEXV8gHw4",
+   "image": "img/products/oil-screen.jpg",
+   "account": "ads",
+   "category": "주방·살림",
+   "hook": "고기를 굽거나 튀길 때 튀는 기름을 막아 두는 스테인리스 망입니다.",
+   "summary": [
+    "촘촘한 망이라 김은 빠져나가고 기름은 막아 줍니다. 손잡이가 달려 있어 조리 중에도 집기 편합니다."
+   ],
+   "search_keyword": "기름튐 방지망"
+  },
+  {
+   "id": "drain-filter",
+   "name": "코멧 싱크대 배수구 거름망, 500개",
+   "partners_link": "https://link.coupang.com/a/iIFajZuk5A",
+   "image": "img/products/drain-filter.jpg",
+   "account": "take",
+   "category": "주방·살림",
+   "hook": "배수구에 끼워 음식물 찌꺼기와 머리카락을 한 번에 걸러 내는 망입니다.",
+   "summary": [
+    "한 장씩 끼워 쓰고 가득 차면 그대로 버리면 됩니다. 500장이라 몇 달은 다시 사러 가지 않아도 됩니다."
+   ],
+   "search_keyword": "배수구 거름망"
+  },
+  {
+   "id": "diatomite-mat",
+   "name": "코멧 홈 빨아쓰는 규조토 발매트, 베이지 타원, 1개",
+   "partners_link": "https://link.coupang.com/a/iIE0nWcz24",
+   "image": "img/products/diatomite-mat.jpg",
+   "account": "take",
+   "category": "욕실·위생",
+   "hook": "욕실에서 나와 젖은 발을 한 번만 디디면 물기를 빨아들이는 발매트입니다.",
+   "summary": [
+    "규조토가 섞인 연질 소재라 돌처럼 단단하지 않고 발에 부드럽습니다. 빨아서 말릴 수 있어 눅눅한 냄새 걱정이 덜합니다."
+   ],
+   "search_keyword": "규조토 발매트"
+  },
+  {
+   "id": "mold-gel",
+   "name": "홈스타 바르는 곰팡이 싹 세정제, 120ml, 2개",
+   "partners_link": "https://link.coupang.com/a/iIE8F8LqqO",
+   "image": "img/products/mold-gel.jpg",
+   "account": "take",
+   "category": "욕실·위생",
+   "hook": "줄눈과 실리콘 틈에 발라 두면 문지르지 않아도 곰팡이가 들뜨는 젤형 세정제입니다.",
+   "summary": [
+    "흘러내리지 않는 젤이라 벽면에도 붙어 있습니다. 뾰족한 노즐로 좁은 틈에 바로 짜 넣을 수 있습니다."
+   ],
+   "search_keyword": "곰팡이 제거 젤"
+  },
+  {
+   "id": "fish-cake",
+   "name": "효성어묵 부산옛날어묵 종합 (냉동), 1kg, 1개",
+   "partners_link": "https://link.coupang.com/a/iCGPZ9URPM",
+   "image": "img/products/fish-cake.jpg",
+   "account": "take",
+   "category": "겨울간식·식품",
+   "hook": "냉동실에 두고 국이나 떡볶이에 꺼내 쓰는 종합 어묵입니다.",
+   "summary": [
+    "사각·봉·야채 어묵이 섞여 있어 요리마다 골라 쓰기 좋습니다. 1kg이라 몇 번 나눠 먹을 양입니다."
+   ],
+   "search_keyword": "효성어묵 종합"
+  },
+  {
+   "id": "hoppang",
+   "name": "삼립 호빵 발효미종 단팥 + 피자, 97g, 12개입, 1세트",
+   "partners_link": "https://link.coupang.com/a/iSh2YrMnUi",
+   "image": "img/products/hoppang.jpg",
+   "account": "take",
+   "category": "겨울간식·식품",
+   "hook": "전자레인지나 찜기에 데워 겨울 저녁에 먹는 단팥, 피자 호빵입니다",
+   "summary": [
+    "단팥과 피자가 반씩 들어 있어 골라 먹기 좋습니다. 낱개 포장이라 먹을 만큼만 데우면 되고, 로켓프레시로 다음 날 새벽에 도착합니다."
+   ],
+   "search_keyword": "삼립 호빵"
+  },
+  {
+   "id": "boongeoppang",
+   "name": "비비고 단팥붕어빵 (냉동), 300g, 1개",
+   "partners_link": "https://link.coupang.com/a/iIFdE5NoCO",
+   "image": "img/products/boongeoppang.jpg",
+   "account": "take",
+   "category": "겨울간식·식품",
+   "hook": "에어프라이어에 돌리면 겉은 바삭하고 속은 뜨거운 냉동 붕어빵입니다.",
+   "summary": [
+    "팬에 기름을 두르지 않고 에어프라이어로 데울 수 있습니다. 300g 한 봉이라 아이 간식으로 부담 없는 양입니다."
+   ],
+   "search_keyword": "비비고 붕어빵"
+  },
+  {
+   "id": "hot-choco",
+   "name": "미떼 핫초코 오리지날, 30g, 30개입, 1개",
+   "partners_link": "https://link.coupang.com/a/iIFf8a2pjg",
+   "image": "img/products/hot-choco.jpg",
+   "account": "take",
+   "category": "겨울간식·식품",
+   "hook": "우유에 한 봉 풀면 되는 핫초코 30봉입니다.",
+   "summary": [
+    "개별 포장이라 한 잔씩 뜯어 타면 됩니다. 사무실이나 아이 간식으로 두고 쓰기 좋은 구성입니다."
+   ],
+   "search_keyword": "미떼 핫초코"
+  },
+  {
+   "id": "music-box",
+   "name": "홀리해요 크리스마스 오르골 무드등 플랫 스노우볼, 산타",
+   "partners_link": "https://link.coupang.com/a/iCIEE8o6uW",
+   "image": "img/products/music-box.jpg",
+   "account": "take",
+   "category": "홈·데코",
+   "hook": "손잡이를 들면 눈이 내리고 음악이 흐르는 납작한 스노우볼입니다.",
+   "summary": [
+    "세워 두거나 들고 다닐 수 있는 형태라 선반과 식탁 어디에나 놓입니다. 불을 켜면 은은한 무드등으로도 쓸 수 있습니다."
+   ],
+   "search_keyword": "크리스마스 오르골 스노우볼"
+  },
+  {
+   "id": "music-box-lamp",
+   "name": "스네몬 오르골 오로라 무드등, 핑크화이트",
+   "partners_link": "https://link.coupang.com/a/iIFhNLDGpw",
+   "image": "img/products/music-box-lamp.jpg",
+   "account": "take",
+   "category": "홈·데코",
+   "hook": "오로라 빛이 돌아가며 방 천장까지 물들이는 오르골 무드등입니다.",
+   "summary": [
+    "음악이 나오는 오르골에 오로라 조명이 함께 들어 있어 아이 방 취침등으로도 쓸 수 있습니다. 밝기를 낮춰 잠들 때 켜 두기 좋습니다."
+   ],
+   "search_keyword": "오르골 무드등"
+  },
+  {
+   "id": "mini-tree",
+   "name": "트윙클 크리스마스 미니 트리 풀세트 눈꽃 장식세트, 45cm",
+   "partners_link": "https://link.coupang.com/a/i5z0L7H14u",
+   "image": "img/products/mini-tree-45.jpg",
+   "account": "take",
+   "category": "홈·데코",
+   "hook": "45cm 미니트리, 장식까지 한 상자에 담아 오는 세트",
+   "summary": [
+    "45cm와 60cm 두 높이에 골드·레드·화이트 색을 골라 주문하는 미니 트리 풀세트입니다. 구매 후기에는 별·리본·눈꽃 오너먼트와 전구까지 함께 와서 따로 사러 갈 것이 없었다고 적혀 있고, 상품평이 사백 건 넘게 쌓였습니다. 내일 도착·무료배송으로 표시되며, 전구는 AA 건전지 두 개로 켜는 방식이라고 판매자가 답변했습니다."
+   ],
+   "search_keyword": "트윙클 크리스마스 미니 트리 풀세트 45cm",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측(2026-12-02 재확인)",
+    "checked": "2026-12-02",
+    "product_id": "9751935010",
+    "review_count": 507,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수와 분포(400명 이상 만족)만 확인했습니다.",
+    "price": "33,800원(웰컴백 쿠폰 표시가, 4일 남음)으로 표시 — 2026-11-30의 22,800원보다 올랐습니다. 결제 칸이 '100% 0원'으로 깨져 보이는 표시 오류가 있어 실제 결제가는 확정하지 못했습니다.",
+    "shipping": "무료배송 · 내일(12/3) 도착 예정 · 재고 있음(수량 선택 가능)",
+    "origin_note": "필수 표기 정보의 제조국 칸이 '한글로 기재해주세요'라는 안내문으로만 남아 있어 원산지는 확인하지 못했습니다.",
+    "replace_reason": "기존 `크리스마스 40cm 설레는 밤 완제 트리 풀세트`(6174854715)가 2026-11-30 일시품절(재입고 알림신청 상태)이라, 같은 05장에서 정상 판매 중인 미니 트리 풀세트로 교체했습니다."
+   }
+  },
+  {
+   "id": "fleece-blanket",
+   "name": "더자리 마이블랭킷 극세사 담요",
+   "partners_link": "https://link.coupang.com/a/iIFk7hUsDs",
+   "image": "img/products/fleece-blanket.jpg",
+   "account": "take",
+   "category": "홈·데코",
+   "hook": "소파에 두고 무릎 덮기 좋은 극세사 담요입니다.",
+   "summary": [
+    "촘촘한 극세사라 가볍고 부드럽습니다. 이불 위에 한 겹 더 덮거나 차에 두고 쓰기 좋습니다."
+   ],
+   "search_keyword": "극세사 담요"
+  },
+  {
+   "id": "electric-seat",
+   "name": "HanilMedical 1인용 전기방석 HL-100(20), 네이비, 450 x 450 mm",
+   "partners_link": "https://link.coupang.com/a/iJZa0xMjV6",
+   "image": "img/products/electric-seat.jpg",
+   "account": "take",
+   "category": "잠자리",
+   "hook": "소파나 의자에 앉아 있는 동안 엉덩이부터 따뜻하게 데우는 1인용 전기방석입니다.",
+   "summary": [
+    "전원을 넣으면 열선이 골고루 퍼지고, 쓰지 않을 때는 돌돌 말아 두면 됩니다. 등받이 의자나 소파 한쪽에 깔아 두기 좋은 크기입니다."
+   ],
+   "search_keyword": "전기방석 1인용"
+  },
+  {
+   "id": "k2-gloves",
+   "name": "K2 세이프티 히트플렉스 니트 장갑, 1세트, 블랙",
+   "partners_link": "https://link.coupang.com/a/iJZgIrr1O0",
+   "image": "img/products/k2-gloves.jpg",
+   "account": "ads",
+   "category": "출퇴근길",
+   "hook": "자전거 손잡이나 버스 손잡이를 잡는 아침, 손끝이 시린 것을 덜어 주는 니트 장갑입니다.",
+   "summary": [
+    "니트로 짠 장갑이라 손등에 닿는 감촉이 부드럽고, 두께가 두껍지 않아 가방이나 코트 주머니에 넣어 두기 좋습니다."
+   ],
+   "search_keyword": "K2 방한장갑"
+  },
+  {
+   "id": "kimchi",
+   "name": "종가 포기김치, 2.3kg, 1개",
+   "partners_link": "https://link.coupang.com/a/iJZojEkCYe",
+   "image": "img/products/kimchi.jpg",
+   "account": "take",
+   "category": "겨울 야식",
+   "hook": "김장을 직접 담그지 않는 집에서 겨울 내내 꺼내 먹기 좋은 포기김치입니다.",
+   "summary": [
+    "한 통으로 와서 김치통에 옮겨 담아 두면 됩니다. 국이나 찌개에 넣을 때도 한 포기씩 꺼내 쓰기 좋습니다."
+   ],
+   "search_keyword": "종가 포기김치"
+  },
+  {
+   "id": "radiator",
+   "name": "신일 컴팩트 라디에이터 5핀, SER-D5500KP",
+   "partners_link": "https://link.coupang.com/a/iJZvbm24om",
+   "image": "img/products/radiator.jpg",
+   "account": "take",
+   "category": "겨울 준비",
+   "hook": "보일러를 켜기엔 아까운 날, 방 하나만 데우는 전기 라디에이터입니다.",
+   "summary": [
+    "기름이 도는 방식이라 바람이 일지 않고 소리가 크지 않습니다. 바퀴가 달려 있어 방과 거실 사이를 옮겨 가며 쓸 수 있습니다."
+   ],
+   "search_keyword": "신일 라디에이터"
+  },
+  {
+   "id": "tokyotomi-heater",
+   "name": "토요토미 팬히터 LC-L53 풀세트 (국내 정품 A/S 가능) 도요토미, BLACK",
+   "partners_link": "https://link.coupang.com/a/iJZycVPxSu",
+   "image": "img/products/tokyotomi-heater.jpg",
+   "account": "ads",
+   "category": "별별템",
+   "hook": "캠핑하는 사람들이 먼저 찾는 일본식 팬히터입니다. 쿠팡에 정품으로 올라와 있습니다.",
+   "summary": [
+    "기름을 넣고 쓰는 난로라 환기에 신경 써야 하고, 무게가 있어 한 번 자리를 잡으면 거실 한쪽에 두고 쓰게 됩니다."
+   ],
+   "search_keyword": "토요토미 팬히터"
+  },
+  {
+   "id": "drone",
+   "name": "DJI Neo 2 플라이 모어 콤보 드론, 혼합색상, 1세트",
+   "partners_link": "https://link.coupang.com/a/iJZCB6mDYq",
+   "image": "img/products/drone.jpg",
+   "account": "ads",
+   "category": "별별템",
+   "hook": "손바닥만 한 크기로 하늘 사진을 남기는 드론입니다. 쿠팡 가전 코너에 이런 것도 있습니다.",
+   "summary": [
+    "본체와 조종기, 배터리가 함께 오는 구성입니다. 겨울 여행에서 위에서 찍은 사진을 남기고 싶을 때 눈에 들어오는 세트입니다."
+   ],
+   "search_keyword": "DJI Neo 2 드론"
+  },
+  {
+   "id": "premiere-projector",
+   "name": "삼성전자 The Premiere 프로젝터 웜 화이트 254~330cm 방문설치, SP-LPDU9SAXXKR",
+   "partners_link": "https://link.coupang.com/a/iJZGHOUWlM",
+   "image": "img/products/premiere-projector.jpg",
+   "account": "ads",
+   "category": "별별템",
+   "hook": "벽에 붙여 두고 쓰는 삼성 초단초점 프로젝터입니다. 장바구니에 담아 둘 수 있는 가전으로 쿠팡에 올라와 있습니다.",
+   "summary": [
+    "방문 설치로 배송되는 모델이라 자리를 잡아 주는 과정까지 포함되어 있습니다. 거실 벽 한 면을 화면으로 쓰고 싶을 때 비교해 볼 만한 상품입니다."
+   ],
+   "search_keyword": "삼성 더 프리미어 프로젝터"
+  },
+  {
+   "id": "frost-cover",
+   "name": "카템 3중 차단 마그네틱 성에방지 커버, 전차종, 1세트",
+   "partners_link": "https://link.coupang.com/a/iLFf9cx10m",
+   "image": "img/products/frost-cover.jpg",
+   "account": "take",
+   "category": "출퇴근길",
+   "hook": "아침에 성에를 긁는 대신 밤에 덮어 두는 앞유리 커버입니다.",
+   "summary": [
+    "자석과 문틈 고정 방식이라 덮어 두고 아침에 걷어 내면 됩니다. 사이드미러까지 함께 덮는 구성이라 유리에 앉은 성에를 밀어 내는 시간을 줄이는 쪽입니다."
+   ],
+   "search_keyword": "차량 성에방지커버"
+  },
+  {
+   "id": "heating-vest",
+   "name": "에쉬울프 USB 발열조끼 스마트 온열조끼, DR013",
+   "partners_link": "https://link.coupang.com/a/iLFuzgsa9k",
+   "image": "img/products/heating-vest.jpg",
+   "account": "take",
+   "category": "출퇴근길",
+   "hook": "보조배터리를 꽂으면 앞판과 뒷판이 데워지는 조끼입니다.",
+   "summary": [
+    "패딩 안에 껴입거나 단독으로 입고 다닐 수 있는 두께입니다. USB 연결 방식이라 쓰는 보조배터리 용량에 따라 사용 시간이 달라지고, KC 인증 표기가 있는지 확인해 두는 편이 좋습니다."
+   ],
+   "search_keyword": "USB 발열조끼"
+  },
+  {
+   "id": "electric-grill",
+   "name": "홈플래닛 반반 멀티 전기그릴(개별 온도 조절), AD-SK18",
+   "partners_link": "https://link.coupang.com/a/iLEWQmy5U4",
+   "image": "img/products/electric-grill.jpg",
+   "account": "take",
+   "category": "연말 홈파티",
+   "hook": "한쪽은 굽고 한쪽은 끓이는 반반 상판 전기그릴입니다.",
+   "summary": [
+    "좌우 온도를 따로 조절해 고기와 국물 요리를 같이 올려 둘 수 있습니다. 상판이 넓어 식탁 가운데에 두고 여러 명이 둘러앉기 좋습니다."
+   ],
+   "search_keyword": "반반 전기그릴"
+  },
+  {
+   "id": "fishbread-maker",
+   "name": "위즈웰 간식 메이커 3종 세트 붕어빵 + 와플 + 샌드위치, WSW-6137",
+   "partners_link": "https://link.coupang.com/a/iLE0sQqZEq",
+   "image": "img/products/fishbread-maker.jpg",
+   "account": "take",
+   "category": "겨울 간식",
+   "hook": "플레이트를 바꿔 끼우면 붕어빵, 와플, 샌드위치가 되는 전기 메이커입니다.",
+   "summary": [
+    "붕어빵틀과 와플판, 샌드위치판이 한 세트로 옵니다. 아이와 같이 반죽을 붓고 기다리는 겨울 방학 간식용입니다."
+   ],
+   "search_keyword": "붕어빵 메이커"
+  },
+  {
+   "id": "home-sauna",
+   "name": "[휴먼사우나] 로벤스 편백나무+히노끼 스톤찜질+좌훈+족욕찜질 원적외선 반신욕기, LPH-300",
+   "partners_link": "https://link.coupang.com/a/iLFmqwxj0C",
+   "image": "img/products/home-sauna.jpg",
+   "account": "ads",
+   "category": "별별템",
+   "hook": "집에 들이는 1인용 반신욕기입니다. 편백나무 안에서 앉는 자리와 스톤을 데우는 구조입니다.",
+   "summary": [
+    "원적외선 방식이라 물을 끓이지 않고 앉는 자리와 스톤을 데웁니다. 크기와 무게가 있어 둘 자리와 문 폭을 먼저 재 보고 정하는 편이 좋습니다."
+   ],
+   "search_keyword": "1인용 가정용 사우나"
+  },
+  {
+   "id": "snow-blower",
+   "name": "클라빈다 충전식 무선 전동 리튬 배터리 제설기 소형 다기능 휴대용 가정용 고출력 접이식, 1세트",
+   "partners_link": "https://link.coupang.com/a/iLF6x1Pvky",
+   "image": "img/products/snow-blower.jpg",
+   "account": "ads",
+   "category": "별별템",
+   "hook": "눈이 온 날 아침, 삽 대신 미는 충전식 제설기입니다.",
+   "summary": [
+    "충전 배터리로 눈을 밀어 내는 소형 제설기입니다. 배터리 포함 여부와 날개 폭이 값을 가릅니다. 같은 검색에 손에 드는 송풍기형이 섞여 나오니 상품 구분을 확인해 보세요."
+   ],
+   "search_keyword": "무선 제설기"
+  },
+  {
+   "id": "mini-dehumidifier",
+   "name": "EXTEDRG 제습기 2.8L 강력제습 가정용 저소음 원룸 미니 제습기, D9",
+   "partners_link": "https://link.coupang.com/a/iNjEeRx34C",
+   "image": "img/products/mini-dehumidifier.jpg",
+   "account": "take",
+   "category": "결로·습기",
+   "hook": "창틀에 물방울이 맺히는 날, 방 안 물을 물통으로 모으는 작은 제습기입니다.",
+   "summary": [
+    "옷장이나 욕실처럼 좁은 자리에 두는 2.8L 소형입니다. 물통이 차면 표시가 뜨고, 습도가 내려가면 스스로 멈춥니다."
+   ],
+   "search_keyword": "미니 제습기"
+  },
+  {
+   "id": "dehumidifier-12l",
+   "name": "롯데알미늄 제습기 12L, LDH-7000N",
+   "partners_link": "https://link.coupang.com/a/iNjUwx2rpA",
+   "image": "img/products/dehumidifier-12l.jpg",
+   "account": "take",
+   "category": "결로·습기",
+   "hook": "빨래를 널어 둔 방의 물을 하루 12L까지 빼내는 컴프레서 제습기입니다.",
+   "summary": [
+    "일일 제습량 12L, 사용면적 약 10평으로 표기된 모델입니다. 물통은 2L이고 연속배수 호스를 연결할 수 있어 물 비우는 일을 줄일 수 있습니다."
+   ],
+   "search_keyword": "가정용 제습기 12L"
+  },
+  {
+   "id": "winter-duvet",
+   "name": "코멧 홈 양면 극세사 솔리드 차렵이불",
+   "partners_link": "https://link.coupang.com/a/iNjFeUXyNw",
+   "image": "img/products/winter-duvet.jpg",
+   "account": "take",
+   "category": "겨울 침구",
+   "hook": "커버를 씌우지 않고 바로 덮는 겨울 극세사 차렵이불입니다.",
+   "summary": [
+    "솜이 안에 누벼 있어 이불커버 없이 쓰고, 빨래도 한 장만 하면 됩니다. 앞뒤 색이 달라 뒤집어 덮을 수 있습니다."
+   ],
+   "search_keyword": "극세사 차렵이불"
+  },
+  {
+   "id": "bathroom-heater",
+   "name": "한경희생활과학 PTC 온풍기 욕실 난방기 스탠드 벽걸이 전기히터, HAAN-4000(블랙)",
+   "partners_link": "https://link.coupang.com/a/iNkaGmHDW0",
+   "image": "img/products/bathroom-heater.jpg",
+   "account": "take",
+   "category": "욕실 난방",
+   "hook": "욕실 벽에 걸거나 세워 두고 샤워 전에 켜 두는 온풍기입니다.",
+   "summary": [
+    "벽에 걸거나 세워 두는 겸용형이라 좁은 욕실에서 놓을 자리를 골라 쓸 수 있습니다. 물이 닿는 곳에 두는 제품이라 설치 위치와 전원은 설명서를 따라 확인해 두는 편이 좋습니다."
+   ],
+   "search_keyword": "욕실 온풍기"
+  },
+  {
+   "id": "foot-spa",
+   "name": "이노크아든 사파이어 스파 족욕기, FM-505, 화이트",
+   "partners_link": "https://link.coupang.com/a/iNjK48KKbs",
+   "image": "img/products/foot-spa.jpg",
+   "account": "take",
+   "category": "겨울 발 보온",
+   "hook": "물을 받아 온도를 맞춰 두는 습식 족욕기입니다.",
+   "summary": [
+    "온도를 정해 두면 맞춰 가열하고, 바닥에 지압 롤러와 거품 기능이 있습니다. 고정형이라 둘 자리와 콘센트 위치를 먼저 정하는 편이 좋습니다."
+   ],
+   "search_keyword": "가정용 족욕기"
+  },
+  {
+   "id": "neck-massager",
+   "name": "제스파 플러스 목어깨 등 허리 마사지기, ZP187, 퍼플",
+   "partners_link": "https://link.coupang.com/a/iNjJRe2DPU",
+   "image": "img/products/neck-massager.jpg",
+   "account": "take",
+   "category": "겨울 몸풀기",
+   "hook": "목에 걸치고 기대서 쓰는 목·어깨 마사지기입니다.",
+   "summary": [
+    "4개의 안마볼이 돌아가며 방향을 바꾸고, 온열을 함께 켤 수 있습니다. 15분이 지나면 스스로 꺼지고, 차량용 전원선이 함께 들어 있습니다."
+   ],
+   "search_keyword": "목어깨 마사지기"
+  },
+  {
+   "id": "filter-shower",
+   "name": "코멧 홈 파워수압 필터 샤워기 본품 + 필터 2개입, 실버",
+   "partners_link": "https://link.coupang.com/a/iNjGtwDojc",
+   "image": "img/products/filter-shower.jpg",
+   "account": "take",
+   "category": "욕실",
+   "hook": "헤드 안쪽 필터로 물을 한 번 거르는 샤워기입니다.",
+   "summary": [
+    "본체와 필터 2개가 한 세트로 옵니다. 필터는 2~3개월 주기로 갈아 끼우고, 수압을 올려 주는 판이 들어 있습니다."
+   ],
+   "search_keyword": "필터 샤워기"
+  },
+  {
+   "id": "firewood-stove",
+   "name": "아웃도어웍스 화목난로, OW200",
+   "partners_link": "https://link.coupang.com/a/iNjIJWmvVk",
+   "image": "img/products/firewood-stove.jpg",
+   "account": "ads",
+   "category": "별별템",
+   "hook": "장작을 넣고 불을 보는 캠핑용 화목난로입니다.",
+   "summary": [
+    "연통과 함께 세팅하는 스테인리스 난로입니다. 불을 쓰는 제품이라 실내에서는 환기와 설치 자리, 소방 안전을 먼저 확인해야 합니다."
+   ],
+   "search_keyword": "캠핑 화목난로"
+  },
+  {
+   "id": "thermos-lunchbox",
+   "name": "써모스 일체형 대용량 보온도시락 + 보온백 + 수저 세트, 샌드베이지, 1개",
+   "partners_link": "https://link.coupang.com/a/iNGqzfSzhA",
+   "image": "img/products/thermos-lunchbox.jpg",
+   "account": "take",
+   "category": "주방·도시락",
+   "hook": "국물이나 반찬이 식지 않게 싸 가는 보온도시락입니다.",
+   "summary": [
+    "1500ml를 네 단으로 나눠 담는 일체형이고 보온백과 수저가 같이 옵니다. 보냉도 되는 제품으로 표기돼 있습니다."
+   ],
+   "search_keyword": "써모스 보온도시락"
+  },
+  {
+   "id": "advent-calendar",
+   "name": "오리온 크리스마스 어드벤트 캘린더 과자세트, 9종, 1세트",
+   "partners_link": "https://link.coupang.com/a/iNGrtQRPe8",
+   "image": "img/products/advent-calendar.jpg",
+   "account": "myeongjanae",
+   "category": "크리스마스",
+   "hook": "12월에 하루씩 열어 보는 크리스마스 달력입니다.",
+   "summary": [
+    "과자 9종이 들어 있는 혼합 세트입니다. 상자 겉면에 작은 문들이 있어 12월에 하나씩 열어 보는 방식입니다."
+   ],
+   "search_keyword": "어드벤트 캘린더"
+  },
+  {
+   "id": "heating-tent",
+   "name": "따수미 패브릭 난방텐트 3인용",
+   "partners_link": "https://link.coupang.com/a/iNGssAUnfM",
+   "image": "img/products/heating-tent.jpg",
+   "account": "take",
+   "category": "겨울 난방·방풍",
+   "hook": "침대 위에 씌워 방 하나만 덥히는 난방텐트입니다.",
+   "summary": [
+    "지퍼로 여닫고 바닥이 없는 구조라 침대 위에 덮어 쓰는 방식입니다. 3인용(킹) 크기로 나온 제품입니다."
+   ],
+   "search_keyword": "패브릭 난방텐트"
+  },
+  {
+   "id": "baby-wipes",
+   "name": "코멧 오리지널 유아용 아기물티슈 캡형, 100매입",
+   "partners_link": "https://link.coupang.com/a/iNGtoaNmy4",
+   "image": "img/products/baby-wipes.jpg",
+   "account": "myeongjanae",
+   "category": "생필품",
+   "hook": "한 장씩 뽑아 쓰는 아기물티슈입니다.",
+   "summary": [
+    "캡을 눌러 한 장씩 뽑는 캡형 100매입입니다. 상품평이 49만 개가 넘고 한 달에 10만 명 이상이 산 상품입니다."
+   ],
+   "search_keyword": "코멧 아기물티슈"
+  },
+  {
+   "id": "kids-balaclava",
+   "name": "우드피카 유아용 패치 바라클라바 넥워머",
+   "partners_link": "https://link.coupang.com/a/iNGukGGgi4",
+   "image": "img/products/kids-balaclava.jpg",
+   "account": "take",
+   "category": "겨울 방한",
+   "hook": "목부터 머리까지 한 번에 덮는 아동용 넥워머입니다.",
+   "summary": [
+    "단추로 여미는 아크릴 니트라 목도리처럼 풀리지 않습니다. 아동·유아용으로 나온 제품입니다."
+   ],
+   "search_keyword": "유아 바라클라바"
+  },
+  {
+   "id": "socks-5set",
+   "name": "퍼니스코 여성 겨울 수면 양말 5종 SET",
+   "partners_link": "https://link.coupang.com/a/iO8Bl4KKOa",
+   "image": "img/products/socks-5set.jpg",
+   "account": "take",
+   "category": "겨울 침구·수면",
+   "hook": "밤에 발이 시려 양말을 신고 자는 집에 두는 무압박 수면양말입니다.",
+   "summary": [
+    "밴딩을 세게 조이지 않아 신고 자도 발목에 자국이 덜 남습니다. 다섯 켤레가 한 세트라 빨아 가며 돌려 신기 좋습니다."
+   ],
+   "search_keyword": "여성 수면양말 5종"
+  },
+  {
+   "id": "socks-4set",
+   "name": "이지하임 4켤레 털빠짐없는 편안한 무압박 남녀공용 수면양말 세트",
+   "partners_link": "https://link.coupang.com/a/iO8FgfqG8O",
+   "image": "img/products/socks-4set.jpg",
+   "account": "take",
+   "category": "겨울 침구·수면",
+   "hook": "수면양말을 신고 나면 털이 묻어 나와 고민이던 집에 두는 네 켤레 세트입니다.",
+   "summary": [
+    "상품명에 털 빠짐을 줄인 소재로 표기돼 있습니다. 남녀공용으로 나와 온 가족이 나눠 신을 수 있습니다."
+   ],
+   "search_keyword": "무압박 수면양말 4켤레"
+  },
+  {
+   "id": "hotpack-attach",
+   "name": "하루온 붙이는 핫팩 50g 10개입, 2개",
+   "partners_link": "https://link.coupang.com/a/iO8CicdLVc",
+   "image": "img/products/hotpack-attach.jpg",
+   "account": "take",
+   "category": "겨울 방한",
+   "hook": "옷 안쪽에 붙여 두면 손에 쥐지 않아도 등과 배가 따뜻한 핫팩입니다.",
+   "summary": [
+    "10개입 봉지 두 개로 오는 구성입니다. 상품평이 5만 2천 개가 넘고, 최근 한 달 사이 7천 명 이상이 산 것으로 표시돼 있습니다."
+   ],
+   "search_keyword": "하루온 붙이는 핫팩"
+  },
+  {
+   "id": "dish-soap",
+   "name": "순샘 구연산 자몽향 주방세제 리필, 1.4L, 3개",
+   "partners_link": "https://link.coupang.com/a/iO8DtBKacu",
+   "image": "img/products/dish-soap.jpg",
+   "account": "take",
+   "category": "살림·세제",
+   "hook": "설거지할 때 기름이 잘 빠지지 않아 세제를 더 짜게 되는 집에 두는 리필입니다.",
+   "summary": [
+    "1.4L 리필 세 통 구성입니다. 구연산이 들어간 자몽향 세제로 표기돼 있습니다."
+   ],
+   "search_keyword": "순샘 주방세제 리필"
+  },
+  {
+   "id": "drying-rack",
+   "name": "코멧 홈 접이식 대형 빨래건조대, 그레이, 1개",
+   "partners_link": "https://link.coupang.com/a/iO8Eo2uBq0",
+   "image": "img/products/drying-rack.jpg",
+   "account": "take",
+   "category": "살림·빨래",
+   "hook": "겨울엔 밖에 못 널어 거실에 건조대를 펴 두게 되는 집에 두는 접이식 건조대입니다.",
+   "summary": [
+    "쓰지 않을 때는 접어 세워 둘 수 있습니다. 상품평이 2만 2천 개가 넘는 상품입니다."
+   ],
+   "search_keyword": "코멧 접이식 빨래건조대"
+  },
+  {
+   "id": "dyson-airwrap",
+   "name": "다이슨 에어랩 id 멀티 스타일러 앤 드라이어, 161845-01, 블루 + 코퍼",
+   "partners_link": "https://link.coupang.com/a/iO8Gt4yyfk",
+   "image": "img/products/dyson-airwrap.jpg",
+   "account": "ads",
+   "category": "뷰티·가전",
+   "hook": "겨울 외출 전에 머리를 말리고 모양까지 잡고 싶다는 말이 나올 때 눈에 들어오는 기계입니다.",
+   "summary": [
+    "본체와 여러 가지 헤드가 함께 오는 구성입니다. 머리를 말리는 일과 모양을 잡는 일을 한 자리에서 끝내는 쪽입니다."
+   ],
+   "search_keyword": "다이슨 에어랩"
+  },
+  {
+   "id": "massage-chair",
+   "name": "제스파 컴포르테 안마의자 + 전용 러그 방문설치, ZPC2034(안마의자), ZP540(러그), 퓨어화이트",
+   "partners_link": "https://link.coupang.com/a/iO8HqggG16",
+   "image": "img/products/massage-chair.jpg",
+   "account": "ads",
+   "category": "가전·설치",
+   "hook": "퇴근하고 소파 대신 앉겠다고 하는 자리에 놓는 전신 안마의자입니다.",
+   "summary": [
+    "안마의자와 전용 러그가 함께 오고 방문 설치로 배송됩니다. 크기와 무게가 있어 둘 자리와 문 폭을 먼저 재 보고 정하는 편이 좋습니다."
+   ],
+   "search_keyword": "제스파 컴포르테 안마의자"
+  },
+  {
+   "id": "homstar-pink",
+   "name": "홈스타 핑크파워 욕실 찌든때 클리너, 750ml, 2개",
+   "partners_link": "https://link.coupang.com/a/iQCW1zM8US",
+   "image": "img/products/homstar-pink.jpg",
+   "account": "take",
+   "category": "욕실·위생",
+   "hook": "욕실 타일과 줄눈의 찌든 때에 뿌려 두는 거품형 세정제입니다.",
+   "summary": [
+    "분사대가 달린 750ml 두 통 구성입니다. 거품을 붙여 두었다가 물로 헹구는 방식으로 쓰고, 욕실과 주방에 한 통씩 나눠 둘 수 있습니다."
+   ],
+   "search_keyword": "홈스타 핑크파워",
+   "evidence": {
+    "shorts_url": "https://www.youtube.com/shorts/ln-Zo04IiU4",
+    "views": 5600000,
+    "uploaded": "2026-08-12",
+    "store_word": "다이소",
+    "why_coupang": "영상에서 이 제품은 다이소보다 쿠팡이 더 저렴하다고 짚었습니다. 두 통 구성으로 한 번에 받는 쪽입니다."
+   }
+  },
+  {
+   "id": "shower-rod-shelf",
+   "name": "물빠짐 샤워봉 거치 선반 + 보조캡 3종 + 방수테이프 세트, 화이트, 1세트",
+   "partners_link": "https://link.coupang.com/a/iQC1PH3waW",
+   "image": "img/products/shower-rod-shelf.jpg",
+   "account": "take",
+   "category": "욕실 수납",
+   "hook": "샤워봉에 걸어 물이 빠지는 자리에 두는 선반입니다.",
+   "summary": [
+    "샤워봉에 걸어 고정하는 방식이라 타공 없이 설치합니다. 바닥이 물빠짐 구조라 샴푸병 밑에 물이 고이지 않고, 보조캡과 방수테이프가 함께 옵니다."
+   ],
+   "search_keyword": "샤워봉 선반",
+   "evidence": {
+    "shorts_url": "https://www.youtube.com/shorts/ln-Zo04IiU4",
+    "views": 5600000,
+    "uploaded": "2026-08-12",
+    "store_word": "다이소",
+    "why_coupang": "샤워봉에 거는 방식이라 타공 없이 쓰고, 보조캡과 방수테이프까지 한 세트로 옵니다."
+   }
+  },
+  {
+   "id": "bathroom-shelf-set",
+   "name": "다용도 무타공 욕실 수납선반 6종 세트 일자형 드라이기 거치대 비누받침대 칫솔걸이, 화이트, 1세트",
+   "partners_link": "https://link.coupang.com/a/iQC5PCoQuq",
+   "image": "img/products/bathroom-shelf-set.jpg",
+   "account": "take",
+   "category": "욕실 수납",
+   "hook": "못을 쓰지 않고 붙이는 욕실 수납 6종 세트입니다.",
+   "summary": [
+    "일자형 선반과 비누받침, 칫솔걸이, 드라이기 거치대를 한 세트로 묶은 구성입니다. 물이 빠지는 구조라 세면대 옆에 두기 좋습니다."
+   ],
+   "search_keyword": "무타공 욕실선반 세트",
+   "evidence": {
+    "shorts_url": "https://www.youtube.com/shorts/ln-Zo04IiU4",
+    "views": 5600000,
+    "uploaded": "2026-08-12",
+    "store_word": "다이소",
+    "why_coupang": "6종을 한 세트로 묶어 욕실 수납을 한 번에 맞추는 구성입니다."
+   }
+  },
+  {
+   "id": "kobukchip-sanghu",
+   "name": "오리온 꼬북칩 얼얼한 샹궈맛, 102g, 12개",
+   "partners_link": "https://link.coupang.com/a/iQESmpr2vQ",
+   "image": "img/products/kobukchip-sanghu.jpg",
+   "account": "ads",
+   "category": "편의점 간식·과자",
+   "hook": "편의점에서 한 봉씩 집어 오던 매운 과자를 열두 봉 한 번에 받는 구성입니다.",
+   "summary": [
+    "샹궈 향과 얼얼한 매운맛이 도는 102g 봉입니다. 열두 봉이라 야식이나 간식으로 하나씩 꺼내 먹기 좋고, 편의점에 들러 낱봉으로 사 모으는 일이 줄어듭니다. 신상이라 상품평은 아직 적습니다."
+   ],
+   "search_keyword": "꼬북칩 얼얼한 샹궈맛",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측(2026-12-03)",
+    "checked": "2026-12-03",
+    "product_id": "9804602605",
+    "review_count": 14,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자는 없고 상품평 수만 확인했습니다.",
+    "price": "12개 구성 22,900원으로 표시",
+    "shipping": "무료배송 · 모레(토) 12/5 도착 예정 · 재고 있음(수량 선택 가능)",
+    "shorts_url": "https://www.youtube.com/shorts/x02aTqykcHY",
+    "views": 104537,
+    "uploaded": "2026-11-05",
+    "store_word": "편의점",
+    "why_coupang": "편의점에서 낱봉으로 집어 오는 102g을 열두 봉 묶음으로 받습니다. 신상이라 상품평이 적어 리뷰 인용 줄은 빼고 구성만 쓰는 편이 좋습니다."
+   }
+  },
+  {
+   "id": "abc-choco-187",
+   "name": "롯데웰푸드 ABC 초콜릿, 187g, 4개",
+   "partners_link": "https://link.coupang.com/a/iQEVKNmeo8",
+   "image": "img/products/abc-choco-187.jpg",
+   "account": "ads",
+   "category": "간식·초콜릿",
+   "hook": "마트에서 한 봉씩 사 오던 ABC 초콜릿을 네 봉 묶어 받는 구성입니다.",
+   "summary": [
+    "187g 봉지 네 개로 옵니다. 상품 페이지 기본 노출이 4개 구성이고 2개·8개 옵션도 함께 있습니다.",
+    "책상 서랍이나 가방에 나눠 두고 하나씩 꺼내 먹기 좋고, 상품평이 사만 오천 건 넘게 쌓였으며 로켓배송으로 다음 날 도착합니다."
+   ],
+   "search_keyword": "롯데 ABC 초콜릿 187g",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-12-03",
+    "product_id": "26459835",
+    "review_count": 45161,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수만 확인했습니다.",
+    "price": "기본 4개 구성 15,980원(웰컴백 쿠폰할인 3일 남음)으로 표시. 결제 칸에 0원이 함께 보이는 표시 오류가 있어 실제 결제가는 확정하지 못했습니다.",
+    "shipping": "무료배송 · 내일(금) 12/4 도착 · 재고 있음(2개·4개·8개 옵션)",
+    "shorts_url": "https://www.youtube.com/shorts/ztY8I1H1tVI",
+    "views": 151571,
+    "uploaded": "2026-11-11",
+    "store_word": "마트",
+    "why_coupang": "영상은 마트 신상 ABC 소프트밀크 187g 한 봉을 소개합니다. 쿠팡에서는 같은 187g 봉을 네 개 묶음으로 받고 로켓배송으로 다음 날 옵니다.",
+    "note": "2026-12-03 확인 결과 기본 노출 옵션이 3개에서 4개(15,980원)로 바뀌어 상품명·후킹·요약을 4개 기준으로 고쳤습니다."
+   }
+  },
+  {
+   "id": "ediya-toffe-nut",
+   "name": "이디야 비니스트 토피넛 라떼분말, 20g, 30개입, 1개",
+   "partners_link": "https://link.coupang.com/a/iQEYy7kS3E",
+   "image": "img/products/ediya-toffe-nut.jpg",
+   "account": "take",
+   "category": "겨울 음료·커피",
+   "hook": "코스트코에서 상자째 사 오던 토피넛 라떼 스틱을 서른 봉으로 받는 구성입니다.",
+   "summary": [
+    "20g 스틱 30개입 한 상자입니다. 뜨거운 물에 한 봉 풀면 되고 상품평이 8천 개가 넘습니다. 코스트코에 가지 않아도 로켓배송으로 다음 날 도착합니다."
+   ],
+   "search_keyword": "이디야 토피넛 라떼",
+   "evidence": {
+    "shorts_url": "https://www.youtube.com/shorts/kJlODeg5_hQ",
+    "views": 125233,
+    "uploaded": "2026-11-19",
+    "store_word": "코스트코",
+    "why_coupang": "영상은 코스트코에서 이디야 토피넛 라떼 한 상자를 장바구니에 담습니다. 쿠팡 같은 30개입 상자가 할인가로 올라와 있고, 회원이 아니어도 다음 날 도착합니다."
+   }
+  },
+  {
+   "id": "led-thermo-clock",
+   "name": "샤오미 디지털 대화면 LCD 시계 온습도계(건전지포함), 화이트, 2개",
+   "partners_link": "https://link.coupang.com/a/iShBc92TL2",
+   "image": "img/products/led-thermo-clock.jpg",
+   "account": "ads",
+   "category": "자취 살림",
+   "hook": "원룸 책상 위에 두고 온도와 습도, 시각을 한 화면으로 보는 시계입니다.",
+   "summary": [
+    "숫자가 크게 뜨는 LCD 화면에 온도와 습도, 시각이 함께 나옵니다. 건전지가 들어 있어 콘센트 없이 두면 되고, 두 개라 방과 거실에 하나씩 나눠 둘 수 있습니다."
+   ],
+   "search_keyword": "샤오미 온습도계 시계",
+   "evidence": {
+    "shorts_url": "https://www.youtube.com/shorts/QXoij_61VqA",
+    "views": 248370,
+    "uploaded": "2026-11-17",
+    "store_word": "쿠팡",
+    "why_coupang": "영상 첫 번째 항목이 습도와 온도, 요일을 보여 주는 무선 시계입니다. 쿠팡에서는 같은 화면 구성의 온습도계를 두 개 묶음으로 받습니다."
+   }
+  },
+  {
+   "id": "slim-power-strip",
+   "name": "필립스 고용량 멀티탭 3구 홈탭 납작멀티탭, 그레이 CHP1134G, 1개, 1.5m",
+   "partners_link": "https://link.coupang.com/a/iShJgZ75vU",
+   "image": "img/products/slim-power-strip.jpg",
+   "account": "ads",
+   "category": "자취 살림",
+   "hook": "소파 뒤나 책상 밑 좁은 틈에 밀어 넣는 납작 플러그 멀티탭입니다.",
+   "summary": [
+    "플러그가 꺾여 있어 벽과 가구 사이 좁은 자리에도 들어갑니다. 3구에 선 길이 1.5m이고, 필립스 브랜드로 나온 제품입니다."
+   ],
+   "search_keyword": "필립스 납작 멀티탭 3구",
+   "evidence": {
+    "shorts_url": "https://www.youtube.com/shorts/QXoij_61VqA",
+    "views": 248370,
+    "uploaded": "2026-11-17",
+    "store_word": "쿠팡",
+    "why_coupang": "영상 열 번째 항목이 소파 뒤 좁은 틈의 콘센트를 쓰는 납작 멀티탭입니다. 쿠팡에서는 KC 인증을 받은 같은 납작형 3구를 상품평 856개·다음 날 배송으로 받습니다.",
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-12-01",
+    "product_id": "9371201862",
+    "review_count": 856,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자는 없고 최고 86%·좋음 9% 분포와 항목 평가(편리성 아주 편리 87%·견고함 아주 견고 85%)만 표시됩니다.",
+    "price": "17,900원(웰컴백 쿠폰 적용가, 5일 남음 · 3구 1.5m 그레이 기준)",
+    "shipping": "무료배송 · 내일(12/2) 도착 예정 · 판매자 (주)릴라이블(인천 연수구)",
+    "cert": "KC 전기용품 안전인증 SU04362-25006",
+    "buyers": "한 달간 1,000명 이상 구매"
+   }
+  },
+  {
+   "id": "dove-cream-bar",
+   "name": "도브 뷰티 크림바, 90g, 12개입",
+   "partners_link": "https://link.coupang.com/a/iShGQwqRzM",
+   "image": "img/products/dove-cream-bar.jpg",
+   "account": "ads",
+   "category": "욕실·비누",
+   "hook": "샤워할 때 한 개씩 꺼내 쓰는 도브 비누를 열두 개 묶어 받는 구성입니다.",
+   "summary": [
+    "90g 낱개 열두 개가 한 상자로 옵니다. 상품평이 7만 건을 넘고 최근 한 달 사이 만 명 이상이 산 것으로 표시된 상품입니다."
+   ],
+   "search_keyword": "도브 뷰티 크림바 90g",
+   "evidence": {
+    "shorts_url": "https://www.youtube.com/shorts/BLHLS0toKYE",
+    "views": 276427,
+    "uploaded": "2026-11-15",
+    "store_word": "다이소",
+    "why_coupang": "영상은 다이소에서 산 작은 도브 비누를 짜서 쓰는 용기에 옮겨 담는 장면을 보여 줍니다. 쿠팡에서는 같은 90g 비누를 열두 개 한 상자로 받습니다."
+   }
+  },
+  {
+   "id": "veg-spinner",
+   "name": "벨라쿠진 무연마제 올스텐 304 짤순이 파스타망, 1세트",
+   "partners_link": "https://link.coupang.com/a/iShEQzGA68",
+   "image": "img/products/veg-spinner.jpg",
+   "account": "take",
+   "category": "주방 살림",
+   "hook": "데친 나물의 물을 손으로 짜지 않아도 되는 스테인리스 짤순이입니다.",
+   "summary": [
+    "바스켓에 데친 나물이나 불린 두부를 넣고 뚜껑을 눌러 물을 빼는 방식입니다. 파스타 삶은 물을 빼는 망으로도 쓰는 구성이고, 로켓배송으로 다음 날 도착합니다."
+   ],
+   "search_keyword": "벨라쿠진 짤순이",
+   "evidence": {
+    "shorts_url": "https://www.youtube.com/shorts/VHdqdcscMbw",
+    "views": 196064,
+    "uploaded": "2026-11-16",
+    "store_word": "쿠팡",
+    "why_coupang": "영상 첫 번째 항목이 뚜껑을 눌러 물을 빼는 스테인리스 짤순이입니다. 쿠팡에서 같은 방식의 올스텐 짤순이를 로켓배송으로 받습니다."
+   }
+  },
+  {
+   "id": "thermal-pot",
+   "name": "키친아트 대용량 보온 티포트 1.8L, KAEP-8520",
+   "partners_link": "https://link.coupang.com/a/iTWvfu4RvE",
+   "image": "img/products/thermal-pot.jpg",
+   "account": "take",
+   "category": "주방 살림",
+   "hook": "대추나 과일을 넣고 버튼만 누르면 차가 우러나고, 마실 만큼 따라내는 전기 티포트입니다.",
+   "summary": [
+    "1.8L 유리 용기에 스테인리스 스트레이너가 들어 있는 전기 티포트입니다. 다이소 제품처럼 버튼으로 차를 내리지만 용량이 커서 식구가 여럿인 집이나 손님이 오는 날 한 번에 끓여 두기 좋습니다. 로켓배송 배지가 붙은 상품입니다."
+   ],
+   "search_keyword": "키친아트 보온 티포트 1.8L",
+   "evidence": {
+    "shorts_url": "https://www.youtube.com/shorts/tCPkJV_6a3I",
+    "views": 1109289,
+    "uploaded": "2026-11-11",
+    "store_word": "다이소",
+    "why_coupang": "영상은 다이소에서 산 보온 주전자에 차를 넣고 버튼을 눌러 따라내는 장면을 보여 줍니다. 쿠팡에서는 같은 버튼식에 용량이 더 큰 1.8L 티포트를 로켓배송으로 받습니다."
+   }
+  },
+  {
+   "id": "silicone-container-set",
+   "name": "실리샵 국산 플래티넘 실리콘 밀폐용기 세트 (3colors), 대형+중형+소형, 미들그레이, 1개",
+   "partners_link": "https://link.coupang.com/a/iTWx799ftk",
+   "image": "img/products/silicone-container-set.jpg",
+   "account": "take",
+   "category": "주방 수납",
+   "hook": "다이소에서 하나씩 사 모으던 실리콘 밀폐용기를 대·중·소 한 세트로 받는 구성입니다.",
+   "summary": [
+    "국산 플래티넘 실리콘으로 만든 대형·중형·소형 세트입니다. 남은 반찬이나 밥을 소분해 담아 두는 용도로 쓰고, 세 가지 색상 중에 고를 수 있습니다. 낱개로 사 모으는 것과 달리 크기가 다른 세 개가 한 번에 옵니다."
+   ],
+   "search_keyword": "실리콘 밀폐용기 세트",
+   "evidence": {
+    "shorts_url": "https://www.youtube.com/shorts/Uc74lPPnfOE",
+    "views": 228297,
+    "uploaded": "2026-11-17",
+    "store_word": "다이소",
+    "why_coupang": "영상은 다이소 보관용기 아홉 가지를 소개하며 네 번째로 실리콘 100mL·200mL 용기를 보여 줍니다. 쿠팡에서는 같은 실리콘 용기를 대·중·소 세트로 받습니다."
+   }
+  },
+  {
+   "id": "stain-tissue",
+   "name": "고릴라랩 의류 얼룩 클리너 쏙티슈 10매입, 혼합색상, 1개",
+   "partners_link": "https://link.coupang.com/a/iTWA56cFZ6",
+   "image": "img/products/stain-tissue.jpg",
+   "account": "take",
+   "category": "살림·빨래",
+   "hook": "외출 중 옷에 묻은 얼룩을 그 자리에서 닦아 내는 휴대용 얼룩 제거 티슈입니다.",
+   "summary": [
+    "한 장씩 개별 포장된 열 매가 한 상자로 옵니다. 가방에 넣어 다니다가 식사 중 튄 기름이나 커피 자국에 바로 쓰고, 세탁 전에 목깃이나 소매 얼룩에 먼저 문질러 두는 용도로도 씁니다. 로켓배송 배지가 붙은 상품입니다."
+   ],
+   "search_keyword": "고릴라랩 얼룩 클리너 쏙티슈",
+   "evidence": {
+    "shorts_url": "https://www.youtube.com/shorts/zFQLZMHtk1Q",
+    "views": 200093,
+    "uploaded": "2026-11-16",
+    "store_word": "쿠팡",
+    "why_coupang": "영상 첫 번째 항목이 낱개로 포장돼 열 개씩 오는 얼룩 제거 티슈입니다. 쿠팡에서 같은 열 매입 구성을 로켓배송으로 받습니다."
+   }
+  },
+  {
+   "id": "heated-boots",
+   "name": "Mochae 발열 신발 USB충전 온열부츠 대용량 4000mAh 배터리 2개 3단계온도조절 물세탁가능 겨울 가정 사무실 야외, 화이트(260~265mm), NJB-01",
+   "partners_link": "https://link.coupang.com/a/iTWD6spgUC",
+   "image": "img/products/heated-boots.jpg",
+   "account": "ads",
+   "category": "출퇴근길",
+   "hook": "신발 안쪽에서 열이 나는 부츠라, 아침 등원길처럼 서서 기다리는 시간에 발이 덜 시립니다.",
+   "summary": [
+    "4000mAh 배터리 두 개가 함께 오고 3단계로 온도를 맞추는 충전식 온열부츠입니다. 물세탁이 되는 재질로 표기돼 있고, 집이나 사무실, 야외에서 신는 부츠형입니다. 화이트 260~265mm 사이즈로 나온 상품입니다."
+   ],
+   "search_keyword": "Mochae 온열부츠",
+   "evidence": {
+    "shorts_url": "https://www.youtube.com/shorts/O418_3awTW8",
+    "views": 146297,
+    "uploaded": "2026-11-13",
+    "store_word": "다이소",
+    "last_used": "2026-12-08",
+    "why_coupang": "영상 마지막 항목이 옆 주머니에 배터리를 넣어 하루 종일 발을 데우는 발열 부츠입니다. 쿠팡에서는 같은 방식의 충전식 온열부츠를 배터리 두 개 구성으로 받습니다."
+   }
+  },
+  {
+   "id": "music-frame-xmas",
+   "name": "노래나오는 냉장고자석 인테리어소품 크리스마스 선물 뮤직박스 액자 인스타히트, 세트 1 메인 + 9 자기테이프",
+   "partners_link": "https://link.coupang.com/a/iTZsVkfR0K",
+   "image": "img/products/music-frame-xmas.jpg",
+   "account": "take",
+   "category": "크리스마스·선물",
+   "hook": "냉장고 문에 붙여 두고 레코드판을 올리면 노래가 나오는 액자형 뮤직박스입니다.",
+   "summary": [
+    "액자 본체 하나에 자기테이프 레코드판 9개가 한 세트로 옵니다. 레코드판을 액자에 대면 노래가 나오는 방식으로 상품평에 적혀 있고, USB-C로 충전해 씁니다. 크리스마스 S1~S5 디자인과 할로윈 테마 중에 고를 수 있으며, 해외직구로 12/11 도착 예정으로 표시됩니다. 단순 변심 반품에는 왕복 배송비가 따로 붙습니다."
+   ],
+   "search_keyword": "노래나오는 냉장고자석 뮤직박스 액자",
+   "evidence": {
+    "source": "스레드 광고 레퍼런스 + 쿠팡 상품 페이지 실측",
+    "ad_reference": "2026-11-23 스레드에서 같은 구성(미니 레코드 냉장고 자석 뮤직박스) 상품이 58,100원에 광고되고 있었습니다.",
+    "price_merit": "이 리스팅은 45,800원으로 표시되어 광고가보다 낮고 무료배송입니다.",
+    "checked": "2026-11-23",
+    "product_id": "9735352404",
+    "review_count": 23,
+    "rating": 4.5,
+    "shipping": "무료배송 · 12/11 도착 예정 · 해외직구",
+    "return_note": "교환/반품 왕복비용 30,000원(고객 변심). 무료반품 아님.",
+    "substituted_for": "원래 확인한 상품(크리스마스 냉장고 자석 뮤직 플레이어 9종 NFC, productId 9714878008, 48,500원 · 상품평 21 · 무료배송 · 교환/반품 왕복 0원)은 파트너스 간편 링크 만들기에서 '법적으로 또는 판매자의 요청에 따라 링크 생성이 제한된 상품'으로 두 번 거절되어, 같은 구성의 링크 가능한 리스팅으로 담았습니다.",
+    "why_coupang": "같은 구성의 상품이 쿠팡에 여러 판매자로 올라와 있고, 그중 상품평이 23개 쌓인 리스팅입니다. 상품평에는 레코드판을 대면 노래가 나오고 자석이 잘 붙는다는 내용과 함께, 노래가 뒤바뀌어 붙어 있거나 아는 캐럴이 아니라는 불만도 있습니다."
+   }
+  },
+  {
+   "id": "survival-kit-12",
+   "name": "서바이벌 12종 생존키트 생존가방 야영 캠핑 비상용품 재난대비, 1세트, 블랙",
+   "partners_link": "https://link.coupang.com/a/iVBniEXBoy",
+   "image": "img/products/survival-kit-12.jpg",
+   "account": "take",
+   "category": "재난·비상",
+   "hook": "남편이 사 오자던 생존가방. 손전등과 공구, 구급용품까지 12가지가 한 가방에 들어 있습니다",
+   "summary": [
+    "칼과 멀티툴, 손전등, 구급용품까지 12가지가 한 가방에 담긴 세트입니다. 평점 4.5에 상품평이 760개 넘게 쌓였고, 무료배송으로 11/27 도착 예정으로 표시됩니다. 도구를 하나씩 사 모으는 대신 한 번에 갖추는 쪽입니다."
+   ],
+   "search_keyword": "생존가방 12종 생존키트",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-11-24",
+    "product_id": "4704405737",
+    "review_count": 767,
+    "rating": 4.5,
+    "shipping": "무료배송 · 11/27(금) 도착 예정",
+    "shorts_url": "https://www.youtube.com/shorts/fvHD3uk5_eA",
+    "views": 814169,
+    "uploaded": "2026-10-31",
+    "shorts_title": "남편이 비상물품을 사들이기 시작했다",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
+    "why_coupang": "생존도구를 하나씩 사 모으지 않고 12종을 한 세트로 갖출 수 있고, 상품평이 760개 넘게 쌓인 상품입니다."
+   }
+  },
+  {
+   "id": "survival-kit-ctm",
+   "name": "CTM 재난 생존 키트 서바이벌 가방 캠핑 야영 비상용품 40종, 1세트, 블랙(혼합)",
+   "partners_link": "https://link.coupang.com/a/iVBzsc8Lts",
+   "image": "img/products/survival-kit-ctm.jpg",
+   "account": "ads",
+   "category": "재난·비상",
+   "hook": "40가지가 한 가방에. 재난 대비 키트를 통째로 갖춘 구성입니다",
+   "summary": [
+    "구급·생존 도구 40종이 한 가방에 담긴 키트입니다. 무료배송으로 다음 날 도착 예정으로 표시되며, 상품평은 10여 개뿐이라 다른 키트와 구성을 견줘 보고 고르는 편이 좋습니다."
+   ],
+   "search_keyword": "CTM 재난 생존 키트 40종",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-11-26",
+    "product_id": "8719695106",
+    "review_count": 16,
+    "rating": null,
+    "shipping": "무료배송 · 내일(11/27) 도착 예정",
+    "shorts_url": "https://www.youtube.com/shorts/fvHD3uk5_eA",
+    "views": 814169,
+    "uploaded": "2026-10-31",
+    "shorts_title": "남편이 비상물품을 사들이기 시작했다",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
+    "why_coupang": "40종 구성이라 1인 가구가 재난가방을 처음 갖출 때 한 번에 채우기 좋습니다. 다만 상품평은 10여 개뿐이고 표시 가격이 정가 대비 크게 낮게 잡혀 있어, 다른 키트와 구성을 견줘 보는 편이 좋습니다.",
+    "rating_note": "상품 페이지에 평균 평점 숫자가 표시되지 않고 별점 분포만 있습니다(최고 82%·좋음 6%).",
+    "price": "정가 47,500원 · 일반할인가 91% 3,900원 · 와우 가입 쿠폰 적용 시 0원으로 표시",
+    "note": "11/26 10:06 재확인: 상품평 16개 그대로, 3,900원(91%) 그대로, 수량 더하기 비활성(1개 한도)이지만 판매 중이고 내일 도착 예정으로 표시됩니다. 교체 후보(아이리즈 40종)는 상품평 14개·배송비 3,000원·11/28 도착으로 오히려 조건이 나빠 교체하지 않고 그대로 두었습니다."
+   }
+  },
+  {
+   "id": "emergency-food-rice",
+   "name": "이지밥 진격의 비상식량 1식단 쇠고기비빔밥, 110g, 5개",
+   "partners_link": "https://link.coupang.com/a/iVBAJgjCdE",
+   "image": "img/products/emergency-food-rice.jpg",
+   "account": "take",
+   "category": "재난·비상",
+   "hook": "상온에 그대로 두고 먹는 비상식량. 쇠고기비빔밥 다섯 개 묶음입니다",
+   "summary": [
+    "비상식량으로 나온 110g 즉석밥 쇠고기비빔밥 다섯 개 묶음입니다. 상품평이 1,500개 넘고, 로켓배송으로 다음 날 도착 보장에 무료반품까지 붙어 있습니다. 집에 두고 오래 두는 용도라 유통기한은 받은 뒤 확인해 두는 편이 좋습니다."
+   ],
+   "search_keyword": "이지밥 진격의 비상식량 쇠고기비빔밥",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-11-24",
+    "product_id": "8327054230",
+    "review_count": 1532,
+    "rating": 4.5,
+    "shipping": "내일(11/25) 도착 보장 · 무료배송 · 무료반품",
+    "shorts_url": "https://www.youtube.com/shorts/2d5RWonYtZo",
+    "views": 1009378,
+    "uploaded": "2026-11-04",
+    "shorts_title": "비상 식량 준비 '이것'부터 하세요..!",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
+    "why_coupang": "비상식량으로 나온 즉석밥이라 상온 보관이 되고, 다섯 개 묶음이라 한 끼씩 돌려 먹기 좋습니다. 상품평이 1,500개 넘게 쌓인 상품입니다."
+   }
+  },
+  {
+   "id": "foil-blanket-10",
+   "name": "알뜰공식 비상용 보온 은박 담요 대 160 x 210 cm, 실버, 10개",
+   "partners_link": "https://link.coupang.com/a/iVBHZhUlRk",
+   "image": "img/products/foil-blanket-10.jpg",
+   "account": "take",
+   "category": "재난·비상",
+   "hook": "가방마다 한 장씩 넣어 둘 은박 담요. 열 장이 한 묶음입니다",
+   "summary": [
+    "160 x 210cm 큰 사이즈 은박 보온 담요 열 장이 한 묶음으로 옵니다. 상품평이 1,900개 넘게 쌓였고 다음 날 도착 예정입니다. 한 장씩 접어 차와 가방, 집 안 곳곳에 나눠 두는 용도입니다."
+   ],
+   "search_keyword": "비상용 은박 담요 대형",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-11-24",
+    "product_id": "6957933231",
+    "review_count": 1903,
+    "rating": 4.5,
+    "shipping": "내일(11/25) 도착 예정 · 무료배송",
+    "shorts_url": "https://www.youtube.com/shorts/2d5RWonYtZo",
+    "views": 1009378,
+    "uploaded": "2026-11-04",
+    "shorts_title": "비상 식량 준비 '이것'부터 하세요..!",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
+    "why_coupang": "은박 담요는 낱장으로도 팔지만, 여기는 160x210cm 큰 사이즈를 열 장 묶어 두기 때문에 차와 가방, 집에 나눠 둘 수 있습니다."
+   }
+  },
+  {
+   "id": "first-aid-pouch",
+   "name": "바이오플러스 EVA 구급낭 + 15종 구급약품, 1개",
+   "partners_link": "https://link.coupang.com/a/iVBGSMjp4C",
+   "image": "img/products/first-aid-pouch.jpg",
+   "account": "take",
+   "category": "재난·비상",
+   "hook": "반창고부터 소독약까지 15종을 한 파우치에 담은 가정용 구급낭입니다",
+   "summary": [
+    "EVA 소재 파우치에 구급용품 15종이 들어 있는 가정용 구급낭입니다. 상품평이 740개 넘고 다음 날 도착 예정입니다. 안에 든 약품의 종류와 유효기간은 받은 뒤 한 번 확인해 두는 편이 좋습니다."
+   ],
+   "search_keyword": "EVA 구급낭 15종",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-11-24",
+    "product_id": "8401243307",
+    "review_count": 743,
+    "rating": 4.5,
+    "shipping": "내일(11/25) 도착 예정 · 무료배송",
+    "shorts_url": "https://www.youtube.com/shorts/-0aGEPRe5-w",
+    "views": 657641,
+    "uploaded": "2026-11-15",
+    "shorts_title": "한국에서 비상사태 터졌을때 생존법",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
+    "why_coupang": "구급용품 15종을 한 파우치에 담아 두어 하나씩 사 모으지 않아도 됩니다. 상품평이 740개 넘게 쌓인 상품입니다."
+   }
+  },
+  {
+   "id": "lantern-powerbank",
+   "name": "코멧 휴대용 충전식 아웃도어 LED 캠핑 랜턴 + 보조배터리 10000mAh 세트, 블랙, 1개",
+   "partners_link": "https://link.coupang.com/a/iVBEAAHfoW",
+   "image": "img/products/lantern-powerbank.jpg",
+   "account": "ads",
+   "category": "재난·비상",
+   "hook": "정전된 밤 방을 밝히는 랜턴에, 휴대폰을 살리는 보조배터리까지 붙은 세트입니다",
+   "summary": [
+    "충전식 LED 랜턴과 10000mAh 보조배터리가 한 세트로 오는 구성입니다. 상품평이 370개 넘고 다음 날 도착 예정입니다. 켜 두는 시간에 따라 배터리가 줄어드니 밝기 단계를 낮춰 두는 편이 오래갑니다."
+   ],
+   "search_keyword": "충전식 캠핑 랜턴 보조배터리 세트",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-11-24",
+    "product_id": "8512052937",
+    "review_count": 374,
+    "rating": 5.0,
+    "shipping": "내일(11/25) 도착 예정 · 무료배송",
+    "shorts_url": "https://www.youtube.com/shorts/-0aGEPRe5-w",
+    "views": 657641,
+    "uploaded": "2026-11-15",
+    "shorts_title": "한국에서 비상사태 터졌을때 생존법",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
+    "last_used": "2026-12-07",
+    "why_coupang": "랜턴과 보조배터리를 따로 사면 두 개가 되지만, 이 세트는 랜턴에 10000mAh 배터리가 붙어 있어 정전 때 한 손에 들고 쓸 수 있습니다."
+   }
+  },
+  {
+   "id": "powerbank-30000",
+   "name": "YINTO 대용량 보조배터리 고속충전 30000mAh PD 22.5W QC3.0 잔량표시, 블랙, JM5",
+   "partners_link": "https://link.coupang.com/a/iVBFN75lw4",
+   "image": "img/products/powerbank-30000.jpg",
+   "account": "ads",
+   "category": "재난·비상",
+   "hook": "콘센트가 끊긴 날에도 휴대폰을 여러 번 채우는 30000mAh 보조배터리입니다",
+   "summary": [
+    "30000mAh에 PD 22.5W·QC3.0 고속충전, 남은 양을 숫자로 보여 주는 화면이 달린 보조배터리입니다. 상품평이 1만 7천 개 넘고 최근 한 달 사이 2천 명 이상이 산 것으로 표시돼 있으며, 다음 날 도착 보장·무료배송입니다."
+   ],
+   "search_keyword": "30000mAh 대용량 보조배터리",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-11-24",
+    "product_id": "8259885955",
+    "review_count": 17133,
+    "rating": 5.0,
+    "shipping": "내일(11/25) 도착 보장 · 무료배송",
+    "shorts_url": "https://www.youtube.com/shorts/-0aGEPRe5-w",
+    "views": 657641,
+    "uploaded": "2026-11-15",
+    "shorts_title": "한국에서 비상사태 터졌을때 생존법",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
+    "why_coupang": "30000mAh는 대용량 쪽이라 정전이 길어질 때 휴대폰을 여러 번 채울 수 있고, 남은 양이 숫자로 보여 미리 가늠할 수 있습니다. 상품평이 1만 7천 개 넘는 상품입니다."
+   }
+  },
+  {
+   "id": "crank-radio",
+   "name": "AKRUA 랜턴라디오 수동라디오 비상라디오 자가발전손전등, 블랙, 1개",
+   "partners_link": "https://link.coupang.com/a/iVBKwAUSfQ",
+   "image": "img/products/crank-radio.jpg",
+   "account": "ads",
+   "category": "재난·비상",
+   "hook": "건전지가 없어도 손으로 돌려 켜는 라디오 겸 랜턴입니다",
+   "summary": [
+    "크랭크를 돌려 충전하는 자가발전 방식에 라디오와 랜턴, 경고음이 붙은 비상용 라디오입니다. 상품평이 550개 넘게 쌓였고, 해외에서 들어오는 상품이라 12/4 도착 예정으로 표시됩니다."
+   ],
+   "search_keyword": "자가발전 비상 라디오",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-12-08",
+    "product_id": "7440466133",
+    "review_count": 818,
+    "rating": "최고 76% · 좋음 11% · 보통 7% · 별로 1% · 나쁨 5% (700명 이상 만족)",
+    "shipping": "무료배송 · 12/12(토) 도착 예정 (로켓직구·해외직구)",
+    "monthly_purchases": "한 달간 7,000명 이상 구매",
+    "last_used": "2026-12-08",
+    "shorts_url": "https://www.youtube.com/shorts/-0aGEPRe5-w",
+    "views": 657641,
+    "uploaded": "2026-11-15",
+    "shorts_title": "한국에서 비상사태 터졌을때 생존법",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-23~24 집계값입니다.",
+    "why_coupang": "건전지를 넣어 두지 않아도 손으로 돌려 쓸 수 있는 자가발전 방식이라 정전이 길어질 때를 대비하는 쪽입니다. 해외배송이라 도착까지 열흘 남짓 걸린다고 표시돼 있습니다."
+   }
+  },
+  {
+   "id": "heattech-marunfive",
+   "name": "마른파이브 남성용 히트터치 기모 발열내의 세트",
+   "partners_link": "https://link.coupang.com/a/iXg4Th085s",
+   "image": "img/products/heattech-marunfive.jpg",
+   "account": "ads",
+   "category": "출근길",
+   "hook": "셔츠 위로 찬 바람이 들어올 때 안에 한 겹 더 받쳐 입는 기모 내의입니다",
+   "summary": [
+    "기모를 넣은 상의·하의가 한 세트로 오는 발열내의입니다. 사이즈와 색상을 골라 주문하고, 상품평이 1만 8천 개 넘게 쌓였으며 로켓배송으로 다음 날 도착 보장·무료배송으로 표시됩니다. 셔츠 안에 받쳐 입는 용도라 두꺼운 겉옷을 줄이는 쪽입니다."
+   ],
+   "search_keyword": "마른파이브 히트터치 발열내의 세트",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-12-03",
+    "product_id": "161859966",
+    "review_count": 18956,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수와 구매 수 표시만 확인했습니다.",
+    "price": "정가 25,800원 · 웰컴백 쿠폰 적용 15,900원으로 표시(3일 남음)",
+    "shipping": "로켓배송 · 무료배송 · 내일(금) 12/4 도착 보장",
+    "buyers": "한 달간 500명 이상 구매",
+    "shorts_url": "https://www.youtube.com/shorts/u_X91tdblO8",
+    "views": 119726,
+    "uploaded": "2026-11-13",
+    "shorts_title": "인생 겨울 내복을 발견했다... #겨울필수템 #히트텍 내복추천",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-25 집계값입니다.",
+    "why_coupang": "얇은 발열 내의 한 벌로 겨울 출근길을 버티는 영상과 같은 용도입니다. 쿠팡에서는 상의·하의가 한 세트로 오고 사이즈·색상 선택 폭이 넓으며, 상품평이 1만 8천 개 넘게 쌓인 상품을 로켓배송으로 받습니다.",
+    "origin_note": "필수 표기 정보의 제조국은 중국으로 적혀 있습니다."
+   }
+  },
+  {
+   "id": "winter-slipper-balcance",
+   "name": "발캉스 겨울 남여공용 무중력 리커버리 쿠션 경량 방한 털 샌들",
+   "partners_link": "https://link.coupang.com/a/iXg6Bw6zyC",
+   "image": "img/products/winter-slipper-balcance.jpg",
+   "account": "ads",
+   "category": "겨울 실내화",
+   "hook": "난방을 낮춰 둔 저녁에도 발끝만은 따뜻하게, 털 안감 클로그형 실내화입니다",
+   "summary": [
+    "안쪽에 털을 덮은 클로그형 실내화입니다. 남녀공용으로 사이즈와 색상을 골라 주문하고, 상품평이 216개 쌓였으며 내일 도착 보장·무료배송으로 표시됩니다. 난방을 낮춘 방에서 발만 따로 데우는 용도입니다."
+   ],
+   "search_keyword": "발캉스 방한 털 샌들",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-11-25",
+    "product_id": "9147599755",
+    "review_count": 216,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자가 표시되지 않고 별점 분포만 있습니다(최고 79%·좋음 12%).",
+    "price": "정가 29,900원 · 웰컴백 쿠폰 적용 14,900원으로 표시",
+    "shipping": "로켓배송 · 무료배송 · 내일(11/26) 도착 보장",
+    "shorts_url": "https://www.youtube.com/shorts/FGlaHG2fQe4",
+    "views": 152839,
+    "uploaded": "2026-11-07",
+    "shorts_title": "난방비 아낄려면 이거 신으세요",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-25 집계값입니다.",
+    "why_coupang": "난방비를 아끼려고 실내에서 신는 신발을 찾는 영상과 같은 용도입니다. 쿠팡에서는 남녀공용 사이즈와 색상을 골라 로켓배송으로 받고, 안쪽 털이 들어간 클로그형이라 신고 벗기가 쉽습니다."
+   }
+  },
+  {
+   "id": "mop-sheet-cheongso",
+   "name": "청소엔구띠 물걸레청소포 캡형 30매, 10개",
+   "partners_link": "https://link.coupang.com/a/iXg9uDsqxU",
+   "image": "img/products/mop-sheet-cheongso.jpg",
+   "account": "ads",
+   "category": "살림·청소",
+   "hook": "밀대에 끼워 한 장씩 뽑아 쓰는 물걸레 청소포, 30매가 열 팩 옵니다",
+   "summary": [
+    "캡형 30매 물걸레 청소포가 10팩 묶음으로 오는 상품입니다. 물기가 넉넉한 편이라는 상품평이 많고, 국내에서 만든 제품으로 표시됩니다. 무료배송에 다음 날 도착 예정이며, 단순 변심 반품은 7일 이내에 왕복 배송비가 붙습니다."
+   ],
+   "search_keyword": "물걸레 청소포 30매 10팩",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-12-04",
+    "product_id": "1261126408",
+    "review_count": 465,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자가 표시되지 않고 별점 분포만 있습니다(최고 83%·좋음 13%).",
+    "price": "정가 21,900원 · 웰컴백 쿠폰 적용가 19,900원(2일 남음)",
+    "shipping": "무료배송 · 내일(토) 12/5 도착 예정",
+    "shorts_url": "https://www.youtube.com/shorts/C_yw9ScmcJM",
+    "views": 134002,
+    "uploaded": "2026-11-09",
+    "shorts_title": "2시간 컷 6평 자취방 주말 청소 루틴",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-25 집계값입니다.",
+    "why_coupang": "주말에 자취방을 한 번에 미는 청소 루틴 영상과 같은 용도입니다. 다이소에서 30매씩 낱개로 사 모으는 것과 달리 30매가 10팩 묶음으로 와서, 밀대 옆에 두고 오래 쓰는 쪽입니다.",
+    "seller": "(주)일동엘앤비 · 판매자 평가 97%(345)"
+   }
+  },
+  {
+   "id": "mini-heater-homplant",
+   "name": "홈플래닛 미니 전기 히터, NDFKT2101",
+   "partners_link": "https://link.coupang.com/a/iYVby7jFbE",
+   "image": "img/products/homplant-mini-heater.jpg",
+   "account": "ads",
+   "category": "겨울 난방",
+   "hook": "보일러를 켜기엔 아까운 날, 책상 아래 발치만 데우는 소형 히터입니다",
+   "summary": [
+    "책상이나 발치에 두고 쓰는 스탠드형 소형 전기 히터입니다. 상품평이 3,600개 넘게 쌓였고 한 달간 2,000명 이상이 구매한 상품으로 표시되며, 로켓배송으로 다음 날 도착 보장·무료배송으로 표시됩니다. 방 전체를 데우는 대신 앉아 있는 자리만 데우는 쪽이라, 보일러를 켜기 아까운 낮 시간에 꺼내 두기 좋습니다."
+   ],
+   "search_keyword": "홈플래닛 미니 전기 히터",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-12-03",
+    "product_id": "6135662035",
+    "review_count": 3743,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자가 표시되지 않았습니다.",
+    "price": "정가 29,900원 · 웰컴백 쿠폰 적용 11,990원으로 표시(3일 남음)",
+    "shipping": "로켓배송 · 무료배송 · 내일(금) 12/4 도착 보장",
+    "buyers": "한 달간 2,000명 이상 구매",
+    "shorts_url": "https://www.youtube.com/shorts/CaZ1nNm93yQ",
+    "views": 102218,
+    "uploaded": "2026-11-05",
+    "shorts_title": "활용도 미친 겨울 필수템! #전기난로 #겨울살림템",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-26 집계값입니다.",
+    "why_coupang": "겨울에 꺼내 두고 쓰는 소형 난방기 영상과 같은 용도입니다. 쿠팡에서는 로켓배송으로 다음 날 받고, 상품평이 3,700개 넘게 쌓인 상품을 고를 수 있습니다."
+   }
+  },
+  {
+   "id": "half-walltree-outing",
+   "name": "아웃팅 하프벽트리, 브릭레드",
+   "partners_link": "https://link.coupang.com/a/iYVke5REya",
+   "image": "img/products/outing-half-walltree.jpg",
+   "account": "take",
+   "category": "크리스마스",
+   "hook": "트리를 세울 자리가 없을 때 벽에 걸어 두는 60cm 하프 트리입니다",
+   "summary": [
+    "나무 트리와 USB LED 전구, 장식, 부착고리가 한 세트로 오는 하프 벽트리입니다. 높이 60cm의 반쪽 형태라 바닥을 차지하지 않고 벽에 걸어 두는 방식이며, 상품평이 2,800개 넘게 쌓였습니다. 로켓배송으로 다음 날 도착 보장·무료배송으로 표시됩니다."
+   ],
+   "search_keyword": "아웃팅 하프벽트리",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-11-26",
+    "product_id": "9261990037",
+    "review_count": 2804,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자가 표시되지 않았습니다.",
+    "price": "정가 31,900원 · 웰컴백 쿠폰 적용 20,390원으로 표시(3일 남음)",
+    "shipping": "로켓배송 · 무료배송 · 내일(11/27) 도착 보장",
+    "shorts_url": "https://www.youtube.com/shorts/EBKyr1hVPCI",
+    "views": 364708,
+    "uploaded": "2026-11-21",
+    "shorts_title": "다이소 1만원대로 크리스마스트리 만들었습니다ㅋㅋ",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-26 집계값입니다.",
+    "why_coupang": "다이소 재료로 1만원대에 트리를 꾸미는 영상과 같은 목적입니다. 쿠팡에서는 트리·전구·장식·고리가 한 세트로 오고, 나무를 세울 자리가 없는 집은 벽에 걸어 두는 하프 형태를 로켓배송으로 받습니다."
+   }
+  },
+  {
+   "id": "medien-toothbrush",
+   "name": "메디안 국내 제조 성인용 365DAYS 칫솔, 12개입, 1개",
+   "partners_link": "https://link.coupang.com/a/iZl6RE7hnw",
+   "image": "img/products/medien-toothbrush.jpg",
+   "account": "take",
+   "category": "국내 생산",
+   "hook": "한 달에 하나씩 바꿔 쓰기 좋은 국내 제조 칫솔 열두 개입입니다",
+   "summary": [
+    "상품명에 '국내 제조'가 붙은 칫솔로, 상품 상세의 제조국(원산지) 표기도 대한민국입니다. 12개입 한 묶음이라 한 달에 하나씩 바꿔 쓰는 쪽으로 사 두기 좋습니다."
+   ],
+   "search_keyword": "메디안 365DAYS 칫솔 12개입",
+   "evidence": {
+    "source": "쿠팡 파트너스 콘솔 상품 검색 + 쿠팡 상품 페이지 실측",
+    "checked": "2026-11-26",
+    "product_id": "7216804753",
+    "origin": "대한민국(상품 상세 제조국 표기 확인)",
+    "shipping": "로켓배송 · 무료배송",
+    "why_coupang": "칫솔은 낱개로 사면 금방 모자라고, 쿠팡에서는 12개입 묶음을 로켓배송으로 받습니다."
+   }
+  },
+  {
+   "id": "pure-sunday-dishcloth",
+   "name": "퓨어썬데이 국내제조 빨아쓰는 데일리 행주, 50개입, 3개",
+   "partners_link": "https://link.coupang.com/a/iZmdoXnFKK",
+   "image": "img/products/pure-sunday-dishcloth.jpg",
+   "account": "take",
+   "category": "국내 생산",
+   "hook": "빨아서 다시 쓰는 행주를 넉넉히 쟁여 두고 싶을 때",
+   "summary": [
+    "상품명에 '국내제조'가 붙은 행주로, 50개입을 세 보따리 묶어 보냅니다. 빨아서 다시 쓰는 타월형이라 주방에 걸어 두고 돌려 쓰기 좋습니다."
+   ],
+   "search_keyword": "퓨어썬데이 데일리 행주 50개입",
+   "evidence": {
+    "source": "쿠팡 파트너스 콘솔 상품 검색 + 쿠팡 상품 페이지 실측",
+    "checked": "2026-11-26",
+    "product_id": "1553290823",
+    "origin": "상품명 표기 '국내제조'(제조국 표기 미확인)",
+    "shipping": "로켓배송 · 무료배송",
+    "why_coupang": "행주는 자주 갈아야 해서, 50개입을 세 묶음으로 받아 두면 일주일에 몇 장씩 부담 없이 바꿀 수 있습니다."
+   }
+  },
+  {
+   "id": "riond-microwave-set",
+   "name": "리온드 국내생산 BPA프리 안전한 전자레인지 접시뚜껑세트 용기, 1개, 그린화이트",
+   "partners_link": "https://link.coupang.com/a/iZmeyJztnM",
+   "image": "img/products/riond-microwave-container.jpg",
+   "account": "take",
+   "category": "국내 생산",
+   "hook": "전자레인지에 그대로 넣고 돌려도 되는 국내 생산 용기 세트입니다",
+   "summary": [
+    "상품명에 '국내생산'이 붙은 전자레인지용 접시·뚜껑 세트입니다. BPA프리 표기를 단 제품이라 데우는 용도로 찾을 때 눈에 들어옵니다."
+   ],
+   "search_keyword": "리온드 전자레인지 접시뚜껑 세트",
+   "evidence": {
+    "source": "쿠팡 파트너스 콘솔 상품 검색 + 쿠팡 상품 페이지 실측",
+    "checked": "2026-11-26",
+    "product_id": "9616611475",
+    "origin": "상품명 표기 '국내생산'(제조국 표기 미확인)",
+    "shipping": "판매처 조건 확인 필요",
+    "why_coupang": "반찬을 그릇째 데우는 집은 뚜껑까지 덮을 수 있는 세트를 찾게 됩니다. 국내 생산 표기를 단 제품을 쿠팡에서 바로 받습니다."
+   }
+  },
+  {
+   "id": "hannune-pantry-box",
+   "name": "한누네 국내생산 다용도 팬트리 정리함, 4개, 아이보리",
+   "partners_link": "https://link.coupang.com/a/iZmgjeSWTA",
+   "image": "img/products/hannune-pantry-box.jpg",
+   "account": "take",
+   "category": "국내 생산",
+   "hook": "냉장고 옆, 팬트리 선반에 맞춰 넣어 두는 국내 생산 정리함입니다",
+   "summary": [
+    "상품명에 '국내생산'이 붙은 다용도 정리함 4개 세트입니다. 아이보리 색이라 팬트리나 냉장고 옆처럼 눈에 보이는 자리에 놓기 좋습니다."
+   ],
+   "search_keyword": "한누네 다용도 팬트리 정리함 4개",
+   "evidence": {
+    "source": "쿠팡 파트너스 콘솔 상품 검색 + 쿠팡 상품 페이지 실측",
+    "checked": "2026-11-26",
+    "product_id": "9581674413",
+    "origin": "상품명 표기 '국내생산'(제조국 표기 미확인)",
+    "shipping": "판매처 조건 확인 필요",
+    "why_coupang": "네 개를 나란히 두면 선반 한 칸이 통째로 정리되는 식이라, 낱개로 사는 것보다 쿠팡 묶음 구성이 낫습니다."
+   }
+  },
+  {
+   "id": "prieel-pillow-cover",
+   "name": "쁘리엘르 국내생산 코튼캔디 피그먼트 베개 커버",
+   "partners_link": "https://link.coupang.com/a/iZl8cPJv5M",
+   "image": "img/products/prieel-pillow-cover.jpg",
+   "account": "take",
+   "category": "국내 생산",
+   "hook": "원산지가 국내로 찍힌 순면 베개커버, 색을 골라 담는 재미가 있습니다",
+   "summary": [
+    "상품명에 '국내생산'이 붙은 순면 베개커버이고, 상품 상세의 제조국 표기도 대한민국((주)데코원)입니다. 40x60과 50x70 두 사이즈에 색이 여러 가지라 베개 크기에 맞춰 고르면 됩니다. 피그먼트 염색이라 처음 몇 번은 단독 세탁을 권하는 안내가 붙어 있습니다."
+   ],
+   "search_keyword": "쁘리엘르 코튼캔디 피그먼트 베개커버",
+   "evidence": {
+    "source": "쿠팡 파트너스 콘솔 상품 검색 + 쿠팡 상품 페이지 실측",
+    "checked": "2026-11-26",
+    "product_id": "8492099707",
+    "origin": "대한민국(상품 상세 제조국 표기 확인, 제조자 (주)데코원)",
+    "shipping": "로켓배송 · 무료배송",
+    "why_coupang": "베개커버는 자주 갈고 색을 맞춰 여러 장 두게 됩니다. 쿠팡에서는 사이즈·색을 골라 1~2장씩 담고 로켓배송으로 받습니다."
+   }
+  },
+  {
+   "id": "sock-maker-49",
+   "name": "49년양말장인 국산 남자 스포츠 단목 중목 무지 밴딩 양말 10켤레 세트",
+   "partners_link": "https://link.coupang.com/a/iZmcd2GIyO",
+   "image": "img/products/sock-maker-49.jpg",
+   "account": "take",
+   "category": "국내 생산",
+   "hook": "국산 무지 양말 열 켤레, 아침에 아무거나 집어 신기 좋은 기본입니다",
+   "summary": [
+    "상품명에 '국산'이 붙은 무지 양말 10켤레 세트입니다. 단목과 중목을 함께 묶은 구성이라 계절과 신발에 맞춰 골라 신을 수 있습니다."
+   ],
+   "search_keyword": "49년양말장인 국산 무지 양말 10켤레",
+   "evidence": {
+    "source": "쿠팡 파트너스 콘솔 상품 검색 + 쿠팡 상품 페이지 실측",
+    "checked": "2026-11-26",
+    "product_id": "8339311728",
+    "origin": "상품명 표기 '국산'(제조국 표기 미확인)",
+    "shipping": "판매처 조건 확인 필요",
+    "why_coupang": "양말은 돌려 신다 보면 금방 줄어서, 열 켤레 묶음을 한 번에 받아 두는 쪽이 편합니다."
+   }
+  },
+  {
+   "id": "kimjang-cabbage",
+   "name": "해남 땅끝산들 절임배추, 20kg",
+   "partners_link": "https://link.coupang.com/a/i0zY3Gq8bY",
+   "image": "img/products/kimjang-cabbage.jpg",
+   "account": "take",
+   "category": "김장·겨울 저장",
+   "hook": "김장 날, 절이고 소금 빼는 일까지 끝난 배추를 스무 킬로로 받는 구성입니다",
+   "summary": [
+    "해남 땅끝산들 절임배추 20kg 한 박스입니다. 받는 날짜를 지정해 주문하는 방식이라 김장 날에 맞춰 두기 좋고, 락앤락 김치통 두 통에 나눠 담는 짝으로 함께 올려 두었습니다."
+   ],
+   "search_keyword": "해남 땅끝산들 절임배추 20kg",
+   "pair_with": "kimchi-container",
+   "evidence": {
+    "source": "유튜브 최근 30일 인기 영상(절임배추 20kg 김장김치) + 쿠팡 파트너스 콘솔 상품 검색·링크 발급 실측",
+    "shorts_url": "https://www.youtube.com/watch?v=0bf7oUbGBpE",
+    "views": 526129,
+    "uploaded": "2026-11-16경",
+    "store_word": "김장철(시즌 라운드업)",
+    "checked": "2026-12-02",
+    "product_id": "7583865134",
+    "review_count": 5176,
+    "buyers": "한 달간 500명 이상 구매",
+    "price": "36,900원(쿠폰 적용 표시가, 정가 51,600원) · 판매자 쿠팡(주)",
+    "stock_note": "2026-12-02 상품 페이지에서 품절 표시 없이 내일(12/3) 새벽 도착으로 표시돼 판매 중입니다.",
+    "origin": "국내산(상품명 '해남 땅끝산들', 콘솔 상품명 기준)",
+    "shipping": "로켓프레시(파트너스 콘솔 배지 확인)",
+    "why_coupang": "절임배추는 절이고 소금 빼는 시간이 관건이라, 산지에서 절인 것을 받는 날짜를 정해 받는 쪽이 편합니다."
+   }
+  },
+  {
+   "id": "kimchi-container",
+   "name": "락앤락 직사각 김치통 투핸들, 16L, 2개",
+   "partners_link": "https://link.coupang.com/a/i0z25EE72W",
+   "image": "img/products/kimchi-container.jpg",
+   "account": "take",
+   "category": "주방·김장 보관",
+   "hook": "김장 한 통 담아 두고 꺼내 먹을 김치통, 손잡이 달린 십육 리터 두 개입니다",
+   "summary": [
+    "락앤락 직사각 김치통 16L 두 개 구성입니다. 사각형이라 김치냉장고나 선반에 밀어 넣기 좋고, 절임배추 20kg을 두 통에 나눠 담는 짝으로 함께 올렸습니다."
+   ],
+   "search_keyword": "락앤락 직사각 김치통 16L 2개",
+   "pair_with": "kimjang-cabbage",
+   "evidence": {
+    "source": "유튜브 최근 30일 인기 영상(김장김치 담그는 법) + 쿠팡 파트너스 콘솔 상품 검색·링크 발급 실측",
+    "shorts_url": "https://www.youtube.com/watch?v=BE4oP2FzDYA",
+    "views": 2649483,
+    "uploaded": "2026-11-13경",
+    "store_word": "김장철(시즌 라운드업)",
+    "checked": "2026-11-27",
+    "product_id": "107647",
+    "origin": "상품명 표기 없음(제조국 미확인)",
+    "shipping": "판매처 조건 확인 필요",
+    "why_coupang": "김치통은 크기와 뚜껑 잠금이 관건이라, 16L 두 통을 한 번에 받아 김장 양에 맞춰 나눠 쓰는 쪽이 편합니다."
+   }
+  },
+  {
+   "id": "water-heating-mat",
+   "name": "일월 숲속애 온수매트, 싱글(100 x 200 cm)",
+   "partners_link": "https://link.coupang.com/a/i2eHdlY4iW",
+   "image": "img/products/water-heating-mat.jpg",
+   "account": "take",
+   "category": "겨울 난방·침구",
+   "hook": "보일러를 낮춘 밤, 이불 속만 따뜻하면 되는 집이라면",
+   "summary": [
+    "물이 도는 방식으로 이불 속을 데우는 온수매트입니다. 싱글과 더블 사이즈를 골라 주문하고, 커버를 벗겨 세탁할 수 있으며 조절기가 따로 붙어 있습니다. 상품평이 만 천 개 넘게 쌓였고 한 달 새 구매가 사천 건 넘게 잡힌 상품으로, 무료배송에 다음 날 도착 예정으로 표시됩니다."
+   ],
+   "search_keyword": "일월 숲속애 온수매트 싱글",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-11-30",
+    "product_id": "6746447827",
+    "review_count": 11045,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수만 확인했습니다.",
+    "price": "와우 가입 쿠폰할인가 75,800원(더블 기준, 68%) · 싱글 -3,930원 · 일반할인가 82,930원(65%) · 정가 237,700원으로 표시(킹 일시품절)",
+    "shipping": "무료배송 · 내일(12/1) 도착 예정 · KC 인증 XH070101-15010S · (주)일월",
+    "shorts_url": "https://www.youtube.com/shorts/7UEp79s8hwg",
+    "views": 544835,
+    "uploaded": "2026-11-10",
+    "shorts_title": "온수매트 써본 사람만 아는 빡치는 상황...",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-28 집계값입니다.",
+    "why_coupang": "전기요와 달리 물을 돌려 데우는 방식이라, 이불 속 온도를 오래 끌고 가려는 쪽입니다. 쿠팡에서는 싱글·더블 사이즈를 골라 받고 커버를 벗겨 세탁하는 구성이며, 상품평이 만 천 개 넘게 쌓여 있습니다.",
+    "price_note": "11/28 기록(싱글 와우 쿠폰가 53,050원)보다 표시가가 올라 있습니다. 쿠폰 조건이 달라진 것으로 보이나 확인하지 못했습니다."
+   }
+  },
+  {
+   "id": "frozen-hotteok",
+   "name": "호떡당 꿀호떡 (냉동), 70g, 20개입",
+   "partners_link": "https://link.coupang.com/a/i2eMN43cBg",
+   "image": "img/products/frozen-hotteok.jpg",
+   "account": "take",
+   "category": "겨울간식·식품",
+   "hook": "겨울 저녁, 프라이팬에 한 장 올리면 집 안이 먼저 따뜻해지는 간식",
+   "summary": [
+    "냉동 상태로 오는 꿀호떡 20개입입니다. 프라이팬에 기름을 두르고 한 장씩 올려 굽는 방식이라, 먹을 만큼만 꺼내 쓰기 좋습니다. 상품평이 만 사천 개 넘게 쌓였고 로켓프레시로 다음 날 새벽 도착 예정으로 표시됩니다."
+   ],
+   "search_keyword": "호떡당 꿀호떡 냉동 20개입",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-12-01",
+    "product_id": "8692925476",
+    "review_count": 14033,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수만 확인했습니다.",
+    "price": "정가 26,800원 · 할인 24,100원(10%, 70g 20개입 1개 기준) — 파트너스 콘솔 표시가. 2개 묶음 옵션은 48,200원",
+    "shipping": "로켓프레시 · 15,000원 이상 무료배송 · 내일(12/2) 새벽 7시 전 도착 예정(밤 12시 전 주문 시)",
+    "shorts_url": "https://www.youtube.com/shorts/4ZkltrAo3Tg",
+    "views": 127782,
+    "uploaded": "2026-11-16",
+    "shorts_title": "아는사람만 쟁여두는 겨울간식 top3",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-28 집계값입니다.",
+    "why_coupang": "겨울에 냉동실에 쟁여 두고 하나씩 구워 먹는 간식 영상과 같은 자리입니다. 쿠팡에서는 스무 개가 한 봉지로 와서, 호빵이나 붕어빵과 함께 냉동실 한 칸에 나눠 넣기 좋습니다.",
+    "stock_note": "20개입 옵션 기본 재고 정상, 5개입·10개입 옵션도 함께 판매 중",
+    "buyers": "한 달간 100명 이상 구매",
+    "price_checked": "2026-12-04",
+    "price_source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」 색인 확인(2026-12-04) — 쿠팡 상품 페이지 접근 차단으로 상품평·배송은 재실측하지 못했습니다."
+   },
+   "pair_with": "hoppang"
+  },
+  {
+   "id": "usb-heating-blanket",
+   "name": "한일메디컬 네모 USB 전기담요, 150 x 80 cm, 그레이",
+   "partners_link": "https://link.coupang.com/a/i2eR06DzBA",
+   "image": "img/products/usb-heating-blanket.jpg",
+   "account": "ads",
+   "category": "자취 살림",
+   "hook": "책상 앞에 앉은 지 한 시간, 무릎부터 시려올 때",
+   "summary": [
+    "USB 케이블로 전원을 넣는 담요형 전기 담요입니다. 어깨에 걸치거나 무릎에 덮는 식으로 쓰고, 목둘레 단추로 여며 입을 수 있습니다. 상품평이 예닐곱백 개 쌓였고 한 달 새 구매가 이천 건 넘게 잡혔으며, 무료배송으로 다음 주 수요일 도착 예정으로 표시됩니다."
+   ],
+   "search_keyword": "한일메디컬 USB 전기담요",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-11-28",
+    "product_id": "9042228033",
+    "review_count": 679,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수만 확인했습니다.",
+    "price": "정가 21,590원 · 웰컴백 쿠폰 적용 20,590원으로 표시",
+    "shipping": "무료배송 · 12/2(수) 도착 예정 · 롯데택배 · 판매자 한일전기(주)",
+    "shorts_url": "https://www.youtube.com/shorts/9cmAnEW8pbE",
+    "views": 147542,
+    "uploaded": "2026-11-23",
+    "shorts_title": "자취 10년차가 강추하는 겨울 필수템 3가지",
+    "match": "주제 근거 — 영상에 이 상품이 나온 것은 아닙니다. 조회수는 2026-11-28 집계값입니다.",
+    "why_coupang": "난방을 켜기 아까운 시간에 몸만 데우는 영상과 같은 자리입니다. 쿠팡에서는 어깨에 걸치는 형태로 상품평이 예닐곱백 개 쌓인 것을 무료배송으로 받습니다."
+   }
+  },
+  {
+   "id": "touch-gloves",
+   "name": "라세르 스마트폰 터치 기모 스포츠 방한 장갑",
+   "partners_link": "https://link.coupang.com/a/i3TYJEgLYa",
+   "image": "img/products/touch-gloves.jpg",
+   "account": "ads",
+   "category": "출근길",
+   "hook": "장갑을 낀 채로 지하철 앱을 열어야 하는 아침, 손끝만 열려 있는 장갑입니다.",
+   "summary": [
+    "검지와 엄지 끝에 터치용 패널을 넣어 장갑을 벗지 않고 화면을 누르는 방식으로 표시돼 있습니다. 안쪽에 기모를 덮은 스포츠형이라 자전거나 러닝처럼 손이 트인 채로 움직일 때 두르는 쪽이고, 목에 거는 줄이 함께 달려 있습니다. 상품평이 천백 개 넘게 쌓였고 한 달 새 구매가 천 건 넘게 잡혔으며, 무료배송으로 다음 날 도착 예정으로 표시됩니다."
+   ],
+   "search_keyword": "라세르 스마트폰 터치 방한 장갑",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-11-29",
+    "product_id": "8354359389",
+    "review_count": 1115,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수만 확인했습니다.",
+    "price": "정가 40,000원 · 할인 적용 8,900원으로 표시(상품 페이지 가격 칸이 0원으로 깨져 보여 파트너스 상품 목록의 표시값을 적었습니다)",
+    "shipping": "무료배송 · 내일(11/30) 도착 예정 · 판매자 블루소프트 · 제조국 중국 · S/M/L",
+    "shorts_url": "https://www.youtube.com/shorts/w7gJFv7Z35M",
+    "views": 157339,
+    "uploaded": "2026-11-20",
+    "shorts_title": "다이소 가면 핫팩 말고 이거부터 챙기세요",
+    "match": "장갑을 낀 손으로 휴대폰 화면을 누르는 장면이 중심인 영상이라 터치 장갑 주제로 붙였습니다. 영상에 이 상품이 나온 것은 아니고, 조회수는 2026-11-29 집계값입니다.",
+    "why_coupang": "출근길에 장갑을 벗었다 껴야 했던 번거로움을 줄이는 쪽입니다. 쿠팡에서는 안감 기모에 목걸이 줄까지 붙은 장갑을 상품평 천 건 넘게 쌓인 상태로 무료배송으로 받습니다."
+   },
+   "pair_with": "balaclava"
+  },
+  {
+   "id": "zepspa-heating-pad",
+   "name": "제스파 국내제조 전기 온열 찜질기, SHP6751, 블랙스트라이프",
+   "partners_link": "https://link.coupang.com/a/i3TWdl6txI",
+   "image": "img/products/zepspa-heating-pad.jpg",
+   "account": "ads",
+   "category": "겨울 난방",
+   "hook": "보일러를 켜기엔 아까운 저녁, 앉은 자리만 데우는 전기 찜질기입니다.",
+   "summary": [
+    "전원을 넣으면 면 전체가 따뜻해지는 매트형이라 허리나 배 위에 펴서 덮는 식으로 씁니다. 온도와 시간을 맞추는 조절기가 달려 있고, 상품 페이지에 전기용품 안전인증 번호가 표시돼 있습니다. 상품평이 만 육천 개 넘게 쌓였고 로켓배송으로 다음 날 도착 예정으로 표시되며, 침대 매트리스 위에서는 쓰지 말라는 안내가 판매자 답변에 있습니다."
+   ],
+   "search_keyword": "제스파 전기 온열 찜질기 SHP6751",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-11-29",
+    "product_id": "7041169364",
+    "review_count": 16239,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자는 표시되지 않고 상품평 수만 확인했습니다.",
+    "price": "정가 110,000원 · 할인 35,400원(67%) — 파트너스 콘솔 표시가, 11/29 실측과 같음",
+    "shipping": "로켓배송 · 무료배송 · 내일(11/30) 도착 예정 · 판매자 쿠팡(주) · KC 인증 HH07976-18009B",
+    "shorts_url": "https://www.youtube.com/shorts/HM7DfsBB660",
+    "views": 207578,
+    "uploaded": "2026-11-16",
+    "shorts_title": "껴입기 싫어서 찾은 겨울필수템 3가지",
+    "match": "겹쳐 입는 대신 몸을 데우는 쪽으로 겨울 필수템을 소개하는 영상이라 온열 찜질기 주제로 붙였습니다. 영상에 이 상품이 나온 것은 아니고, 조회수는 2026-11-29 집계값입니다.",
+    "why_coupang": "난방을 켜기 아까운 자리에서 몸만 데우는 영상과 같은 자리입니다. 쿠팡에서는 로켓배송으로 상품평 만 육천 개가 쌓인 찜질기를 다음 날 받습니다.",
+    "origin_note": "상품 이름에 국내 제조로 적혀 있지만 필수 표기 정보의 제조국 칸은 '컨텐츠 참조'로만 표시돼 원산지 자체는 확인하지 못했습니다. 그래서 09장 국내 생산이 아니라 03장 난방·이불에 넣었습니다.",
+    "price_checked": "2026-12-04",
+    "price_source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」 색인 확인(2026-12-04) — 쿠팡 상품 페이지 접근 차단으로 상품평·배송은 재실측하지 못했습니다."
+   },
+   "pair_with": "electric-blanket"
+  },
+  {
+   "id": "pipe-heat-cable",
+   "name": "국산 KC안전인증 과열방지 센서형 동파방지 열선 히팅케이블, 3M",
+   "partners_link": "https://link.coupang.com/a/i5zed0TTQO",
+   "image": "img/products/pipe-heat-cable.jpg",
+   "account": "ads",
+   "category": "겨울 살림·배관",
+   "hook": "수도관이 얼기 전에, 배관에 감아 두는 열선",
+   "summary": [
+    "수도관이나 계량기에 감아 두고 콘센트에 꽂아 쓰는 열선입니다. 1m부터 30m까지 길이를 골라 주문하고, 상품명에 과열방지 자동 센서형과 일반형이 함께 적혀 있습니다. 상품평이 1,143개로 쌓였고 무료배송으로 다음 날 도착 예정으로 표시되며, 판매자는 청주의 (주)블루라이텍입니다."
+   ],
+   "search_keyword": "동파방지 열선 히팅케이블 3M",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-12-03",
+    "product_id": "8629243534",
+    "review_count": 1155,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자는 없고 상품평 수와 분포(최고 77%·좋음 13%)만 표시됩니다.",
+    "price": "정가 8,700원 · 웰컴백 쿠폰 적용가 7,350원으로 표시(쿠폰 3일 남음, 일반형 2M 기본 노출)",
+    "shipping": "무료배송 · 내일(금) 12/4 도착 · 판매자 (주)블루라이텍(청주)",
+    "shorts_url": "https://www.youtube.com/shorts/gMW9upSvzlA",
+    "views": 999124,
+    "uploaded": "2026-11-20",
+    "shorts_title": "수도관 속 물을 빼서 겨울철 동파 막는 방법!",
+    "match": "동파를 막는 법을 다루는 영상이라 같은 자리의 열선으로 붙였습니다. 영상에 이 상품이 나온 것은 아니고, 조회수는 2026-11-30 집계값입니다.",
+    "why_coupang": "수도관이 얼어 터지기 전에 감아 두는 쪽입니다. 쿠팡에서는 1m부터 30m까지 길이를 골라 상품평 천 건이 넘는 열선을 다음 날 받습니다.",
+    "origin_note": "상품명은 국산·KC 안전인증을 내세우지만 필수 표기 정보의 제조국 칸이 '상품 상세페이지 참조'로만 적혀 있어 원산지 자체는 확인하지 못했습니다. 그래서 09장이 아닌 06장에 넣었습니다.",
+    "note": "2026-12-03 확인 시 기본 노출 옵션이 일반형 2M(7,350원)로 바뀌었고, 1M·3M·센서형 2M·5M 등 옵션과 재고는 그대로입니다."
+   },
+   "pair_with": "weatherstrip"
+  },
+  {
+   "id": "toilet-paper",
+   "name": "깨끗한나라 순수 프리미엄 더 퍼스트 천연펄프 3겹 고급롤화장지, 30m, 30롤",
+   "partners_link": "https://link.coupang.com/a/i5zfNZlLps",
+   "image": "img/products/toilet-paper.jpg",
+   "account": "take",
+   "category": "생필품·대용량",
+   "hook": "욕실 한 칸을 한 번에 채우는 30롤 한 팩",
+   "summary": [
+    "30m 길이의 3겹 롤 30개가 한 팩으로 오는 천연펄프 화장지입니다. 상품평이 이십칠만 건 넘게 쌓였고 로켓배송으로 다음 날 도착 예정으로 표시됩니다. 무료배송과 무료반품은 와우 회원 기준이며, 올라온 날은 골드박스 특가라 판매가가 바뀔 수 있습니다."
+   ],
+   "search_keyword": "깨끗한나라 순수 프리미엄 더 퍼스트 3겹 30롤",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-12-01",
+    "product_id": "8261290138",
+    "review_count": 270385,
+    "rating": null,
+    "rating_note": "검색 목록에는 별점 5로 표시되나 상품 페이지에서 평균 평점 숫자는 확인하지 않고 상품평 수만 적었습니다.",
+    "price": "19,350원(정가 32,900원의 41%) — 파트너스 콘솔 표시가, 12/1 실측 21,500원에서 내려간 값",
+    "shipping": "로켓배송 · 내일(12/2) 도착 예정 · 무료배송·무료반품은 와우 회원 기준",
+    "shorts_url": "https://www.youtube.com/shorts/TQgIIeL44rE",
+    "views": 115700,
+    "uploaded": "2026-11-28",
+    "shorts_title": "코스트코 18년차 회원이 이번주 구경하고 온 제품들",
+    "match": "코스트코에서 대용량 생필품을 장바구니에 담는 영상이라, 집에서 한 번에 채우는 대용량 화장지 자리로 붙였습니다. 영상에 이 상품이 나온 것은 아니고, 조회수는 2026-11-30 집계값입니다.",
+    "why_coupang": "코스트코까지 가지 않고 30롤을 문 앞에서 받는 쪽입니다. 쿠팡에서는 상품평 이십칠만 건이 쌓인 3겹 화장지를 다음 날 받습니다.",
+    "buyers": "한 달간 6만명 이상 구매",
+    "price_checked": "2026-12-04",
+    "price_source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」 색인 확인(2026-12-04) — 쿠팡 상품 페이지 접근 차단으로 상품평·배송은 재실측하지 못했습니다."
+   },
+   "pair_with": "dish-soap"
+  },
+  {
+   "id": "bm-wearable-blanket",
+   "name": "극세사 똑딱이 체크 망토 담요, 중형(80 x 130 cm), 1개",
+   "partners_link": "https://link.coupang.com/a/i7d43pIJG0",
+   "image": "img/products/bm-wearable-blanket.png",
+   "account": "take",
+   "category": "겨울 난방·이불",
+   "hook": "어깨에 걸치고 똑딱이만 채우면, 손은 비워 둔 채로 따뜻한 담요입니다.",
+   "summary": [
+    "목에 두르는 목도리가 아니라 어깨에 걸치는 망토형이라, 앞쪽 똑딱이 단추를 채우면 앉은 자리에서 흘러내리지 않습니다. 중형 80 x 130 cm와 대형 100 x 140 cm 중에 고르고, 소재는 폴리에스테르 100% 극세사로 표시돼 있습니다.",
+    "상품평이 이천팔백 건 넘게 쌓였고 쿠팡이 판매하는 상품으로 무료배송·다음 날 도착 예정입니다. 학교와 사무실에서 무릎에 덮었다는 사용기가 많고, 아주 추운 야외에서는 보온이 아쉽다는 평도 함께 있습니다."
+   ],
+   "search_keyword": "극세사 똑딱이 체크 망토 담요",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-12-04",
+    "product_id": "8528523115",
+    "review_count": 2888,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자는 없고 최고 85%·좋음 10% 분포만 표시됩니다.",
+    "price": "6,790원(웰컴백 쿠폰 적용가, 2일 남음 · 중형 80 x 130 cm 그린 기준)",
+    "shipping": "무료배송 · 내일(토) 12/5 도착 예정 · 판매자 쿠팡(주)",
+    "material": "폴리에스테르 100% · 제조국 중국 · 제조자 거리무역oem",
+    "buyers": "한 달간 1,000명 이상 구매",
+    "shorts_url": "https://www.youtube.com/shorts/jKxFYW6awgw",
+    "views": 3055878,
+    "uploaded": "2026-11-05",
+    "shorts_title": "담요 한 장으로 난방비 아끼는 법! 입는 후드 망토 초간단 접기 꿀팁",
+    "match": "입는 담요를 걸치고 접는 법을 다룬 영상이라 같은 자리의 망토형 담요로 붙였습니다. 영상에 이 상품이 나온 것은 아니고, 조회수는 2026-12-01 집계값입니다.",
+    "why_coupang": "난방을 올리는 대신 어깨와 무릎만 덮는 쪽입니다. 쿠팡에서는 상품평 이천팔백 건이 쌓인 망토형 담요를 다음 날 받습니다.",
+    "stock_note": "2026-12-03 밤 '재고 1개' 표시에서 다시 판매가 열린 상태(재고 있음)로 확인"
+   },
+   "pair_with": "usb-heating-blanket"
+  },
+  {
+   "id": "bm-insulation-pad",
+   "name": "케이리얼 바른텍스 착붙 단열패드, 1개",
+   "partners_link": "https://link.coupang.com/a/i7d28LEPwO",
+   "image": "img/products/bm-insulation-pad.jpg",
+   "account": "take",
+   "category": "국내 생산",
+   "hook": "뽁뽁이 대신, 붙였다 떼는 창문 단열패드입니다.",
+   "summary": [
+    "창틀에 붙여 둔 벨크로에 패드를 대고 튀어나온 부분을 가위로 잘라 쓰는 방식이라, 환기할 때 패드 한 장만 떼면 됩니다. 뽁뽁이처럼 물을 뿌려 붙이는 과정이 없습니다.",
+    "상품 페이지 필수 표기 정보의 제조국 칸이 대한민국으로 적혀 있습니다. 상품평 수는 마흔 건에 못 미치지만 최고 평가 비율이 98%로 표시되고, 쿠팡이 판매해 다음 날 도착 예정입니다."
+   ],
+   "search_keyword": "케이리얼 바른텍스 착붙 단열패드",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 직접 등장",
+    "checked": "2026-12-01",
+    "product_id": "9311820465",
+    "review_count": 37,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자는 없고 최고 평가 98% 분포만 표시됩니다.",
+    "price": "14,270원(웰컴백 쿠폰 적용가, 5일 남음 · 1개 기준)",
+    "shipping": "무료배송 · 내일(12/2) 도착 예정 · 판매자 쿠팡(주) · 로켓배송",
+    "origin_note": "필수 표기 정보 제조국 대한민국, 품명 케이리얼 바른텍스 단열시트로 표시됩니다.",
+    "shorts_url": "https://www.youtube.com/shorts/9cmAnEW8pbE",
+    "views": 171478,
+    "uploaded": "2026-11-23",
+    "shorts_title": "자취 10년차가 강추하는 겨울 필수템 3가지",
+    "match": "영상에서 두 번째로 소개하는 제품이 이 단열패드입니다. 국내 생산이라고 말하며 벨크로로 붙이는 방식을 직접 보여 줍니다. 조회수는 2026-12-01 집계값입니다.",
+    "why_coupang": "창문 단열을 뽁뽁이 대신 붙였다 떼는 패드로 바꾸는 쪽입니다. 쿠팡에서는 국내 생산으로 표기된 이 패드를 다음 날 받습니다."
+   },
+   "pair_with": "bubble-wrap"
+  },
+  {
+   "id": "bm-food-waste-bin",
+   "name": "락앤락 투 핸들 음식물 쓰레기통, 다크그레이, 1개",
+   "partners_link": "https://link.coupang.com/a/i8TdNLCxW0",
+   "image": "img/products/bm-food-waste-bin.jpg",
+   "account": "take",
+   "category": "크리스마스 선물",
+   "hook": "음식물 쓰레기 냄새가 부엌까지 올라오는 집이라면",
+   "summary": [
+    "뚜껑 네 면을 클립으로 눌러 닫는 구조라 냄새와 날파리가 새는 틈을 줄인 음식물 전용 통입니다. 3L라 하루 이틀 모아 두고 버리기 좋습니다.",
+    "안쪽 통이 따로 빠져 통째로 비우고 씻을 수 있고, 옆에 붙은 손잡이로 한 손에 들고 나가기 편합니다. 상품평이 삼천팔백 건 넘게 쌓였고 쿠팡이 직접 판매해 다음 날 도착합니다."
+   ],
+   "search_keyword": "락앤락 투 핸들 음식물 쓰레기통",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측",
+    "checked": "2026-12-02",
+    "product_id": "7608115523",
+    "review_count": 3859,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자 없이 항목별 평가 비율만 표시됩니다.",
+    "price": "11,500원(웰컴백 쿠폰 적용가, 4일 남음 · 3L 다크그레이 1개 기준)",
+    "shipping": "무료배송 · 내일(12/3) 도착 예정 · 판매자 쿠팡(주) · 쿠팡 랭킹 1위",
+    "origin_note": "제조국은 필수 표기 정보에 별도 문구가 없어 확인하지 못했습니다.",
+    "buyers": "한 달간 1,000명 이상 구매",
+    "shorts_url": null,
+    "views": null,
+    "uploaded": null,
+    "match": "쇼츠가 아니라 실시간 베스트·상품평으로 고른 건입니다. 쿠팡 파트너스 상품 검색 '음식물 쓰레기통' 쿠팡랭킹 1위, 상품평 3,859건, 한 달 1,000명 이상 구매 표시를 확인했습니다.",
+    "why_coupang": "음식물을 모아 두는 통은 뚜껑 밀폐와 세척 편의가 관건입니다. 쿠팡이 직접 판매하는 이 통은 다음 날 도착하고, 안쪽 통이 분리돼 씻기 쉽습니다."
+   }
+  },
+  {
+   "id": "bm-leg-warmer",
+   "name": "스마트덕 1+1 겨울 방한 레그워머 기모 발토시 다리토시, 블랙 1+1",
+   "partners_link": "https://link.coupang.com/a/i8TbQ1AUYS",
+   "image": "img/products/bm-leg-warmer.jpg",
+   "account": "take",
+   "category": "크리스마스 선물",
+   "hook": "바지 밑으로 바람이 들어오는 등원길이라면",
+   "summary": [
+    "무릎 아래부터 발목까지 감싸는 기모 레그워머입니다. 바지 안에 덧입으면 내복을 껴입지 않고도 종아리와 발목이 덜 시립니다.",
+    "한 번에 두 켤레가 오는 1+1 구성이라 식구끼리 나눠 신기 좋습니다. 한 달 사이 사천 명 넘게 샀고, 착용감은 '아주 좋아요'가 75%인데 상단이 조인다는 후기도 있어 여유 있게 고르는 편이 좋습니다."
+   ],
+   "search_keyword": "스마트덕 1+1 겨울 방한 레그워머 기모 발토시 다리토시",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
+    "checked": "2026-12-02",
+    "product_id": "8489309480",
+    "review_count": 1421,
+    "rating": null,
+    "rating_note": "평균 평점 숫자 대신 최고 73%·좋음 15% 분포와 항목별 비율이 표시됩니다.",
+    "price": "15,800원(웰컴백 쿠폰 적용가, 4일 남음 · 블랙 1+1 기준, 정가 30,900원)",
+    "shipping": "무료배송 · 내일(12/3) 도착 예정 · 판매자 몽키즈 · 순차배송",
+    "origin_note": "제조국은 상품 상세페이지 참조로만 표시돼 확인하지 못했습니다.",
+    "buyers": "한 달간 4,000명 이상 구매",
+    "shorts_url": "https://www.youtube.com/shorts/x_jwIaVOdII",
+    "views": 183257,
+    "uploaded": "2026-11-26",
+    "shorts_title": "내복보다 100배 편한 겨울 필수템!",
+    "match": "영상은 캐시미어 보온 무릎 보호대를 소개하며 내복 대신 무릎·종아리를 감싸는 방식을 보여 줍니다. 이 상품은 같은 자리의 기모 레그워머라 주제 근거로 붙였고, 영상에 나온 상품 자체는 아닙니다. 조회수는 2026-12-02 집계값입니다.",
+    "why_coupang": "내복을 껴입는 대신 무릎 아래만 덧대는 쪽입니다. 쿠팡에서는 한 번에 두 켤레가 오는 1+1 구성으로 다음 날 받습니다."
+   }
+  },
+  {
+   "id": "bm-gift-g102",
+   "name": "로지텍 G102IC 2세대 LIGHTSYNC 게이밍 유선마우스, MU0056, 화이트",
+   "partners_link": "https://link.coupang.com/a/i7whUT3oWq",
+   "image": "img/products/gift-gaming-mouse.jpg",
+   "account": "take",
+   "category": "크리스마스 선물",
+   "hook": "10대 남 · 10대 남 · 게임을 오래 하는 손에는, 클릭이 가볍고 쥐기 편한 마우스",
+   "summary": [
+    "8,000dpi 센서와 LIGHTSYNC 백라이트를 넣은 유선 마우스입니다. 모델명은 MU0056, 색상은 화이트입니다.",
+    "상품평이 사만 칠천 건 넘게 쌓였고 한 달 새 1만 명 이상이 구매했으며, 쿠팡이 판매해 다음 날 도착 예정으로 표시됩니다.",
+    "베스트 후기에서 '가볍고 클릭감이 좋다', '입문용 게이밍 마우스로 무난하다'는 평이 눈에 띄고, 그립감·가성비 평가 항목이 56~62%로 나타납니다."
+   ],
+   "search_keyword": "로지텍 G102IC 2세대 LIGHTSYNC 게이밍 유선마우스",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
+    "checked": "2026-12-01",
+    "product_id": "6011227725",
+    "review_count": 47966,
+    "rating": null,
+    "price": "23,750원(웰컴백 쿠폰 적용가)",
+    "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
+   }
+  },
+  {
+   "id": "bm-gift-sanrio-lamp",
+   "name": "산리오 정품 허니팟 무드등 피규어, 마이멜로디MM",
+   "partners_link": "https://link.coupang.com/a/i7wjJmkuU8",
+   "image": "img/products/gift-sanrio-lamp.png",
+   "account": "take",
+   "category": "크리스마스 선물",
+   "hook": "10대 여 · 10대 여 · 책상 위에 하나 올려 두면 방 분위기가 바뀌는 작은 조명",
+   "summary": [
+    "마이멜로디가 허니팟에 앉아 있는 피규어형 무드등입니다. 동전형 건전지로 켜는 방식이고, 콘센트에 꽂는 충전식은 아닙니다.",
+    "상품평은 스무 건에 못 미치지만 최고 평가 비율이 90%로 표시되고, 재고가 다섯 개 남은 것으로 나옵니다.",
+    "베스트 후기에 '친구 딸 선물로 샀는데 깜찍하다'는 말과 함께 '생각보다 아주 작다'는 평이 같이 있어, 크기를 확인하고 고르는 편이 좋습니다."
+   ],
+   "search_keyword": "산리오 정품 허니팟 무드등 피규어",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
+    "checked": "2026-12-01",
+    "product_id": "9766467084",
+    "review_count": 19,
+    "rating": null,
+    "price": "23,000원에서 14,500원(웰컴백 쿠폰 적용가)",
+    "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
+   }
+  },
+  {
+   "id": "bm-gift-artisan",
+   "name": "존바바토스 아티산 오 드 뚜왈렛, 75ml",
+   "partners_link": "https://link.coupang.com/a/i7wkH7peMK",
+   "image": "img/products/gift-artisan.jpg",
+   "account": "take",
+   "category": "크리스마스 선물",
+   "hook": "20대 남 · 20대 남 · 향수를 처음 쓰는 사람에게는 너무 무겁지 않은 쪽",
+   "summary": [
+    "우디 시트러스 계열의 스프레이 향수로 75ml입니다. 남녀가 함께 쓰는 타입으로 소개돼 있습니다.",
+    "상품평이 만 사천 건을 넘고 만 명 이상이 만족했다고 표시되며, 향 만족도·지속력 평가 항목이 54~66%로 나옵니다.",
+    "베스트 후기에서 '은은하고 깔끔해서 데일리로 쓰기 좋다', '남편 생일 선물로 샀다'는 평이 함께 눈에 띕니다."
+   ],
+   "search_keyword": "존바바토스 아티산 오 드 뚜왈렛",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
+    "checked": "2026-12-01",
+    "product_id": "345494284",
+    "review_count": 14619,
+    "rating": null,
+    "price": "31,600원(정가 109,000원)",
+    "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
+   }
+  },
+  {
+   "id": "bm-gift-cocodor",
+   "name": "코코도르 시그니처 컬렉션 디퓨저 50ml x 8종 선물세트",
+   "partners_link": "https://link.coupang.com/a/i7wlFk1324",
+   "image": "img/products/gift-cocodor-set.jpg",
+   "account": "take",
+   "category": "크리스마스 선물",
+   "hook": "20대 여 · 20대 여 · 집에서 보내는 시간이 길어지는 겨울에",
+   "summary": [
+    "블랙체리·양재동꽃시장·프리지아앤페어 등 서로 다른 향 여덟 가지를 50ml씩 담은 선물세트입니다.",
+    "상품평은 예순 건 남짓이지만 한 달 새 100명 이상이 구매했고, 최고 평가 비율이 89%로 표시됩니다.",
+    "베스트 후기에 '선물용으로 좋다', '집안 구석구석 향을 채운다'는 평이 올라와 있습니다."
+   ],
+   "search_keyword": "코코도르 시그니처 컬렉션 디퓨저 50ml x 8종 선물세트",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
+    "checked": "2026-12-01",
+    "product_id": "9249379532",
+    "review_count": 67,
+    "rating": null,
+    "price": "15,900원(정가 29,800원)",
+    "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
+   }
+  },
+  {
+   "id": "bm-gift-massage-gun",
+   "name": "필립스 초경량 4종 헤드 마사지건, PPM7317, 다크 그레이",
+   "partners_link": "https://link.coupang.com/a/i7wmFuwHlI",
+   "image": "img/products/gift-massage-gun.jpg",
+   "account": "take",
+   "category": "크리스마스 선물",
+   "hook": "30대 남 · 30대 남 · 앉아서 일하는 시간이 길어 어깨와 허리가 굳은 사람에게",
+   "summary": [
+    "헤드 네 가지를 바꿔 끼우는 마사지건입니다. KC 인증을 받은 제품으로 표시돼 있습니다.",
+    "상품평이 이백 건 넘게 쌓였고 한 달 새 300명 이상이 구매했으며, 편리성 항목이 89%로 나옵니다.",
+    "베스트 후기에 '가볍고 부모님이 쓰기 편하다', '헤드가 여러 개라 부위별로 쓴다'는 평이 있고, 사용 연령 항목은 50세 이상이 62%로 가장 높습니다."
+   ],
+   "search_keyword": "필립스 초경량 4종 헤드 마사지건",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
+    "checked": "2026-12-01",
+    "product_id": "8810385205",
+    "review_count": 219,
+    "rating": null,
+    "price": "66,550원(와우 쿠폰 적용 시 53,000원)",
+    "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
+   }
+  },
+  {
+   "id": "bm-gift-stanley",
+   "name": "스탠리 퀜처 H2.0 플로우스테이트 텀블러, 크림 2.0, 887ml",
+   "partners_link": "https://link.coupang.com/a/i7wnEGS3Pw",
+   "image": "img/products/gift-stanley.jpg",
+   "account": "take",
+   "category": "크리스마스 선물",
+   "hook": "30대 여 · 30대 여 · 사무실 책상에 두고 하루 종일 마시는 물",
+   "summary": [
+    "빨대 뚜껑과 한 손 손잡이가 달린 스테인리스 텀블러입니다. 591ml·887ml·1.18L 등 크기를 골라 담는 방식입니다.",
+    "상품평이 오만 건 넘게 쌓였고 사만 명 이상이 만족했다고 표시되며, 디자인 항목이 93%, 견고함이 87%로 나옵니다.",
+    "베스트 후기에 '보냉력과 색감이 좋다', '사무실에서 하루 종일 쓴다'는 평이 올라와 있습니다."
+   ],
+   "search_keyword": "스탠리 퀜처 H2.0 플로우스테이트 텀블러",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
+    "checked": "2026-12-01",
+    "product_id": "6792297030",
+    "review_count": 50581,
+    "rating": null,
+    "price": "27,970원(정가 65,630원)",
+    "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
+   }
+  },
+  {
+   "id": "bm-gift-titleist",
+   "name": "타이틀리스트 2025 Pro V1 얼라이먼트 3피스 골프공, 12개입",
+   "partners_link": "https://link.coupang.com/a/i7wJD7nz2G",
+   "image": "img/products/gift-titleist.jpg",
+   "account": "take",
+   "category": "크리스마스 선물",
+   "hook": "40대 남 · 40대 남 · 골프를 치는 사람에게는 취향을 덜 타는 쪽이 안전",
+   "summary": [
+    "아쿠쉬네트코리아 정품으로 표시된 3피스 골프공 한 더즌입니다. 얼라이먼트 라인이 들어간 화이트 모델입니다.",
+    "상품평이 천사백 건 넘게 쌓였고 천 명 이상이 만족했다고 표시되며, 무료배송으로 다음 날 도착 예정입니다.",
+    "베스트 후기에 '타구감과 스핀 컨트롤이 좋다', '아버지 선물로 샀는데 좋아하신다'는 평이 함께 있습니다. 선물 포장은 되지 않으니 포장이 필요하면 따로 챙겨야 합니다."
+   ],
+   "search_keyword": "타이틀리스트 2025 Pro V1 얼라이먼트 3피스 골프공",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
+    "checked": "2026-12-01",
+    "product_id": "8579860292",
+    "review_count": 1440,
+    "rating": null,
+    "price": "74,500원",
+    "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
+   }
+  },
+  {
+   "id": "bm-gift-redginseng",
+   "name": "CJ 한뿌리 흑삼골드, 100ml, 10개",
+   "partners_link": "https://link.coupang.com/a/i7ws16oOIu",
+   "image": "img/products/gift-redginseng.png",
+   "account": "take",
+   "category": "크리스마스 선물",
+   "hook": "40대 여 · 40대 여 · 건강을 챙긴다는 말을 가장 자연스럽게 건넬 수 있는 선물",
+   "summary": [
+    "국산 흑삼 농축액을 넣은 홍삼음료로 100ml 열 병 구성입니다. 유통기한은 제조일로부터 24개월로 표시돼 있습니다.",
+    "상품평이 삼백 건 넘게 쌓였고 맛 만족도 항목이 84%로 나옵니다. 판매자가 브랜드 직영이라 로켓배송은 아니고, 도착까지 일주일 안팎 걸립니다.",
+    "베스트 후기에 '야간 근무할 때 챙겨 마신다', '장인어른께 홍삼을 좋아하셔서 골랐다'는 평이 있습니다."
+   ],
+   "search_keyword": "CJ 한뿌리 흑삼골드",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
+    "checked": "2026-12-01",
+    "product_id": "8677412284",
+    "review_count": 325,
+    "rating": null,
+    "price": "12,380원",
+    "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
+   }
+  },
+  {
+   "id": "bm-gift-qcy",
+   "name": "QCY 블루투스 이어폰, QCY-T13 APP, 화이트",
+   "partners_link": "https://link.coupang.com/a/i7wQT5Kuse",
+   "image": "img/products/gift-qcy.jpg",
+   "account": "take",
+   "category": "크리스마스 선물",
+   "hook": "10·20대 공통 · 10대·20대 공통 · 요즘 학생도 사회초년생도 다 쓰는 물건",
+   "summary": [
+    "커널형 무선 이어폰으로 KC 인증을 받았고 품질보증 1년으로 표시돼 있습니다.",
+    "상품평이 사만 이천 건을 넘고 한 달 새 6,000명 이상이 구매했으며, 착용감 77%·디자인 70%·가성비 70%로 평가 항목이 높게 나옵니다.",
+    "베스트 후기에 '가성비 좋고 무난하다', '아들이 좋아한다'는 평이 있고, 통화 품질과 노이즈 캔슬링은 가격대만큼이라는 평도 함께 있습니다."
+   ],
+   "search_keyword": "QCY 블루투스 이어폰",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
+    "checked": "2026-12-01",
+    "product_id": "6572373138",
+    "review_count": 42218,
+    "rating": null,
+    "price": "22,660원(정가 80,670원)",
+    "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
+   }
+  },
+  {
+   "id": "bm-gift-toothbrush",
+   "name": "오랄비 바이탈리티 전동칫솔, D100, 블랙",
+   "partners_link": "https://link.coupang.com/a/i7wuTyy2Ls",
+   "image": "img/products/gift-toothbrush.jpg",
+   "account": "take",
+   "category": "크리스마스 선물",
+   "hook": "30·40대 공통 · 30대·40대 공통 · 매일 아침 손이 가는 물건일수록 선물이 반갑다",
+   "summary": [
+    "회전형 헤드를 쓰는 입문용 전동칫솔입니다. 브라운이 만들고 한국피앤지판매가 들여오는 제품으로 표시돼 있습니다.",
+    "상품평이 만 육백 건 넘게 쌓였고 구천 명 이상이 만족했다고 표시되며, 크기 86%·편리성 77%로 평가 항목이 나옵니다.",
+    "베스트 후기에 '양치가 개운해졌다', '전동칫솔 입문용으로 부담 없다', '온 가족이 함께 쓴다'는 평이 있습니다."
+   ],
+   "search_keyword": "오랄비 바이탈리티 전동칫솔",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
+    "checked": "2026-12-01",
+    "product_id": "8549496709",
+    "review_count": 10603,
+    "rating": null,
+    "price": "30,900원(정가 51,900원)",
+    "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
+   }
+  },
+  {
+   "id": "greenbebe-sleepvest",
+   "name": "그린베베 겨울용 포그니 베어 보아퍼 수면조끼(롱)",
+   "partners_link": "https://link.coupang.com/a/jaxvJzkoDI",
+   "image": "img/products/greenbebe-sleepvest.jpg",
+   "account": "take",
+   "category": "육아·아이 살림",
+   "hook": "이불을 걷어차는 아이 몸통에 한 겹 더 입혀 두는 겨울 수면조끼입니다.",
+   "summary": [
+    "보아퍼 원단을 겉에 두른 소매 없는 롱 수면조끼로, 어깨와 옆선을 스냅 단추로 여며 입히고 벗깁니다.",
+    "75~100호까지 나오고 크림·핑크 두 색이며, 상품평이 296개 쌓였고 200명 이상 만족으로 표시됩니다(최고 86%·좋음 7%).",
+    "베스트 후기에는 돌 지난 아기가 이불을 걷어차서 찾았다는 평과 90호가 넉넉했다는 평이 있고, 보아퍼 특성상 털 빠짐·정전기가 있다는 언급도 함께 있습니다."
+   ],
+   "search_keyword": "그린베베 겨울 수면조끼",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측(2026-12-03)",
+    "checked": "2026-12-03",
+    "product_id": "8359715824",
+    "review_count": 296,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자는 없고 상품평 수와 분포(최고 86%·좋음 7%·보통 4%·별로 1%·나쁨 2%)만 표시됩니다.",
+    "price": "정가 35,000원 · 웰컴백 쿠폰할인 외 추가 쿠폰 적용가 17,450원으로 표시(쿠폰 3일 남음)",
+    "shipping": "무료배송 · 모레(토) 12/5 도착 예정 · 재고 있음(색상·사이즈 선택 가능)",
+    "seller": "(주)그린베베 · 판매자 평점 97%",
+    "cert": "KC 어린이제품 안전확인 CB014R2107-4003",
+    "size": "75~100호 · 크림/핑크",
+    "origin_note": "원단은 대한민국, 제조국은 대한민국·중국OEM·베트남OEM으로 함께 표시돼 09장 국내 생산이 아니라 03장에 넣었습니다.",
+    "match": "쇼츠가 아니라 쿠팡 육아 상품 검색에서 골라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 삼았습니다."
+   }
+  },
+  {
+   "id": "songwol-towel-200g",
+   "name": "송월타월 컴포트 그라운드 호텔 타월 200g 40수 코마사, 그레이, 5개",
+   "partners_link": "https://link.coupang.com/a/jaxyakDbhs",
+   "image": "img/products/songwol-towel-200g.jpg",
+   "account": "take",
+   "category": "국내 생산",
+   "hook": "만든 곳이 대한민국으로 적힌 200g·40수 수건, 다섯 장 묶음",
+   "summary": [
+    "(주)송월이 만들고 필수 표기 정보의 제조국이 대한민국으로 적힌 200g·40수 코마사 호텔 타월입니다.",
+    "40 x 90 cm 크기에 다섯 장이 한 묶음이고, 상품평이 2,368개 쌓였고 2,000명 이상 만족으로 표시됩니다. 항목 평가는 촉감 '정말 부드러워요' 71%, 두께 '두꺼워요' 69%, 보풀 '일어나지 않아요' 47%입니다.",
+    "베스트 후기에는 동네 매장과 동대문·남대문 도매를 돌아본 끝에 쿠팡에서 다시 샀다는 평, 200g 두께라 한 장으로 충분하다는 평이 있습니다."
+   ],
+   "search_keyword": "송월타월 컴포트 그라운드 200g 40수",
+   "evidence": {
+    "source": "쿠팡 상품 페이지 실측(2026-12-03)",
+    "checked": "2026-12-03",
+    "product_id": "8442621920",
+    "review_count": 2368,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자는 없고 상품평 수·분포·항목 평가만 표시됩니다.",
+    "price": "링크를 건 5개 옵션은 화면에 24,950원, 10개 옵션은 정가 46,600원에 할인 표시가 겹쳐 보여 결제가를 하나로 확정하지 못했습니다.",
+    "shipping": "로켓배송 · 내일(금) 12/4 도착 · 재고 있음(색상 6종, 다른 판매자 3곳)",
+    "seller": "쿠팡(주)",
+    "origin": "제조국(원산지) 대한민국 · 제조자 (주)송월",
+    "size": "40 x 90 cm · 개당 200g · 40수 코마사"
+   }
+  },
+  {
+   "id": "kirue-folding-storage",
+   "name": "키루에 폴딩 수납장 리빙박스 4단, 투명",
+   "partners_link": "https://link.coupang.com/a/jccOVn8ayG",
+   "image": "img/products/kirue-folding-storage.png",
+   "account": "ads",
+   "category": "살림·수납",
+   "hook": "계절 옷과 잡동사니를 칸마다 나눠 넣는 접이식 4단 수납장입니다",
+   "summary": [
+    "문이 투명한 4단 수납장입니다. 안에 무엇을 넣었는지 열지 않고도 보이고, 앞문을 열어 꺼내는 방식입니다.",
+    "접이식이라 쓰지 않을 때는 접어 세워 둘 수 있고, 단마다 앞문이 있어 물건을 나눠 넣고 꺼내기 좋습니다."
+   ],
+   "search_keyword": "키루에 폴딩 수납장 리빙박스 4단",
+   "evidence": {
+    "source": "쿠팡 파트너스 콘솔 「상품 링크」(골드박스) + 링크 생성(2026-12-04)",
+    "checked": "2026-12-04",
+    "product_id": "8906599125",
+    "review_count": 2128,
+    "rating": null,
+    "rating_note": "상품 페이지에 평균 평점 숫자 없이 상품평 2,128개와 '1,000명 이상 만족했어요' 표시만 있습니다.",
+    "price": "정가 70,000원. 상품 페이지는 결제가가 0원으로 표시되는 오류가 있고, 파트너스 콘솔에는 29,900원(57%)으로 나옵니다. 웰컴백 쿠폰할인 2일 남음.",
+    "shipping": "무료배송 · 내일(토) 12/5 도착 예정(13시간 내 주문 시)",
+    "seller": "(유)웬밍이커머스",
+    "spec": "4단 · 투명 · 재질 PP · 사이즈 40cm · 구성 4개 1풀세트 · 고시정보의 바퀴 고정 가능 여부는 '바퀴없음'으로 적혀 있습니다.",
+    "stock_note": "수량 조절이 1에서 멈춰 있어 1개 한도로 보입니다. 배송이 다음 날로 잡혀 있어 판매는 열려 있습니다.",
+    "review_note": "상품 리뷰 영역에는 '동일한 상품에 대해 작성된 리뷰, 판매자는 다를 수 있습니다' 안내와 함께 등록된 상품평이 없다고 표시됩니다.",
+    "photo_note": "상품 사진(492x492)에서 4단 투명 수납장과 바닥 바퀴를 확인했습니다.",
+    "why_coupang": "옷장 밖에 쌓이는 계절 옷과 아이 장난감을 칸으로 나눠 넣는 쪽입니다. 접었을 때 부피가 줄어 이사·방 정리 때도 다시 쓸 수 있습니다."
+   }
+  },
+  {
+   "id": "cocomond-kids-thermal-set",
+   "name": "코코몽드 KC인증 아동용 40수 도톰한 방한 피치기모 면 스판 겨울 긴팔 실내복 상하의 세트, CC-810256",
+   "partners_link": "https://link.coupang.com/a/jccRaELaA8",
+   "image": "img/products/cocomond-kids-thermal-set.png",
+   "account": "take",
+   "category": "육아·아이 살림",
+   "hook": "겨울에 아이 방에서 입는 40수 면 피치기모 실내복 상하 세트입니다",
+   "summary": [
+    "긴팔 상의와 긴바지가 한 벌로 오는 아동용 실내복 세트입니다. 겉면을 피치기모로 기모 처리한 40수 면 스판 소재로 표기돼 있습니다.",
+    "KC 인증 표기가 있는 아동용 제품입니다."
+   ],
+   "search_keyword": "코코몽드 아동 피치기모 실내복 세트",
+   "evidence": {
+    "source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」(쿠팡랭킹순 1위) + 링크 생성(2026-12-04)",
+    "checked": "2026-12-04",
+    "product_id": "9136341639",
+    "review_count": null,
+    "price": "정가 39,800원 · 할인 19,800원(50%) — 파트너스 콘솔 표시",
+    "shipping": null,
+    "stock_note": "상품 페이지 접근 차단으로 상품평·배송·재고는 확인하지 못했습니다. 콘솔 검색 결과 60건 중 쿠팡랭킹순 1위 자리입니다.",
+    "photo_note": "상품 사진(492x492)에서 크림색 상하의 세트를 입은 아이 두 명을 확인했습니다.",
+    "why_coupang": "아이 겨울 실내복은 사이즈가 금방 작아져 한 벌씩 사게 되는 품목입니다. 40수 면 스판에 KC 인증 표기가 있어 브랜드·규격을 확인하고 고르는 쪽입니다."
+   }
+  },
+  {
+   "id": "cetaphil-cream-550",
+   "name": "세타필 모이스춰라이징 크림, 550g, 1개",
+   "partners_link": "https://link.coupang.com/a/jdRgmW2bi8",
+   "image": "img/products/cetaphil-cream-550.jpg",
+   "account": "take",
+   "category": "겨울 보습·생활",
+   "hook": "겨울만 되면 팔다리 각질이 하얗게 일어나는 집이라면",
+   "summary": [
+    "550g 큰 용기 한 통에 담긴 보습 크림입니다. 욕실 한쪽에 두고 온 가족이 함께 바르는 쪽으로 쓰기 좋습니다.",
+    "건조한 피부·민감성 피부용으로 표기된 제품입니다."
+   ],
+   "search_keyword": "세타필 모이스춰라이징 크림 550g",
+   "evidence": {
+    "source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」(쿠팡랭킹순 2번째) + 링크 생성(2026-12-05)",
+    "checked": "2026-12-05",
+    "product_id": "9303936790",
+    "review_count": null,
+    "price": "정가 30,600원 · 할인 15,700원(48%) — 파트너스 콘솔 표시 값",
+    "shipping": null,
+    "stock_note": "이날도 쿠팡 상품 페이지가 IP 단위로 차단되어 상품평·배송·재고는 확인하지 못했습니다. 콘솔 검색 결과 60건 중 쿠팡랭킹순 2번째 자리입니다.",
+    "photo_note": "상품 사진(492x492)에서 초록 뚜껑의 Cetaphil Moisturising Cream 550g 용기를 확인했습니다.",
+    "why_coupang": "겨울철 보습 크림은 한 번에 큰 용량을 사 두는 쪽이라 550g 대용량이 쿠팡에서 고르기 좋습니다."
+   }
+  },
+  {
+   "id": "airboss-stroller-cover",
+   "name": "에어보스 올인원 방한 유모차커버, GRAY, 1개",
+   "partners_link": "https://link.coupang.com/a/jdRhKrW8Sy",
+   "image": "img/products/airboss-stroller-cover.jpg",
+   "account": "take",
+   "category": "육아·외출",
+   "hook": "등원길에 유모차 아이 볼이 바람에 빨개지는 아침이라면",
+   "summary": [
+    "유모차 앞쪽을 덮는 커버형 방한커버입니다. 겨울 외출할 때 아이 얼굴로 바람이 바로 닿지 않게 덮어 두는 제품입니다.",
+    "앞면에 시야창이 있어 덮은 채로도 아이를 볼 수 있고, 지퍼로 여닫는 구조입니다. 색상은 GRAY 한 가지입니다."
+   ],
+   "search_keyword": "에어보스 올인원 방한 유모차커버",
+   "evidence": {
+    "source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」(쿠팡랭킹순 5번째) + 링크 생성(2026-12-05)",
+    "checked": "2026-12-05",
+    "product_id": "9192789408",
+    "review_count": null,
+    "price": "정가 35,000원 · 할인 24,900원(28%) — 파트너스 콘솔 표시 값",
+    "shipping": null,
+    "stock_note": "이날도 쿠팡 상품 페이지가 IP 단위로 차단되어 상품평·배송·재고는 확인하지 못했습니다. 콘솔 검색 결과 60건 중 쿠팡랭킹순 5번째 자리입니다.",
+    "photo_note": "상품 사진(492x492)에서 회색 커버를 씌운 유모차와 앞면 시야창을 확인했습니다.",
+    "why_coupang": "같은 검색어에 브랜드별 방한커버가 60건 넘게 올라 있어, 사이즈·모양을 견주며 고르기 좋습니다."
+   }
+  },
+  {
+   "id": "bm-inblis-detergent-20l",
+   "name": "인블리스 쉰내제거 파워 세탁세제 20L 대용량 말통, 1개",
+   "partners_link": "https://link.coupang.com/a/jfw7DhhkwS",
+   "image": "img/products/inblis-detergent-20l.jpg",
+   "account": "take",
+   "category": "살림",
+   "hook": "실내에서 말린 빨래에서 쉰내가 올라오는 겨울이라면",
+   "summary": [
+    "20L 말통 한 통으로 오는 대용량 액체세제입니다. 이름에 쉰내 제거를 내세운 제품이라 겨울철 실내건조가 이어지는 집에 두기 좋습니다.",
+    "파트너스 콘솔에 무료배송으로 표시되고, 같은 상품 페이지의 추천 목록에서 상품평 3,263개·평점 4.5로 확인했습니다."
+   ],
+   "search_keyword": "인블리스 쉰내제거 세탁세제 20L",
+   "evidence": {
+    "source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」(쿠팡랭킹순 3번째) + 링크 생성(2026-12-06) · 같은 상품 페이지 추천 목록",
+    "checked": "2026-12-06",
+    "product_id": "8554249988",
+    "review_count": 3263,
+    "price": "정가 20,690원 · 할인 15,180원(26%) — 파트너스 콘솔 표시 값",
+    "shipping": "무료배송 · 모레(화) 12/8 도착 예정 — 상품 페이지 표시",
+    "stock_note": "상품 페이지는 열렸지만 결제가가 100% 0원으로 표시되는 오류가 있어, 가격은 콘솔 값으로 적었습니다. 상품평·평점·배송은 같은 페이지의 추천 목록에서 읽었습니다.",
+    "photo_note": "상품 사진(492x492)에서 파란 20L 말통에 흰 손잡이와 인블리스 라벨이 붙은 모습을 확인했습니다.",
+    "why_coupang": "마트에서 20L 말통을 들고 오는 대신 무료배송으로 받을 수 있고, 같은 용량대 세탁세제가 콘솔에 수십 건 올라 있어 상품평 수를 견줘 고르기 좋습니다."
+   }
+  },
+  {
+   "id": "bm-annex-kids-gloves",
+   "name": "아넥스 어린이 아동 유아 초등학생 스키장갑 보드 눈놀이 눈싸움, 아동 블랙 S, 1개",
+   "partners_link": "https://link.coupang.com/a/jfxaWrrqlo",
+   "image": "img/products/annex-kids-gloves.jpg",
+   "account": "take",
+   "category": "육아·외출",
+   "hook": "눈 온 날 등원길, 아이 손끝부터 시릴까 봐",
+   "summary": [
+    "아동용으로 나온 패딩 방한 장갑입니다. 검정 겉감에 손목 조임끈이 달려 있어 소매 위로 바람이 들어가는 틈을 조여 막는 구조입니다.",
+    "눈놀이·스키·보드용으로 등록된 상품이고, 색상은 블랙, 사이즈는 아동 S로 표시돼 있습니다."
+   ],
+   "search_keyword": "아넥스 어린이 아동 스키장갑",
+   "evidence": {
+    "source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」 '유아 겨울 장갑' 쿠팡랭킹순 2번째 + 링크 생성(2026-12-06)",
+    "checked": "2026-12-06",
+    "product_id": "7747367781",
+    "review_count": null,
+    "price": "정가 19,800원 · 할인 15,800원(20%) — 파트너스 콘솔 표시 값",
+    "shipping": null,
+    "stock_note": "쿠팡 상세 페이지가 이 브라우저에서 IP 단위로 차단되어 상품평·배송·재고는 확인하지 못했습니다. 콘솔 검색 결과 60건 중 쿠팡랭킹순 2번째 자리입니다.",
+    "photo_note": "상품 사진(492x492)에서 검정 패딩 장갑과 손목 조임끈, 'SKI GLOVE' 라벨을 확인했습니다.",
+    "why_coupang": "같은 검색어에 유아·아동 장갑이 60건 넘게 올라 있어 사이즈와 기장을 견주며 고르기 좋고, 브랜드 제품을 다음 날 배송으로 받을 수 있습니다."
+   }
+  },
+  {
+   "id": "bm-taesa-3layer-bubble-10m",
+   "name": "탐사 국내생산 3중 단열뽁뽁이 에어캡 무지, 10m, 1개",
+   "partners_link": "https://link.coupang.com/a/jf3JCZLWNg",
+   "image": "img/products/taesa-3layer-bubble-10m.jpg",
+   "account": "take",
+   "category": "겨울 단열",
+   "hook": "창문은 닫았는데 커튼이 흔들리는 아침이라면",
+   "summary": [
+    "폭 1m·길이 10m 롤로 오는 3중 단열 에어캡입니다. 가위로 필요한 만큼 잘라 창문 유리에 맞춰 붙이는 창문용 단열재입니다.",
+    "상품평 25,740개·최고 80%, 한 달간 1만 명 이상 구매로 표시돼 있고 두께는 약 4mm, 제조국은 대한민국입니다."
+   ],
+   "search_keyword": "창문 뽁뽁이",
+   "evidence": {
+    "source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」 '창문 뽁뽁이' 쿠팡랭킹순 4번째 + 링크 생성(2026-12-06)",
+    "checked": "2026-12-06",
+    "product_id": "320451654",
+    "review_count": 25740,
+    "price": "정가 10,900원 · 할인 8,890원(18%) — 파트너스 콘솔 표시 값(웰컴백 쿠폰)",
+    "shipping": "무료배송 · 로켓배송 · 내일(월) 12/7 도착 — 상품 페이지 표시",
+    "stock_note": "상품 페이지에서 상품평 25,740 · 최고 80% · '한 달간 1만명 이상 구매했어요' · 두께 약 4mm를 확인했습니다.",
+    "photo_note": "상품 사진(1000x1000 → 492x492)에서 투명 3중 에어캡 롤과 창문에 붙인 모습, 재단 장면을 확인했습니다.",
+    "why_coupang": "폭 1m 롤이라 창문 크기에 맞춰 잘라 쓰기 좋고, 같은 검색어에 뽁뽁이 롤이 60건 넘게 올라 있어 층수와 길이를 견주며 고르기 좋습니다."
+   }
+  },
+  {
+   "id": "bm-comet-quilted-thermal-curtain",
+   "name": "코멧 방한 사각 누빔 커튼 (커튼핀 12개 포함), 베이지, 145 x 225 cm",
+   "partners_link": "https://link.coupang.com/a/jf3H3NUWEC",
+   "image": "img/products/comet-quilted-thermal-curtain.jpg",
+   "account": "take",
+   "category": "겨울 단열",
+   "hook": "커튼을 달았는데도 창가 쪽만 유독 서늘하다면",
+   "summary": [
+    "145 x 225cm 한 장으로 오는 사각 누빔 방한 커튼입니다. 기존 커튼 레일에 커튼핀 12개로 바로 거는 구조입니다.",
+    "상품평 644개·최고 86%, 한 달간 1,000명 이상 구매로 표시돼 있고 크기 일정 85%·비침 없음 78% 응답이었습니다."
+   ],
+   "search_keyword": "방풍커튼",
+   "evidence": {
+    "source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」 '방풍커튼' 쿠팡랭킹순 11번째 + 링크 생성(2026-12-06)",
+    "checked": "2026-12-06",
+    "product_id": "8990163426",
+    "review_count": 644,
+    "price": "정가 32,900원 · 할인 15,590원(52%) — 파트너스 콘솔 표시 값(웰컴백 쿠폰)",
+    "shipping": "무료배송 · 로켓배송 · 내일(월) 12/7 도착 — 상품 페이지 표시",
+    "stock_note": "상품 페이지에서 상품평 644 · 최고 86% · '한 달간 1,000명 이상 구매했어요' · 베이지 145 x 225cm · 제조국 중국을 확인했습니다.",
+    "photo_note": "상품 사진(1000x1000 → 492x492)에서 창문에 사각 누빔 커튼을 건 모습과 베이지 색상을 확인했습니다.",
+    "why_coupang": "커튼핀 12개가 함께 와 기존 레일에 바로 걸 수 있고, 같은 검색어에 방한·방풍 커튼이 60건 넘게 올라 있어 사이즈와 두께를 견주기 좋습니다."
+   }
+  },
+  {
+   "id": "bm-aloe-cure-intensive-2x-cream-50g",
+   "name": "김정문알로에 큐어 인텐시브 2X 크림, 50g, 1개",
+   "partners_link": "https://link.coupang.com/a/jhbH7Et63E",
+   "image": "img/products/aloe-cure-intensive-2x-cream-50g.jpg",
+   "account": "take",
+   "category": "겨울 보습",
+   "hook": "찬 바람 부는 날이면 얼굴이 당겨 붉어진다면",
+   "summary": [
+    "50g 한 통으로 오는 알로에 수딩 크림입니다. 겨울에 건조해진 얼굴과 손등에 바르는 보습용으로 나온 제품입니다.",
+    "상품평 18,488개·평점 5, 오늘도착·무료배송으로 표시된 구성입니다."
+   ],
+   "search_keyword": "김정문알로에 큐어 인텐시브 2X 크림 50g",
+   "evidence": {
+    "source": "유튜브 쇼츠 「내복 대신 이거 신으세요! 다이소 겨울 필수템 3가지」 + 파트너스 콘솔 「상품 링크 > 상품 검색」(2026-12-07)",
+    "shorts_url": "https://www.youtube.com/shorts/fA-_1sEXsEU",
+    "views": 210554,
+    "uploaded": "2026-11-27",
+    "store_word": "다이소",
+    "checked": "2026-12-07",
+    "product_id": "4547762840",
+    "review_count": 18488,
+    "price": "정가 34,000원 · 할인 8,240원(75%) — 파트너스 콘솔 링크 생성 화면 표시 값",
+    "shipping": "오늘도착 · 무료배송 — 쿠팡 검색 결과 표시",
+    "stock_note": "쇼츠는 다이소에서 3.5g 앰플형을 소개한 영상이고, 쿠팡 상품은 같은 브랜드·같은 라인의 50g 정품입니다.",
+    "photo_note": "상품 사진(492x492)에서 초록 용기와 CURE+ INTENSIVE 2X CREAM 표기를 확인했습니다.",
+    "why_coupang": "다이소에서 작은 용량으로 만난 같은 브랜드 크림을 쿠팡에서는 큰 용량 한 통으로 받을 수 있고, 상품평이 만 건 넘게 쌓여 있습니다."
+   }
+  },
+  {
+   "id": "bm-hairplus-protein-bond-ampoule-145ml-2",
+   "name": "헤어플러스 단백질 본드 앰플 헤어에센스, 145ml, 2개",
+   "partners_link": "https://link.coupang.com/a/jhbPS2pFwi",
+   "image": "img/products/hairplus-protein-bond-ampoule-145ml-2.jpg",
+   "account": "take",
+   "category": "헤어·보습",
+   "hook": "겨울에 머리카락이 부스스하게 일어나 손이 자꾸 올라간다면",
+   "summary": [
+    "145ml 관 두 개가 한 세트로 오는 헤어 에센스입니다. 젖은 머리 끝에 소량 덜어 정리하는 타입입니다.",
+    "상품평 23,233개·평점 5, 오늘도착으로 표시된 구성입니다."
+   ],
+   "search_keyword": "헤어플러스 단백질 본드 앰플 헤어에센스 145ml",
+   "evidence": {
+    "source": "유튜브 쇼츠 「아직 잘 모르는! 다이소 찐 찐 꿀템 BEST3」 + 파트너스 콘솔 「상품 링크 > 상품 검색」(2026-12-07)",
+    "shorts_url": "https://www.youtube.com/shorts/IVW_taSQ-4g",
+    "views": 267641,
+    "uploaded": "2026-11-28",
+    "store_word": "다이소",
+    "checked": "2026-12-07",
+    "product_id": "8239472865",
+    "review_count": 23233,
+    "price": "24,400원 — 파트너스 콘솔 링크 생성 화면 표시 값",
+    "shipping": "오늘도착 — 쿠팡 검색 결과 표시",
+    "stock_note": "쇼츠는 다이소에서 헤어플러스 단백질 본드 앰플밤 트리트먼트를 소개한 영상이고, 쿠팡 상품은 같은 브랜드 단백질 본드 앰플 헤어에센스 145ml 2개 구성입니다.",
+    "photo_note": "상품 사진(492x492)에서 HAIR+ PROTEIN BOND AMPOULE 표기와 145ml 관 두 개·박스를 확인했습니다.",
+    "why_coupang": "다이소 낱개 대신 같은 브랜드의 큰 용량 두 개를 한 번에 받는 구성이고, 상품평이 2만 3천 건 넘게 쌓여 있습니다."
+   }
+  },
+  {
+   "id": "bm-orivo-fold-dishrack",
+   "name": "ORIVO 올스텐 304 접이식 설거지 식기건조대, 1개, 스텐인리스, 2단",
+   "partners_link": "https://link.coupang.com/a/jiQCHuHVng",
+   "image": "img/products/orivo-fold-dishrack.jpg",
+   "account": "ads",
+   "category": "주방·살림",
+   "hook": "싱크대 위가 늘 좁다면, 쓸 때만 펼쳐 두는 접이식 건조대",
+   "summary": [
+    "304 스테인리스로 만든 2단 식기건조대입니다. 접이식에 폭 조절이 되어 싱크대 폭에 맞춰 두고, 쓰지 않을 때는 접어 세워 둡니다.",
+    "상품평 46개에 최고 94%·보통 4%·나쁨 2%로 표시돼 있고, 베스트 후기에는 부피 큰 건조대 대신 필요할 때만 꺼내 쓴다는 이야기와 물 빠짐 관리가 편하다는 평이 올라와 있습니다."
+   ],
+   "search_keyword": "ORIVO 올스텐 304 접이식 식기건조대 2단",
+   "evidence": {
+    "source": "유튜브 「쿠팡맨 일주일에 20번 만나는 사람의 쿠팡 추천템!」(뽀큐트 · 영상 속 쿠팡 쇼핑좌표 12개 제품) + 파트너스 콘솔 「상품 링크 > 상품 검색」 + 쿠팡 상품 페이지 실측(2026-12-08)",
+    "shorts_url": "https://www.youtube.com/watch?v=1gqbRah83Jk",
+    "views": 120000,
+    "views_display": "12만회 (유튜브 표기)",
+    "uploaded": "2026-12-02",
+    "uploaded_note": "유튜브 '6일 전' 표기 → 2026-12-02",
+    "match": "영상 설명의 쿠팡 쇼핑좌표에 'ORIVO 올스텐 304 접이식 설거지 식기건조대, 1개, 스텐인리스, 2단'으로 걸려 있고, 파트너스 콘솔에서 잡은 상품(9709115628)과 같은 상품입니다.",
+    "checked": "2026-12-08",
+    "product_id": "9709115628",
+    "review_count": 46,
+    "rating": "최고 94% · 좋음 0% · 보통 4% · 별로 0% · 나쁨 2%",
+    "shipping": "내일(12/9) 도착 보장 · 무료배송 (판매자 제이엘)",
+    "review_highlights": "슬라이딩·접이식이라 필요할 때만 꺼내 쓴다 / 부피 큰 건조대 대신 서브로 둔다 / 물 빠짐 관리가 편하다",
+    "why_coupang": "접이식이라 쓰지 않을 때 접어 두고 폭을 싱크대에 맞출 수 있는 304 스텐 2단 건조대를 무료배송·내일 도착 보장으로 받는 구성입니다."
+   }
+  },
+  {
+   "id": "bm-yunohana-bath-powder-400g-4",
+   "name": "유노하나 입욕 파우더, 400g, 4개",
+   "partners_link": "https://link.coupang.com/a/jiQM5gzVYW",
+   "image": "img/products/yunohana-bath-powder-400g-4.jpg",
+   "account": "take",
+   "category": "욕실·입욕",
+   "hook": "아기 목욕물에 풀어 쓰는 온천 미네랄 입욕 파우더",
+   "summary": [
+    "400g 통 네 개가 한 번에 오는 입욕 파우더입니다. 한 스푼이 60g이라 욕조 용량에 맞춰 덜어 쓰고, 헹구지 않고 물기만 닦아 내는 방식입니다.",
+    "제조국은 일본이고 유통기한은 2029-03-05 이후로 표시돼 있습니다. 상품평 4,037개에 최고 88%·좋음 8%·보통 2%·별로 1%·나쁨 1%, 향 만족도와 보습력은 각각 '아주 만족' 78%입니다."
+   ],
+   "search_keyword": "유노하나 입욕 파우더 400g 4개",
+   "evidence": {
+    "source": "유튜브 「쿠팡맨 일주일에 20번 만나는 사람의 쿠팡 추천템!」(뽀큐트) + 파트너스 콘솔 「상품 링크 > 상품 검색」 + 쿠팡 상품 페이지 실측(2026-12-08)",
+    "shorts_url": "https://www.youtube.com/watch?v=1gqbRah83Jk",
+    "views": 120000,
+    "views_display": "12만회 (유튜브 표기)",
+    "uploaded": "2026-12-02",
+    "uploaded_note": "유튜브 '6일 전' 표기 → 2026-12-02",
+    "match": "영상 설명의 쿠팡 쇼핑좌표에 '유노하나 입욕 파우더, 400g, 4개'로 걸려 있고, 파트너스 콘솔에서 잡은 상품(84014322)과 같은 구성입니다.",
+    "checked": "2026-12-08",
+    "product_id": "84014322",
+    "review_count": 4037,
+    "rating": "최고 88% · 좋음 8% · 보통 2% · 별로 1% · 나쁨 1%",
+    "shipping": "내일(12/9) 도착 보장 · 무료배송 (판매자 쿠팡(주))",
+    "expiry": "유통기한 2029-03-05 이후",
+    "made_in": "일본 (영비너스약품 / 유노하나코리아)",
+    "review_highlights": "아기 목욕용으로 순하게 쓴다 / 향이 좋고 헹구지 않아도 된다 / 물이 매끄러워져 욕조 바닥이 미끄러울 수 있다",
+    "why_coupang": "낱개(300g·60g)로 사는 것과 달리 400g 네 통을 한 번에 받는 대용량 구성이고, 쿠팡이 직접 판매해 내일 도착 보장·무료배송으로 옵니다."
+   }
+  },
+  {
+   "id": "bm-unimax-bath-heater-upt-b3205w",
+   "name": "유니맥스 벽걸이형 PTC 욕실 전기 온풍기, UPT-B3205W, 화이트",
+   "partners_link": "https://link.coupang.com/a/jkuTGFPMZM",
+   "image": "img/products/unimax-bath-heater-upt-b3205w.jpg",
+   "account": "ads",
+   "category": "욕실 난방",
+   "hook": "샤워 전에 켜 두면 욕실 공기가 먼저 데워지는 벽걸이 온풍기",
+   "summary": [
+    "2000W PTC 히터에 타이머가 붙은 벽걸이형입니다. 본체 폭 34cm·높이 23cm로 수건걸이나 벽면 후크에 걸어 두고 씁니다. 리모컨은 들어 있지 않습니다."
+   ],
+   "search_keyword": "욕실 온풍기 벽걸이",
+   "evidence": {
+    "checked": "2026-12-09",
+    "product_id": "2374066723",
+    "review_count": 821,
+    "rating": "최고 72% · 좋음 18% · 보통 6% · 별로 1% · 나쁨 3%",
+    "shipping": "로켓배송 · 내일 도착 · 무료배송 (판매자 쿠팡(주))",
+    "review_highlights": "샤워 전에 켜 두면 욕실이 금방 따뜻해진다 / 후크로 설치가 간편하다 / 소음은 보통 정도",
+    "why_coupang": "쿠팡이 직접 판매하는 로켓배송 상품이고, 같은 모델을 파트너스 콘솔에서 단축 링크로 연결했습니다.",
+    "spec": "2000W · 폭 34cm · 높이 23cm · 타이머 · 리모컨 미포함"
+   }
+  },
+  {
+   "id": "bm-minix-shift-kimchi-39l",
+   "name": "미닉스 더 시프트 슬림형 미니 39L 뚜껑형 김치냉장고, 그레이지, MNKR-100G",
+   "partners_link": "https://link.coupang.com/a/jkwkq0ALAW",
+   "image": "img/products/minix-shift-mini-kimchi-39l.png",
+   "account": "take",
+   "category": "김치·수납 냉장",
+   "hook": "1·2인 가구 김치 자리를 따로 만드는 폭 36cm 슬림 뚜껑형 39L",
+   "summary": [
+    "폭 360mm·높이 585mm 슬림 뚜껑형 39L 모델입니다. 3L 김치통이 6개까지 들어가고, 뚜껑형이라 문을 열 때 냉기가 덜 빠집니다. 출시 2025.10, 컴프레서 3년 무상입니다."
+   ],
+   "search_keyword": "미니 김치냉장고 39L",
+   "evidence": {
+    "checked": "2026-12-09",
+    "product_id": "9050908482",
+    "review_count": 1384,
+    "rating": "4.5 · 최고 82% · 좋음 10% · 보통 4% · 별로 1% · 나쁨 3%",
+    "shipping": "12/12(토) 도착 예정 · 무료배송 (판매자 픽스온 / CJ대한통운)",
+    "price_note": "판매가 376,070원 · 웰컴백 쿠폰 39,000원 적용 시 337,070원",
+    "review_highlights": "원룸 틈새에 들어간다 / 소음이 적다 / 냉장고에 김치 냄새가 배지 않는다 / 외부 온도 표시가 없어 아쉽다",
+    "why_coupang": "후기 1,384개가 쌓인 모델을 로켓 설치·무료배송으로 받고, 반품비 25,000원 조건이 페이지에 명시돼 있습니다.",
+    "spec": "39L · 360 x 503.5 x 585 mm · 1도어 뚜껑형 · 3L 김치통 6개"
+   }
+  },
+  {
+   "id": "bm-stanley-mini-bottle-236",
+   "name": "스탠리 휴대용 커피 보온병, 1개, 236ml, 화이트",
+   "partners_link": "https://link.coupang.com/a/jl9AjKYSdg",
+   "image": "img/products/stanley-classic-bottle-236.jpg",
+   "account": "ads",
+   "category": "외출·보온",
+   "hook": "캐리 루프에 손가락만 걸면 되는, 커피 한 잔 분량 236ml 병",
+   "summary": [
+    "236ml 스테인리스 스틸 진공 구조에 나사식 뚜껑이 달린 병형 모델입니다. 뚜껑에는 손가락을 거는 캐리 루프가 있어 한 손으로 들고 다니는 쪽입니다.",
+    "인스타·틱톡에서 도는 스탠리 미니 보틀 7oz(207ml) 수요를 겨냥해 골랐지만, 쿠팡 국내 카탈로그에 207ml가 없어 같은 브랜드의 236ml 병형 모델로 등록했습니다."
+   ],
+   "search_keyword": "스탠리 휴대용 커피 보온병 236ml",
+   "evidence": {
+    "checked": "2026-12-10",
+    "source": "파트너스 콘솔 「상품 링크 > 상품 검색」에서 직접 단축 링크 발급 · 302 목적지 파라미터 대조",
+    "product_id": "8721944737",
+    "item_id": "25335604377",
+    "vendor_item_id": "92330347460",
+    "price_note": "콘솔 표시 21,960원 (정가 23,810원 · 7%)",
+    "shipping": "쿠팡글로벌(global_b) 배지 · 해외 발송",
+    "image": "쿠팡 썸네일 492x492 내려받음",
+    "reference": "@pickvault9 쇼츠 Dguu6s6Eqms 레퍼런스(2026-12-10 지시). 이 영상은 이날 재생 불가(비공개·지역 제한)로 원본 확인을 못 했고, 상품은 스탠리 공식 표기(FlowState Mini Bottle 7oz · 2.70 x 2.44 x 5.51 in · 190g)를 참고했습니다.",
+    "match": "원본 레퍼런스는 207ml(7oz) 미니 보틀이고, 쿠팡 등록 상품은 같은 브랜드의 236ml 병형 모델입니다. 용량과 모델이 같지 않다는 점을 카드 문구와 상세 모달에 그대로 적었습니다.",
+    "unverified": "상품평 수·평점, 보온 지속 시간, 식기세척기·탄산음료 사용 가능 여부는 쿠팡 상품 페이지가 IP 단위로 차단되어 실측하지 못했습니다.",
+    "why_coupang": "같은 스탠리 병을 국내 정가보다 낮은 표시가로 쿠팡에서 받고, 배송·반품 CS를 쿠팡 기준으로 처리할 수 있습니다. 다만 207ml가 필요하면 다른 경로를 봐야 합니다."
+   }
+  },
+  {
+   "id": "bm-speedi-handwarmer-powerbank",
+   "name": "스피디 양면발열 손난로 겸용 보조배터리 5200mAh, SPE-B2DHWP01, 블루",
+   "partners_link": "https://link.coupang.com/a/jl9DhCFj6O",
+   "image": "img/products/speedi-handwarmer-powerbank.jpg",
+   "account": "ads",
+   "category": "겨울 외출·방한",
+   "hook": "주머니 속 손난로와 보조배터리를 하나로 합친 5200mAh",
+   "summary": [
+    "5200mAh 배터리에 앞뒤 양면 발열을 붙인 손난로 겸용 보조배터리입니다. 모델명 SPE-B2DHWP01, 색상은 블루이고 다른 색 옵션도 있습니다.",
+    "손난로로 쓰다가 폰이 급할 때 충전기로도 쓰는 구성이라, 일회용 핫팩과 보조배터리를 따로 챙기던 겨울 가방을 가볍게 하는 쪽입니다."
+   ],
+   "search_keyword": "손난로 보조배터리 5200mAh",
+   "evidence": {
+    "checked": "2026-12-10",
+    "source": "파트너스 콘솔 「상품 링크 > 상품 검색」 쿠팡랭킹순 목록에서 직접 단축 링크 발급 · 302 목적지 파라미터 대조",
+    "product_id": "9284687817",
+    "item_id": "27492038961",
+    "vendor_item_id": "91314611304",
+    "price_note": "콘솔 표시 8,990원 (정가 29,660원 · 69%)",
+    "rank_note": "「손난로 보조배터리」 콘솔 검색 60건 중 쿠팡랭킹순 상위권, 만 원 이하 조건을 만족하는 항목",
+    "image": "쿠팡 썸네일 492x492 내려받음",
+    "unverified": "발열 온도·단계 수, 1회 충전 사용 시간, 충전 단자, KC 인증 표기, 무게, 상품평 수는 쿠팡 상품 페이지가 IP 단위로 차단되어 실측하지 못했습니다.",
+    "why_coupang": "겨울 방한 소품을 만 원 이하 표시가로 받고, 같은 구성(손난로+보조배터리)을 한 번에 사는 쪽입니다. 배터리 제품이라 KC 인증 표기는 상품 페이지에서 확인해야 합니다."
+   }
   }
- },
- {
-  "id": "bm-leg-warmer",
-  "name": "스마트덕 1+1 겨울 방한 레그워머 기모 발토시 다리토시, 블랙 1+1",
-  "partners_link": "https://link.coupang.com/a/i8TbQ1AUYS",
-  "image": "img/products/bm-leg-warmer.jpg",
-  "account": "take",
-  "category": "크리스마스 선물",
-  "hook": "바지 밑으로 바람이 들어오는 등원길이라면",
-  "summary": [
-   "무릎 아래부터 발목까지 감싸는 기모 레그워머입니다. 바지 안에 덧입으면 내복을 껴입지 않고도 종아리와 발목이 덜 시립니다.",
-   "한 번에 두 켤레가 오는 1+1 구성이라 식구끼리 나눠 신기 좋습니다. 한 달 사이 사천 명 넘게 샀고, 착용감은 '아주 좋아요'가 75%인데 상단이 조인다는 후기도 있어 여유 있게 고르는 편이 좋습니다."
-  ],
-  "search_keyword": "스마트덕 1+1 겨울 방한 레그워머 기모 발토시 다리토시",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측 + 유튜브 쇼츠 주제 근거",
-   "checked": "2026-12-02",
-   "product_id": "8489309480",
-   "review_count": 1421,
-   "rating": null,
-   "rating_note": "평균 평점 숫자 대신 최고 73%·좋음 15% 분포와 항목별 비율이 표시됩니다.",
-   "price": "15,800원(웰컴백 쿠폰 적용가, 4일 남음 · 블랙 1+1 기준, 정가 30,900원)",
-   "shipping": "무료배송 · 내일(12/3) 도착 예정 · 판매자 몽키즈 · 순차배송",
-   "origin_note": "제조국은 상품 상세페이지 참조로만 표시돼 확인하지 못했습니다.",
-   "buyers": "한 달간 4,000명 이상 구매",
-   "shorts_url": "https://www.youtube.com/shorts/x_jwIaVOdII",
-   "views": 183257,
-   "uploaded": "2026-11-26",
-   "shorts_title": "내복보다 100배 편한 겨울 필수템!",
-   "match": "영상은 캐시미어 보온 무릎 보호대를 소개하며 내복 대신 무릎·종아리를 감싸는 방식을 보여 줍니다. 이 상품은 같은 자리의 기모 레그워머라 주제 근거로 붙였고, 영상에 나온 상품 자체는 아닙니다. 조회수는 2026-12-02 집계값입니다.",
-   "why_coupang": "내복을 껴입는 대신 무릎 아래만 덧대는 쪽입니다. 쿠팡에서는 한 번에 두 켤레가 오는 1+1 구성으로 다음 날 받습니다."
-  }
- },
- {
-  "id": "bm-gift-g102",
-  "name": "로지텍 G102IC 2세대 LIGHTSYNC 게이밍 유선마우스, MU0056, 화이트",
-  "partners_link": "https://link.coupang.com/a/i7whUT3oWq",
-  "image": "img/products/gift-gaming-mouse.jpg",
-  "account": "take",
-  "category": "크리스마스 선물",
-  "hook": "10대 남 · 10대 남 · 게임을 오래 하는 손에는, 클릭이 가볍고 쥐기 편한 마우스",
-  "summary": [
-   "8,000dpi 센서와 LIGHTSYNC 백라이트를 넣은 유선 마우스입니다. 모델명은 MU0056, 색상은 화이트입니다.",
-   "상품평이 사만 칠천 건 넘게 쌓였고 한 달 새 1만 명 이상이 구매했으며, 쿠팡이 판매해 다음 날 도착 예정으로 표시됩니다.",
-   "베스트 후기에서 '가볍고 클릭감이 좋다', '입문용 게이밍 마우스로 무난하다'는 평이 눈에 띄고, 그립감·가성비 평가 항목이 56~62%로 나타납니다."
-  ],
-  "search_keyword": "로지텍 G102IC 2세대 LIGHTSYNC 게이밍 유선마우스",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
-   "checked": "2026-12-01",
-   "product_id": "6011227725",
-   "review_count": 47966,
-   "rating": null,
-   "price": "23,750원(웰컴백 쿠폰 적용가)",
-   "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
-  }
- },
- {
-  "id": "bm-gift-sanrio-lamp",
-  "name": "산리오 정품 허니팟 무드등 피규어, 마이멜로디MM",
-  "partners_link": "https://link.coupang.com/a/i7wjJmkuU8",
-  "image": "img/products/gift-sanrio-lamp.png",
-  "account": "take",
-  "category": "크리스마스 선물",
-  "hook": "10대 여 · 10대 여 · 책상 위에 하나 올려 두면 방 분위기가 바뀌는 작은 조명",
-  "summary": [
-   "마이멜로디가 허니팟에 앉아 있는 피규어형 무드등입니다. 동전형 건전지로 켜는 방식이고, 콘센트에 꽂는 충전식은 아닙니다.",
-   "상품평은 스무 건에 못 미치지만 최고 평가 비율이 90%로 표시되고, 재고가 다섯 개 남은 것으로 나옵니다.",
-   "베스트 후기에 '친구 딸 선물로 샀는데 깜찍하다'는 말과 함께 '생각보다 아주 작다'는 평이 같이 있어, 크기를 확인하고 고르는 편이 좋습니다."
-  ],
-  "search_keyword": "산리오 정품 허니팟 무드등 피규어",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
-   "checked": "2026-12-01",
-   "product_id": "9766467084",
-   "review_count": 19,
-   "rating": null,
-   "price": "23,000원에서 14,500원(웰컴백 쿠폰 적용가)",
-   "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
-  }
- },
- {
-  "id": "bm-gift-artisan",
-  "name": "존바바토스 아티산 오 드 뚜왈렛, 75ml",
-  "partners_link": "https://link.coupang.com/a/i7wkH7peMK",
-  "image": "img/products/gift-artisan.jpg",
-  "account": "take",
-  "category": "크리스마스 선물",
-  "hook": "20대 남 · 20대 남 · 향수를 처음 쓰는 사람에게는 너무 무겁지 않은 쪽",
-  "summary": [
-   "우디 시트러스 계열의 스프레이 향수로 75ml입니다. 남녀가 함께 쓰는 타입으로 소개돼 있습니다.",
-   "상품평이 만 사천 건을 넘고 만 명 이상이 만족했다고 표시되며, 향 만족도·지속력 평가 항목이 54~66%로 나옵니다.",
-   "베스트 후기에서 '은은하고 깔끔해서 데일리로 쓰기 좋다', '남편 생일 선물로 샀다'는 평이 함께 눈에 띕니다."
-  ],
-  "search_keyword": "존바바토스 아티산 오 드 뚜왈렛",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
-   "checked": "2026-12-01",
-   "product_id": "345494284",
-   "review_count": 14619,
-   "rating": null,
-   "price": "31,600원(정가 109,000원)",
-   "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
-  }
- },
- {
-  "id": "bm-gift-cocodor",
-  "name": "코코도르 시그니처 컬렉션 디퓨저 50ml x 8종 선물세트",
-  "partners_link": "https://link.coupang.com/a/i7wlFk1324",
-  "image": "img/products/gift-cocodor-set.jpg",
-  "account": "take",
-  "category": "크리스마스 선물",
-  "hook": "20대 여 · 20대 여 · 집에서 보내는 시간이 길어지는 겨울에",
-  "summary": [
-   "블랙체리·양재동꽃시장·프리지아앤페어 등 서로 다른 향 여덟 가지를 50ml씩 담은 선물세트입니다.",
-   "상품평은 예순 건 남짓이지만 한 달 새 100명 이상이 구매했고, 최고 평가 비율이 89%로 표시됩니다.",
-   "베스트 후기에 '선물용으로 좋다', '집안 구석구석 향을 채운다'는 평이 올라와 있습니다."
-  ],
-  "search_keyword": "코코도르 시그니처 컬렉션 디퓨저 50ml x 8종 선물세트",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
-   "checked": "2026-12-01",
-   "product_id": "9249379532",
-   "review_count": 67,
-   "rating": null,
-   "price": "15,900원(정가 29,800원)",
-   "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
-  }
- },
- {
-  "id": "bm-gift-massage-gun",
-  "name": "필립스 초경량 4종 헤드 마사지건, PPM7317, 다크 그레이",
-  "partners_link": "https://link.coupang.com/a/i7wmFuwHlI",
-  "image": "img/products/gift-massage-gun.jpg",
-  "account": "take",
-  "category": "크리스마스 선물",
-  "hook": "30대 남 · 30대 남 · 앉아서 일하는 시간이 길어 어깨와 허리가 굳은 사람에게",
-  "summary": [
-   "헤드 네 가지를 바꿔 끼우는 마사지건입니다. KC 인증을 받은 제품으로 표시돼 있습니다.",
-   "상품평이 이백 건 넘게 쌓였고 한 달 새 300명 이상이 구매했으며, 편리성 항목이 89%로 나옵니다.",
-   "베스트 후기에 '가볍고 부모님이 쓰기 편하다', '헤드가 여러 개라 부위별로 쓴다'는 평이 있고, 사용 연령 항목은 50세 이상이 62%로 가장 높습니다."
-  ],
-  "search_keyword": "필립스 초경량 4종 헤드 마사지건",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
-   "checked": "2026-12-01",
-   "product_id": "8810385205",
-   "review_count": 219,
-   "rating": null,
-   "price": "66,550원(와우 쿠폰 적용 시 53,000원)",
-   "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
-  }
- },
- {
-  "id": "bm-gift-stanley",
-  "name": "스탠리 퀜처 H2.0 플로우스테이트 텀블러, 크림 2.0, 887ml",
-  "partners_link": "https://link.coupang.com/a/i7wnEGS3Pw",
-  "image": "img/products/gift-stanley.jpg",
-  "account": "take",
-  "category": "크리스마스 선물",
-  "hook": "30대 여 · 30대 여 · 사무실 책상에 두고 하루 종일 마시는 물",
-  "summary": [
-   "빨대 뚜껑과 한 손 손잡이가 달린 스테인리스 텀블러입니다. 591ml·887ml·1.18L 등 크기를 골라 담는 방식입니다.",
-   "상품평이 오만 건 넘게 쌓였고 사만 명 이상이 만족했다고 표시되며, 디자인 항목이 93%, 견고함이 87%로 나옵니다.",
-   "베스트 후기에 '보냉력과 색감이 좋다', '사무실에서 하루 종일 쓴다'는 평이 올라와 있습니다."
-  ],
-  "search_keyword": "스탠리 퀜처 H2.0 플로우스테이트 텀블러",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
-   "checked": "2026-12-01",
-   "product_id": "6792297030",
-   "review_count": 50581,
-   "rating": null,
-   "price": "27,970원(정가 65,630원)",
-   "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
-  }
- },
- {
-  "id": "bm-gift-titleist",
-  "name": "타이틀리스트 2025 Pro V1 얼라이먼트 3피스 골프공, 12개입",
-  "partners_link": "https://link.coupang.com/a/i7wJD7nz2G",
-  "image": "img/products/gift-titleist.jpg",
-  "account": "take",
-  "category": "크리스마스 선물",
-  "hook": "40대 남 · 40대 남 · 골프를 치는 사람에게는 취향을 덜 타는 쪽이 안전",
-  "summary": [
-   "아쿠쉬네트코리아 정품으로 표시된 3피스 골프공 한 더즌입니다. 얼라이먼트 라인이 들어간 화이트 모델입니다.",
-   "상품평이 천사백 건 넘게 쌓였고 천 명 이상이 만족했다고 표시되며, 무료배송으로 다음 날 도착 예정입니다.",
-   "베스트 후기에 '타구감과 스핀 컨트롤이 좋다', '아버지 선물로 샀는데 좋아하신다'는 평이 함께 있습니다. 선물 포장은 되지 않으니 포장이 필요하면 따로 챙겨야 합니다."
-  ],
-  "search_keyword": "타이틀리스트 2025 Pro V1 얼라이먼트 3피스 골프공",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
-   "checked": "2026-12-01",
-   "product_id": "8579860292",
-   "review_count": 1440,
-   "rating": null,
-   "price": "74,500원",
-   "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
-  }
- },
- {
-  "id": "bm-gift-redginseng",
-  "name": "CJ 한뿌리 흑삼골드, 100ml, 10개",
-  "partners_link": "https://link.coupang.com/a/i7ws16oOIu",
-  "image": "img/products/gift-redginseng.png",
-  "account": "take",
-  "category": "크리스마스 선물",
-  "hook": "40대 여 · 40대 여 · 건강을 챙긴다는 말을 가장 자연스럽게 건넬 수 있는 선물",
-  "summary": [
-   "국산 흑삼 농축액을 넣은 홍삼음료로 100ml 열 병 구성입니다. 유통기한은 제조일로부터 24개월로 표시돼 있습니다.",
-   "상품평이 삼백 건 넘게 쌓였고 맛 만족도 항목이 84%로 나옵니다. 판매자가 브랜드 직영이라 로켓배송은 아니고, 도착까지 일주일 안팎 걸립니다.",
-   "베스트 후기에 '야간 근무할 때 챙겨 마신다', '장인어른께 홍삼을 좋아하셔서 골랐다'는 평이 있습니다."
-  ],
-  "search_keyword": "CJ 한뿌리 흑삼골드",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
-   "checked": "2026-12-01",
-   "product_id": "8677412284",
-   "review_count": 325,
-   "rating": null,
-   "price": "12,380원",
-   "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
-  }
- },
- {
-  "id": "bm-gift-qcy",
-  "name": "QCY 블루투스 이어폰, QCY-T13 APP, 화이트",
-  "partners_link": "https://link.coupang.com/a/i7wQT5Kuse",
-  "image": "img/products/gift-qcy.jpg",
-  "account": "take",
-  "category": "크리스마스 선물",
-  "hook": "10·20대 공통 · 10대·20대 공통 · 요즘 학생도 사회초년생도 다 쓰는 물건",
-  "summary": [
-   "커널형 무선 이어폰으로 KC 인증을 받았고 품질보증 1년으로 표시돼 있습니다.",
-   "상품평이 사만 이천 건을 넘고 한 달 새 6,000명 이상이 구매했으며, 착용감 77%·디자인 70%·가성비 70%로 평가 항목이 높게 나옵니다.",
-   "베스트 후기에 '가성비 좋고 무난하다', '아들이 좋아한다'는 평이 있고, 통화 품질과 노이즈 캔슬링은 가격대만큼이라는 평도 함께 있습니다."
-  ],
-  "search_keyword": "QCY 블루투스 이어폰",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
-   "checked": "2026-12-01",
-   "product_id": "6572373138",
-   "review_count": 42218,
-   "rating": null,
-   "price": "22,660원(정가 80,670원)",
-   "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
-  }
- },
- {
-  "id": "bm-gift-toothbrush",
-  "name": "오랄비 바이탈리티 전동칫솔, D100, 블랙",
-  "partners_link": "https://link.coupang.com/a/i7wuTyy2Ls",
-  "image": "img/products/gift-toothbrush.jpg",
-  "account": "take",
-  "category": "크리스마스 선물",
-  "hook": "30·40대 공통 · 30대·40대 공통 · 매일 아침 손이 가는 물건일수록 선물이 반갑다",
-  "summary": [
-   "회전형 헤드를 쓰는 입문용 전동칫솔입니다. 브라운이 만들고 한국피앤지판매가 들여오는 제품으로 표시돼 있습니다.",
-   "상품평이 만 육백 건 넘게 쌓였고 구천 명 이상이 만족했다고 표시되며, 크기 86%·편리성 77%로 평가 항목이 나옵니다.",
-   "베스트 후기에 '양치가 개운해졌다', '전동칫솔 입문용으로 부담 없다', '온 가족이 함께 쓴다'는 평이 있습니다."
-  ],
-  "search_keyword": "오랄비 바이탈리티 전동칫솔",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측(2026-12-01 선물 특집 제작 시)",
-   "checked": "2026-12-01",
-   "product_id": "8549496709",
-   "review_count": 10603,
-   "rating": null,
-   "price": "30,900원(정가 51,900원)",
-   "match": "쇼츠가 아니라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 고른 선물 특집 상품입니다."
-  }
- },
- {
-  "id": "greenbebe-sleepvest",
-  "name": "그린베베 겨울용 포그니 베어 보아퍼 수면조끼(롱)",
-  "partners_link": "https://link.coupang.com/a/jaxvJzkoDI",
-  "image": "img/products/greenbebe-sleepvest.jpg",
-  "account": "take",
-  "category": "육아·아이 살림",
-  "hook": "이불을 걷어차는 아이 몸통에 한 겹 더 입혀 두는 겨울 수면조끼입니다.",
-  "summary": [
-   "보아퍼 원단을 겉에 두른 소매 없는 롱 수면조끼로, 어깨와 옆선을 스냅 단추로 여며 입히고 벗깁니다.",
-   "75~100호까지 나오고 크림·핑크 두 색이며, 상품평이 296개 쌓였고 200명 이상 만족으로 표시됩니다(최고 86%·좋음 7%).",
-   "베스트 후기에는 돌 지난 아기가 이불을 걷어차서 찾았다는 평과 90호가 넉넉했다는 평이 있고, 보아퍼 특성상 털 빠짐·정전기가 있다는 언급도 함께 있습니다."
-  ],
-  "search_keyword": "그린베베 겨울 수면조끼",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측(2026-12-03)",
-   "checked": "2026-12-03",
-   "product_id": "8359715824",
-   "review_count": 296,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자는 없고 상품평 수와 분포(최고 86%·좋음 7%·보통 4%·별로 1%·나쁨 2%)만 표시됩니다.",
-   "price": "정가 35,000원 · 웰컴백 쿠폰할인 외 추가 쿠폰 적용가 17,450원으로 표시(쿠폰 3일 남음)",
-   "shipping": "무료배송 · 모레(토) 12/5 도착 예정 · 재고 있음(색상·사이즈 선택 가능)",
-   "seller": "(주)그린베베 · 판매자 평점 97%",
-   "cert": "KC 어린이제품 안전확인 CB014R2107-4003",
-   "size": "75~100호 · 크림/핑크",
-   "origin_note": "원단은 대한민국, 제조국은 대한민국·중국OEM·베트남OEM으로 함께 표시돼 09장 국내 생산이 아니라 03장에 넣었습니다.",
-   "match": "쇼츠가 아니라 쿠팡 육아 상품 검색에서 골라 상품 페이지의 상품평 수·베스트 후기·배송 조건을 근거로 삼았습니다."
-  }
- },
- {
-  "id": "songwol-towel-200g",
-  "name": "송월타월 컴포트 그라운드 호텔 타월 200g 40수 코마사, 그레이, 5개",
-  "partners_link": "https://link.coupang.com/a/jaxyakDbhs",
-  "image": "img/products/songwol-towel-200g.jpg",
-  "account": "take",
-  "category": "국내 생산",
-  "hook": "만든 곳이 대한민국으로 적힌 200g·40수 수건, 다섯 장 묶음",
-  "summary": [
-   "(주)송월이 만들고 필수 표기 정보의 제조국이 대한민국으로 적힌 200g·40수 코마사 호텔 타월입니다.",
-   "40 x 90 cm 크기에 다섯 장이 한 묶음이고, 상품평이 2,368개 쌓였고 2,000명 이상 만족으로 표시됩니다. 항목 평가는 촉감 '정말 부드러워요' 71%, 두께 '두꺼워요' 69%, 보풀 '일어나지 않아요' 47%입니다.",
-   "베스트 후기에는 동네 매장과 동대문·남대문 도매를 돌아본 끝에 쿠팡에서 다시 샀다는 평, 200g 두께라 한 장으로 충분하다는 평이 있습니다."
-  ],
-  "search_keyword": "송월타월 컴포트 그라운드 200g 40수",
-  "evidence": {
-   "source": "쿠팡 상품 페이지 실측(2026-12-03)",
-   "checked": "2026-12-03",
-   "product_id": "8442621920",
-   "review_count": 2368,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자는 없고 상품평 수·분포·항목 평가만 표시됩니다.",
-   "price": "링크를 건 5개 옵션은 화면에 24,950원, 10개 옵션은 정가 46,600원에 할인 표시가 겹쳐 보여 결제가를 하나로 확정하지 못했습니다.",
-   "shipping": "로켓배송 · 내일(금) 12/4 도착 · 재고 있음(색상 6종, 다른 판매자 3곳)",
-   "seller": "쿠팡(주)",
-   "origin": "제조국(원산지) 대한민국 · 제조자 (주)송월",
-   "size": "40 x 90 cm · 개당 200g · 40수 코마사"
-  }
- },
- {
-  "id": "kirue-folding-storage",
-  "name": "키루에 폴딩 수납장 리빙박스 4단, 투명",
-  "partners_link": "https://link.coupang.com/a/jccOVn8ayG",
-  "image": "img/products/kirue-folding-storage.png",
-  "account": "ads",
-  "category": "살림·수납",
-  "hook": "계절 옷과 잡동사니를 칸마다 나눠 넣는 접이식 4단 수납장입니다",
-  "summary": [
-   "문이 투명한 4단 수납장입니다. 안에 무엇을 넣었는지 열지 않고도 보이고, 앞문을 열어 꺼내는 방식입니다.",
-   "접이식이라 쓰지 않을 때는 접어 세워 둘 수 있고, 단마다 앞문이 있어 물건을 나눠 넣고 꺼내기 좋습니다."
-  ],
-  "search_keyword": "키루에 폴딩 수납장 리빙박스 4단",
-  "evidence": {
-   "source": "쿠팡 파트너스 콘솔 「상품 링크」(골드박스) + 링크 생성(2026-12-04)",
-   "checked": "2026-12-04",
-   "product_id": "8906599125",
-   "review_count": 2128,
-   "rating": null,
-   "rating_note": "상품 페이지에 평균 평점 숫자 없이 상품평 2,128개와 '1,000명 이상 만족했어요' 표시만 있습니다.",
-   "price": "정가 70,000원. 상품 페이지는 결제가가 0원으로 표시되는 오류가 있고, 파트너스 콘솔에는 29,900원(57%)으로 나옵니다. 웰컴백 쿠폰할인 2일 남음.",
-   "shipping": "무료배송 · 내일(토) 12/5 도착 예정(13시간 내 주문 시)",
-   "seller": "(유)웬밍이커머스",
-   "spec": "4단 · 투명 · 재질 PP · 사이즈 40cm · 구성 4개 1풀세트 · 고시정보의 바퀴 고정 가능 여부는 '바퀴없음'으로 적혀 있습니다.",
-   "stock_note": "수량 조절이 1에서 멈춰 있어 1개 한도로 보입니다. 배송이 다음 날로 잡혀 있어 판매는 열려 있습니다.",
-   "review_note": "상품 리뷰 영역에는 '동일한 상품에 대해 작성된 리뷰, 판매자는 다를 수 있습니다' 안내와 함께 등록된 상품평이 없다고 표시됩니다.",
-   "photo_note": "상품 사진(492x492)에서 4단 투명 수납장과 바닥 바퀴를 확인했습니다.",
-   "why_coupang": "옷장 밖에 쌓이는 계절 옷과 아이 장난감을 칸으로 나눠 넣는 쪽입니다. 접었을 때 부피가 줄어 이사·방 정리 때도 다시 쓸 수 있습니다."
-  }
- },
- {
-  "id": "cocomond-kids-thermal-set",
-  "name": "코코몽드 KC인증 아동용 40수 도톰한 방한 피치기모 면 스판 겨울 긴팔 실내복 상하의 세트, CC-810256",
-  "partners_link": "https://link.coupang.com/a/jccRaELaA8",
-  "image": "img/products/cocomond-kids-thermal-set.png",
-  "account": "take",
-  "category": "육아·아이 살림",
-  "hook": "겨울에 아이 방에서 입는 40수 면 피치기모 실내복 상하 세트입니다",
-  "summary": [
-   "긴팔 상의와 긴바지가 한 벌로 오는 아동용 실내복 세트입니다. 겉면을 피치기모로 기모 처리한 40수 면 스판 소재로 표기돼 있습니다.",
-   "KC 인증 표기가 있는 아동용 제품입니다."
-  ],
-  "search_keyword": "코코몽드 아동 피치기모 실내복 세트",
-  "evidence": {
-   "source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」(쿠팡랭킹순 1위) + 링크 생성(2026-12-04)",
-   "checked": "2026-12-04",
-   "product_id": "9136341639",
-   "review_count": null,
-   "price": "정가 39,800원 · 할인 19,800원(50%) — 파트너스 콘솔 표시",
-   "shipping": null,
-   "stock_note": "상품 페이지 접근 차단으로 상품평·배송·재고는 확인하지 못했습니다. 콘솔 검색 결과 60건 중 쿠팡랭킹순 1위 자리입니다.",
-   "photo_note": "상품 사진(492x492)에서 크림색 상하의 세트를 입은 아이 두 명을 확인했습니다.",
-   "why_coupang": "아이 겨울 실내복은 사이즈가 금방 작아져 한 벌씩 사게 되는 품목입니다. 40수 면 스판에 KC 인증 표기가 있어 브랜드·규격을 확인하고 고르는 쪽입니다."
-  }
- },
- {
-  "id": "cetaphil-cream-550",
-  "name": "세타필 모이스춰라이징 크림, 550g, 1개",
-  "partners_link": "https://link.coupang.com/a/jdRgmW2bi8",
-  "image": "img/products/cetaphil-cream-550.jpg",
-  "account": "take",
-  "category": "겨울 보습·생활",
-  "hook": "겨울만 되면 팔다리 각질이 하얗게 일어나는 집이라면",
-  "summary": [
-   "550g 큰 용기 한 통에 담긴 보습 크림입니다. 욕실 한쪽에 두고 온 가족이 함께 바르는 쪽으로 쓰기 좋습니다.",
-   "건조한 피부·민감성 피부용으로 표기된 제품입니다."
-  ],
-  "search_keyword": "세타필 모이스춰라이징 크림 550g",
-  "evidence": {
-   "source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」(쿠팡랭킹순 2번째) + 링크 생성(2026-12-05)",
-   "checked": "2026-12-05",
-   "product_id": "9303936790",
-   "review_count": null,
-   "price": "정가 30,600원 · 할인 15,700원(48%) — 파트너스 콘솔 표시 값",
-   "shipping": null,
-   "stock_note": "이날도 쿠팡 상품 페이지가 IP 단위로 차단되어 상품평·배송·재고는 확인하지 못했습니다. 콘솔 검색 결과 60건 중 쿠팡랭킹순 2번째 자리입니다.",
-   "photo_note": "상품 사진(492x492)에서 초록 뚜껑의 Cetaphil Moisturising Cream 550g 용기를 확인했습니다.",
-   "why_coupang": "겨울철 보습 크림은 한 번에 큰 용량을 사 두는 쪽이라 550g 대용량이 쿠팡에서 고르기 좋습니다."
-  }
- },
- {
-  "id": "airboss-stroller-cover",
-  "name": "에어보스 올인원 방한 유모차커버, GRAY, 1개",
-  "partners_link": "https://link.coupang.com/a/jdRhKrW8Sy",
-  "image": "img/products/airboss-stroller-cover.jpg",
-  "account": "take",
-  "category": "육아·외출",
-  "hook": "등원길에 유모차 아이 볼이 바람에 빨개지는 아침이라면",
-  "summary": [
-   "유모차 앞쪽을 덮는 커버형 방한커버입니다. 겨울 외출할 때 아이 얼굴로 바람이 바로 닿지 않게 덮어 두는 제품입니다.",
-   "앞면에 시야창이 있어 덮은 채로도 아이를 볼 수 있고, 지퍼로 여닫는 구조입니다. 색상은 GRAY 한 가지입니다."
-  ],
-  "search_keyword": "에어보스 올인원 방한 유모차커버",
-  "evidence": {
-   "source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」(쿠팡랭킹순 5번째) + 링크 생성(2026-12-05)",
-   "checked": "2026-12-05",
-   "product_id": "9192789408",
-   "review_count": null,
-   "price": "정가 35,000원 · 할인 24,900원(28%) — 파트너스 콘솔 표시 값",
-   "shipping": null,
-   "stock_note": "이날도 쿠팡 상품 페이지가 IP 단위로 차단되어 상품평·배송·재고는 확인하지 못했습니다. 콘솔 검색 결과 60건 중 쿠팡랭킹순 5번째 자리입니다.",
-   "photo_note": "상품 사진(492x492)에서 회색 커버를 씌운 유모차와 앞면 시야창을 확인했습니다.",
-   "why_coupang": "같은 검색어에 브랜드별 방한커버가 60건 넘게 올라 있어, 사이즈·모양을 견주며 고르기 좋습니다."
-  }
- },
- {
-  "id": "bm-inblis-detergent-20l",
- "name": "인블리스 쉰내제거 파워 세탁세제 20L 대용량 말통, 1개",
- "partners_link": "https://link.coupang.com/a/jfw7DhhkwS",
- "image": "img/products/inblis-detergent-20l.jpg",
- "account": "take",
- "category": "살림",
- "hook": "실내에서 말린 빨래에서 쉰내가 올라오는 겨울이라면",
- "summary": [
-  "20L 말통 한 통으로 오는 대용량 액체세제입니다. 이름에 쉰내 제거를 내세운 제품이라 겨울철 실내건조가 이어지는 집에 두기 좋습니다.",
-  "파트너스 콘솔에 무료배송으로 표시되고, 같은 상품 페이지의 추천 목록에서 상품평 3,263개·평점 4.5로 확인했습니다."
- ],
- "search_keyword": "인블리스 쉰내제거 세탁세제 20L",
- "evidence": {
-  "source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」(쿠팡랭킹순 3번째) + 링크 생성(2026-12-06) · 같은 상품 페이지 추천 목록",
-  "checked": "2026-12-06",
-  "product_id": "8554249988",
-  "review_count": 3263,
-  "price": "정가 20,690원 · 할인 15,180원(26%) — 파트너스 콘솔 표시 값",
-  "shipping": "무료배송 · 모레(화) 12/8 도착 예정 — 상품 페이지 표시",
-  "stock_note": "상품 페이지는 열렸지만 결제가가 100% 0원으로 표시되는 오류가 있어, 가격은 콘솔 값으로 적었습니다. 상품평·평점·배송은 같은 페이지의 추천 목록에서 읽었습니다.",
-  "photo_note": "상품 사진(492x492)에서 파란 20L 말통에 흰 손잡이와 인블리스 라벨이 붙은 모습을 확인했습니다.",
-  "why_coupang": "마트에서 20L 말통을 들고 오는 대신 무료배송으로 받을 수 있고, 같은 용량대 세탁세제가 콘솔에 수십 건 올라 있어 상품평 수를 견줘 고르기 좋습니다."
- }
- },
- {
-  "id": "bm-annex-kids-gloves",
- "name": "아넥스 어린이 아동 유아 초등학생 스키장갑 보드 눈놀이 눈싸움, 아동 블랙 S, 1개",
- "partners_link": "https://link.coupang.com/a/jfxaWrrqlo",
- "image": "img/products/annex-kids-gloves.jpg",
- "account": "take",
- "category": "육아·외출",
- "hook": "눈 온 날 등원길, 아이 손끝부터 시릴까 봐",
- "summary": [
-  "아동용으로 나온 패딩 방한 장갑입니다. 검정 겉감에 손목 조임끈이 달려 있어 소매 위로 바람이 들어가는 틈을 조여 막는 구조입니다.",
-  "눈놀이·스키·보드용으로 등록된 상품이고, 색상은 블랙, 사이즈는 아동 S로 표시돼 있습니다."
- ],
- "search_keyword": "아넥스 어린이 아동 스키장갑",
- "evidence": {
-  "source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」 '유아 겨울 장갑' 쿠팡랭킹순 2번째 + 링크 생성(2026-12-06)",
-  "checked": "2026-12-06",
-  "product_id": "7747367781",
-  "review_count": null,
-  "price": "정가 19,800원 · 할인 15,800원(20%) — 파트너스 콘솔 표시 값",
-  "shipping": null,
-  "stock_note": "쿠팡 상세 페이지가 이 브라우저에서 IP 단위로 차단되어 상품평·배송·재고는 확인하지 못했습니다. 콘솔 검색 결과 60건 중 쿠팡랭킹순 2번째 자리입니다.",
-  "photo_note": "상품 사진(492x492)에서 검정 패딩 장갑과 손목 조임끈, 'SKI GLOVE' 라벨을 확인했습니다.",
-  "why_coupang": "같은 검색어에 유아·아동 장갑이 60건 넘게 올라 있어 사이즈와 기장을 견주며 고르기 좋고, 브랜드 제품을 다음 날 배송으로 받을 수 있습니다."
- }
- },
- {
-  "id": "bm-taesa-3layer-bubble-10m",
-  "name": "탐사 국내생산 3중 단열뽁뽁이 에어캡 무지, 10m, 1개",
-  "partners_link": "https://link.coupang.com/a/jf3JCZLWNg",
-  "image": "img/products/taesa-3layer-bubble-10m.jpg",
-  "account": "take",
-  "category": "겨울 단열",
-  "hook": "창문은 닫았는데 커튼이 흔들리는 아침이라면",
-  "summary": [
-   "폭 1m·길이 10m 롤로 오는 3중 단열 에어캡입니다. 가위로 필요한 만큼 잘라 창문 유리에 맞춰 붙이는 창문용 단열재입니다.",
-   "상품평 25,740개·최고 80%, 한 달간 1만 명 이상 구매로 표시돼 있고 두께는 약 4mm, 제조국은 대한민국입니다."
-  ],
-  "search_keyword": "창문 뽁뽁이",
-  "evidence": {
-   "source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」 '창문 뽁뽁이' 쿠팡랭킹순 4번째 + 링크 생성(2026-12-06)",
-   "checked": "2026-12-06",
-   "product_id": "320451654",
-   "review_count": 25740,
-   "price": "정가 10,900원 · 할인 8,890원(18%) — 파트너스 콘솔 표시 값(웰컴백 쿠폰)",
-   "shipping": "무료배송 · 로켓배송 · 내일(월) 12/7 도착 — 상품 페이지 표시",
-   "stock_note": "상품 페이지에서 상품평 25,740 · 최고 80% · '한 달간 1만명 이상 구매했어요' · 두께 약 4mm를 확인했습니다.",
-   "photo_note": "상품 사진(1000x1000 → 492x492)에서 투명 3중 에어캡 롤과 창문에 붙인 모습, 재단 장면을 확인했습니다.",
-   "why_coupang": "폭 1m 롤이라 창문 크기에 맞춰 잘라 쓰기 좋고, 같은 검색어에 뽁뽁이 롤이 60건 넘게 올라 있어 층수와 길이를 견주며 고르기 좋습니다."
-  }
- },
- {
-  "id": "bm-comet-quilted-thermal-curtain",
-  "name": "코멧 방한 사각 누빔 커튼 (커튼핀 12개 포함), 베이지, 145 x 225 cm",
-  "partners_link": "https://link.coupang.com/a/jf3H3NUWEC",
-  "image": "img/products/comet-quilted-thermal-curtain.jpg",
-  "account": "take",
-  "category": "겨울 단열",
-  "hook": "커튼을 달았는데도 창가 쪽만 유독 서늘하다면",
-  "summary": [
-   "145 x 225cm 한 장으로 오는 사각 누빔 방한 커튼입니다. 기존 커튼 레일에 커튼핀 12개로 바로 거는 구조입니다.",
-   "상품평 644개·최고 86%, 한 달간 1,000명 이상 구매로 표시돼 있고 크기 일정 85%·비침 없음 78% 응답이었습니다."
-  ],
-  "search_keyword": "방풍커튼",
-  "evidence": {
-   "source": "쿠팡 파트너스 콘솔 「상품 링크 > 상품 검색」 '방풍커튼' 쿠팡랭킹순 11번째 + 링크 생성(2026-12-06)",
-   "checked": "2026-12-06",
-   "product_id": "8990163426",
-   "review_count": 644,
-   "price": "정가 32,900원 · 할인 15,590원(52%) — 파트너스 콘솔 표시 값(웰컴백 쿠폰)",
-   "shipping": "무료배송 · 로켓배송 · 내일(월) 12/7 도착 — 상품 페이지 표시",
-   "stock_note": "상품 페이지에서 상품평 644 · 최고 86% · '한 달간 1,000명 이상 구매했어요' · 베이지 145 x 225cm · 제조국 중국을 확인했습니다.",
-   "photo_note": "상품 사진(1000x1000 → 492x492)에서 창문에 사각 누빔 커튼을 건 모습과 베이지 색상을 확인했습니다.",
-   "why_coupang": "커튼핀 12개가 함께 와 기존 레일에 바로 걸 수 있고, 같은 검색어에 방한·방풍 커튼이 60건 넘게 올라 있어 사이즈와 두께를 견주기 좋습니다."
-  }
- },
- {
-  "id": "bm-aloe-cure-intensive-2x-cream-50g",
-  "name": "김정문알로에 큐어 인텐시브 2X 크림, 50g, 1개",
-  "partners_link": "https://link.coupang.com/a/jhbH7Et63E",
-  "image": "img/products/aloe-cure-intensive-2x-cream-50g.jpg",
-  "account": "take",
-  "category": "겨울 보습",
-  "hook": "찬 바람 부는 날이면 얼굴이 당겨 붉어진다면",
-  "summary": [
-   "50g 한 통으로 오는 알로에 수딩 크림입니다. 겨울에 건조해진 얼굴과 손등에 바르는 보습용으로 나온 제품입니다.",
-   "상품평 18,488개·평점 5, 오늘도착·무료배송으로 표시된 구성입니다."
-  ],
-  "search_keyword": "김정문알로에 큐어 인텐시브 2X 크림 50g",
-  "evidence": {
-   "source": "유튜브 쇼츠 「내복 대신 이거 신으세요! 다이소 겨울 필수템 3가지」 + 파트너스 콘솔 「상품 링크 > 상품 검색」(2026-12-07)",
-   "shorts_url": "https://www.youtube.com/shorts/fA-_1sEXsEU",
-   "views": 210554,
-   "uploaded": "2026-11-27",
-   "store_word": "다이소",
-   "checked": "2026-12-07",
-   "product_id": "4547762840",
-   "review_count": 18488,
-   "price": "정가 34,000원 · 할인 8,240원(75%) — 파트너스 콘솔 링크 생성 화면 표시 값",
-   "shipping": "오늘도착 · 무료배송 — 쿠팡 검색 결과 표시",
-   "stock_note": "쇼츠는 다이소에서 3.5g 앰플형을 소개한 영상이고, 쿠팡 상품은 같은 브랜드·같은 라인의 50g 정품입니다.",
-   "photo_note": "상품 사진(492x492)에서 초록 용기와 CURE+ INTENSIVE 2X CREAM 표기를 확인했습니다.",
-   "why_coupang": "다이소에서 작은 용량으로 만난 같은 브랜드 크림을 쿠팡에서는 큰 용량 한 통으로 받을 수 있고, 상품평이 만 건 넘게 쌓여 있습니다."
-  }
- },
- {
-  "id": "bm-hairplus-protein-bond-ampoule-145ml-2",
-  "name": "헤어플러스 단백질 본드 앰플 헤어에센스, 145ml, 2개",
-  "partners_link": "https://link.coupang.com/a/jhbPS2pFwi",
-  "image": "img/products/hairplus-protein-bond-ampoule-145ml-2.jpg",
-  "account": "take",
-  "category": "헤어·보습",
-  "hook": "겨울에 머리카락이 부스스하게 일어나 손이 자꾸 올라간다면",
-  "summary": [
-   "145ml 관 두 개가 한 세트로 오는 헤어 에센스입니다. 젖은 머리 끝에 소량 덜어 정리하는 타입입니다.",
-   "상품평 23,233개·평점 5, 오늘도착으로 표시된 구성입니다."
-  ],
-  "search_keyword": "헤어플러스 단백질 본드 앰플 헤어에센스 145ml",
-  "evidence": {
-   "source": "유튜브 쇼츠 「아직 잘 모르는! 다이소 찐 찐 꿀템 BEST3」 + 파트너스 콘솔 「상품 링크 > 상품 검색」(2026-12-07)",
-   "shorts_url": "https://www.youtube.com/shorts/IVW_taSQ-4g",
-   "views": 267641,
-   "uploaded": "2026-11-28",
-   "store_word": "다이소",
-   "checked": "2026-12-07",
-   "product_id": "8239472865",
-   "review_count": 23233,
-   "price": "24,400원 — 파트너스 콘솔 링크 생성 화면 표시 값",
-   "shipping": "오늘도착 — 쿠팡 검색 결과 표시",
-   "stock_note": "쇼츠는 다이소에서 헤어플러스 단백질 본드 앰플밤 트리트먼트를 소개한 영상이고, 쿠팡 상품은 같은 브랜드 단백질 본드 앰플 헤어에센스 145ml 2개 구성입니다.",
-   "photo_note": "상품 사진(492x492)에서 HAIR+ PROTEIN BOND AMPOULE 표기와 145ml 관 두 개·박스를 확인했습니다.",
-   "why_coupang": "다이소 낱개 대신 같은 브랜드의 큰 용량 두 개를 한 번에 받는 구성이고, 상품평이 2만 3천 건 넘게 쌓여 있습니다."
-  }
- },
- {
-  "id": "bm-orivo-fold-dishrack",
-  "name": "ORIVO 올스텐 304 접이식 설거지 식기건조대, 1개, 스텐인리스, 2단",
-  "partners_link": "https://link.coupang.com/a/jiQCHuHVng",
-  "image": "img/products/orivo-fold-dishrack.jpg",
-  "account": "ads",
-  "category": "주방·살림",
-  "hook": "싱크대 위가 늘 좁다면, 쓸 때만 펼쳐 두는 접이식 건조대",
-  "summary": [
-   "304 스테인리스로 만든 2단 식기건조대입니다. 접이식에 폭 조절이 되어 싱크대 폭에 맞춰 두고, 쓰지 않을 때는 접어 세워 둡니다.",
-   "상품평 46개에 최고 94%·보통 4%·나쁨 2%로 표시돼 있고, 베스트 후기에는 부피 큰 건조대 대신 필요할 때만 꺼내 쓴다는 이야기와 물 빠짐 관리가 편하다는 평이 올라와 있습니다."
-  ],
-  "search_keyword": "ORIVO 올스텐 304 접이식 식기건조대 2단",
-  "evidence": {
-   "source": "유튜브 「쿠팡맨 일주일에 20번 만나는 사람의 쿠팡 추천템!」(뽀큐트 · 영상 속 쿠팡 쇼핑좌표 12개 제품) + 파트너스 콘솔 「상품 링크 > 상품 검색」 + 쿠팡 상품 페이지 실측(2026-12-08)",
-   "shorts_url": "https://www.youtube.com/watch?v=1gqbRah83Jk",
-   "views": 120000,
-   "views_display": "12만회 (유튜브 표기)",
-   "uploaded": "2026-12-02",
-   "uploaded_note": "유튜브 '6일 전' 표기 → 2026-12-02",
-   "match": "영상 설명의 쿠팡 쇼핑좌표에 'ORIVO 올스텐 304 접이식 설거지 식기건조대, 1개, 스텐인리스, 2단'으로 걸려 있고, 파트너스 콘솔에서 잡은 상품(9709115628)과 같은 상품입니다.",
-   "checked": "2026-12-08",
-   "product_id": "9709115628",
-   "review_count": 46,
-   "rating": "최고 94% · 좋음 0% · 보통 4% · 별로 0% · 나쁨 2%",
-   "shipping": "내일(12/9) 도착 보장 · 무료배송 (판매자 제이엘)",
-   "review_highlights": "슬라이딩·접이식이라 필요할 때만 꺼내 쓴다 / 부피 큰 건조대 대신 서브로 둔다 / 물 빠짐 관리가 편하다",
-   "why_coupang": "접이식이라 쓰지 않을 때 접어 두고 폭을 싱크대에 맞출 수 있는 304 스텐 2단 건조대를 무료배송·내일 도착 보장으로 받는 구성입니다."
-  }
- },
- {
-  "id": "bm-yunohana-bath-powder-400g-4",
-  "name": "유노하나 입욕 파우더, 400g, 4개",
-  "partners_link": "https://link.coupang.com/a/jiQM5gzVYW",
-  "image": "img/products/yunohana-bath-powder-400g-4.jpg",
-  "account": "take",
-  "category": "욕실·입욕",
-  "hook": "아기 목욕물에 풀어 쓰는 온천 미네랄 입욕 파우더",
-  "summary": [
-   "400g 통 네 개가 한 번에 오는 입욕 파우더입니다. 한 스푼이 60g이라 욕조 용량에 맞춰 덜어 쓰고, 헹구지 않고 물기만 닦아 내는 방식입니다.",
-   "제조국은 일본이고 유통기한은 2029-03-05 이후로 표시돼 있습니다. 상품평 4,037개에 최고 88%·좋음 8%·보통 2%·별로 1%·나쁨 1%, 향 만족도와 보습력은 각각 '아주 만족' 78%입니다."
-  ],
-  "search_keyword": "유노하나 입욕 파우더 400g 4개",
-  "evidence": {
-   "source": "유튜브 「쿠팡맨 일주일에 20번 만나는 사람의 쿠팡 추천템!」(뽀큐트) + 파트너스 콘솔 「상품 링크 > 상품 검색」 + 쿠팡 상품 페이지 실측(2026-12-08)",
-   "shorts_url": "https://www.youtube.com/watch?v=1gqbRah83Jk",
-   "views": 120000,
-   "views_display": "12만회 (유튜브 표기)",
-   "uploaded": "2026-12-02",
-   "uploaded_note": "유튜브 '6일 전' 표기 → 2026-12-02",
-   "match": "영상 설명의 쿠팡 쇼핑좌표에 '유노하나 입욕 파우더, 400g, 4개'로 걸려 있고, 파트너스 콘솔에서 잡은 상품(84014322)과 같은 구성입니다.",
-   "checked": "2026-12-08",
-   "product_id": "84014322",
-   "review_count": 4037,
-   "rating": "최고 88% · 좋음 8% · 보통 2% · 별로 1% · 나쁨 1%",
-   "shipping": "내일(12/9) 도착 보장 · 무료배송 (판매자 쿠팡(주))",
-   "expiry": "유통기한 2029-03-05 이후",
-   "made_in": "일본 (영비너스약품 / 유노하나코리아)",
-   "review_highlights": "아기 목욕용으로 순하게 쓴다 / 향이 좋고 헹구지 않아도 된다 / 물이 매끄러워져 욕조 바닥이 미끄러울 수 있다",
-   "why_coupang": "낱개(300g·60g)로 사는 것과 달리 400g 네 통을 한 번에 받는 대용량 구성이고, 쿠팡이 직접 판매해 내일 도착 보장·무료배송으로 옵니다."
-  }
- }
-,
-{
- "id": "bm-unimax-bath-heater-upt-b3205w",
- "name": "유니맥스 벽걸이형 PTC 욕실 전기 온풍기, UPT-B3205W, 화이트",
- "partners_link": "https://link.coupang.com/a/jkuTGFPMZM",
- "image": "img/products/unimax-bath-heater-upt-b3205w.jpg",
- "account": "ads",
- "category": "욕실 난방",
- "hook": "샤워 전에 켜 두면 욕실 공기가 먼저 데워지는 벽걸이 온풍기",
- "summary": [
-  "2000W PTC 히터에 타이머가 붙은 벽걸이형입니다. 본체 폭 34cm·높이 23cm로 수건걸이나 벽면 후크에 걸어 두고 씁니다. 리모컨은 들어 있지 않습니다."
- ],
- "search_keyword": "욕실 온풍기 벽걸이",
- "evidence": {
-  "checked": "2026-12-09",
-  "product_id": "2374066723",
-  "review_count": 821,
-  "rating": "최고 72% · 좋음 18% · 보통 6% · 별로 1% · 나쁨 3%",
-  "shipping": "로켓배송 · 내일 도착 · 무료배송 (판매자 쿠팡(주))",
-  "review_highlights": "샤워 전에 켜 두면 욕실이 금방 따뜻해진다 / 후크로 설치가 간편하다 / 소음은 보통 정도",
-  "why_coupang": "쿠팡이 직접 판매하는 로켓배송 상품이고, 같은 모델을 파트너스 콘솔에서 단축 링크로 연결했습니다.",
-  "spec": "2000W · 폭 34cm · 높이 23cm · 타이머 · 리모컨 미포함"
- }
-},
-{
- "id": "bm-minix-shift-kimchi-39l",
- "name": "미닉스 더 시프트 슬림형 미니 39L 뚜껑형 김치냉장고, 그레이지, MNKR-100G",
- "partners_link": "https://link.coupang.com/a/jkwkq0ALAW",
- "image": "img/products/minix-shift-mini-kimchi-39l.png",
- "account": "take",
- "category": "김치·수납 냉장",
- "hook": "1·2인 가구 김치 자리를 따로 만드는 폭 36cm 슬림 뚜껑형 39L",
- "summary": [
-  "폭 360mm·높이 585mm 슬림 뚜껑형 39L 모델입니다. 3L 김치통이 6개까지 들어가고, 뚜껑형이라 문을 열 때 냉기가 덜 빠집니다. 출시 2025.10, 컴프레서 3년 무상입니다."
- ],
- "search_keyword": "미니 김치냉장고 39L",
- "evidence": {
-  "checked": "2026-12-09",
-  "product_id": "9050908482",
-  "review_count": 1384,
-  "rating": "4.5 · 최고 82% · 좋음 10% · 보통 4% · 별로 1% · 나쁨 3%",
-  "shipping": "12/12(토) 도착 예정 · 무료배송 (판매자 픽스온 / CJ대한통운)",
-  "price_note": "판매가 376,070원 · 웰컴백 쿠폰 39,000원 적용 시 337,070원",
-  "review_highlights": "원룸 틈새에 들어간다 / 소음이 적다 / 냉장고에 김치 냄새가 배지 않는다 / 외부 온도 표시가 없어 아쉽다",
-  "why_coupang": "후기 1,384개가 쌓인 모델을 로켓 설치·무료배송으로 받고, 반품비 25,000원 조건이 페이지에 명시돼 있습니다.",
-  "spec": "39L · 360 x 503.5 x 585 mm · 1도어 뚜껑형 · 3L 김치통 6개"
- }
-}
-]]```
+ ]
+]```
