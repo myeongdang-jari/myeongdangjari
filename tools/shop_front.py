@@ -440,7 +440,7 @@ def render(data, labels, toss_items, details, best_notes, newest_ids=None):
     <div class="shero-copy">
       <p class="sribbon">2026년 12월 · <b>겨울 편집숍</b></p>
       <h1 id="mk-title">리뷰로 고른 겨울 살림,<br><em>한 번에 담는 {len(data)}가지</em></h1>
-      <p class="slead">창틀 틈부터 크리스마스 선물까지. 상품평과 조건을 직접 확인한 물건만 골라 담았습니다.
+      <p class="slead">상품평과 조건을 직접 확인하고 고른 겨울 살림만 담았습니다.
         오늘 필요한 것부터 골라 보세요.</p>
       <div class="scta">
         <a class="p" href="#s-deals">오늘의 특가 보기</a>
