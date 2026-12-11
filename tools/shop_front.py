@@ -21,6 +21,7 @@ TABS = [
         "label": "오늘의 특가",
         "desc": "이번 주에 새로 담은 물건부터, 상품평이 두껍게 쌓인 것까지 지금 눈에 들어오는 순서로 놓았습니다.",
         "ids": [
+            "bm-mini-wireless-humidifier-oa-hm048", "bm-comet-folding-bath-tub",
             "bm-speedi-handwarmer-powerbank", "bm-stanley-mini-bottle-236",
             "bm-unimax-bath-heater-upt-b3205w", "bm-minix-shift-kimchi-39l",
             "bm-taesa-3layer-bubble-10m", "bm-comet-quilted-thermal-curtain",
@@ -35,6 +36,7 @@ TABS = [
         "label": "사우나·방한템",
         "desc": "집 안에서 땀 빼는 사우나·족욕부터 출퇴근길 방한까지, 겨울에 몸을 데우는 쪽으로 모았습니다.",
         "ids": [
+            "bm-comet-folding-bath-tub",
             "bm-home-sauna", "bm-foot-spa", "bm-unimax-bath-heater-upt-b3205w",
             "bm-bathroom-heater", "bm-leg-warmer", "bm-touch-gloves",
             "bm-heated-boots", "bm-heating-vest", "bm-balaclava",
@@ -52,7 +54,7 @@ TABS = [
             "bm-sink-splash", "bm-filter-shower", "bm-shower-rod-shelf",
             "bm-homstar-pink", "bm-food-waste-bin", "bm-minix-shift-kimchi-39l",
         ],
-        "more": ("#s-chores", "욕실·살림 51가지 장별로 보기"),
+        "more": ("#s-chores", "욕실·살림 52가지 장별로 보기"),
     },
     {
         "key": "toss",
@@ -66,6 +68,7 @@ TABS = [
         "label": "추천 디지털 툴",
         "desc": "집 안 가전부터 출퇴근 가방에 넣는 기기까지, 화면과 버튼이 붙은 물건들입니다.",
         "ids": [
+            "bm-mini-wireless-humidifier-oa-hm048",
             "bm-led-thermo-clock", "bm-slim-power-strip", "bm-dyson-airwrap",
             "bm-drone", "bm-premiere-projector", "bm-neck-massager",
             "bm-gift-massage-gun", "bm-gift-qcy", "bm-gift-toothbrush",
@@ -77,6 +80,7 @@ TABS = [
 
 # 이번 주에 새로 담은 상품 — 카드에 '신상' 표시를 붙인다(2026-12-06 ~ 12-10 등록분).
 NEW_IDS = {
+    "bm-mini-wireless-humidifier-oa-hm048", "bm-comet-folding-bath-tub",
     "bm-speedi-handwarmer-powerbank", "bm-stanley-mini-bottle-236",
     "bm-unimax-bath-heater-upt-b3205w", "bm-minix-shift-kimchi-39l",
     "bm-taesa-3layer-bubble-10m", "bm-comet-quilted-thermal-curtain",
