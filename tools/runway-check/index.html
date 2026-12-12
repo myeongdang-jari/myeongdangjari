@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Startup Runway &amp; Burn Rate Calculator — Grutree Tools</title>
+<meta name="description" content="Enter cash in the bank, monthly revenue, monthly expenses and growth to see your months of runway, net monthly burn, the month cash reaches zero and a 12-month cash projection. Free, no sign-up.">
+<link rel="canonical" href="https://myeongdang-jari.github.io/myeongdangjari/tools/runway-check/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Startup Runway &amp; Burn Rate Calculator — Grutree Tools">
+<meta property="og:description" content="Enter cash in the bank, monthly revenue, monthly expenses and growth to see your months of runway, net monthly burn, the month cash reaches zero and a 12-month cash projection. Free, no sign-up.">
+<meta property="og:url" content="https://myeongdang-jari.github.io/myeongdangjari/tools/runway-check/">
+<meta property="og:site_name" content="Grutree Tools">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Startup Runway &amp; Burn Rate Calculator — Grutree Tools">
+<meta name="twitter:description" content="Enter cash in the bank, monthly revenue, monthly expenses and growth to see your months of runway, net monthly burn, the month cash reaches zero and a 12-month cash projection. Free, no sign-up.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F6B4F'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='white'%3EG%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Free Startup Runway & Burn Rate Calculator","url":"https://myeongdang-jari.github.io/myeongdangjari/tools/runway-check/","applicationCategory":"FinanceApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What counts as runway?","acceptedAnswer":{"@type":"Answer","text":"Runway is the cash you have available divided by the rate at which you spend it, measured in months. This page uses net burn, which is expenses minus revenue."}},
+{"@type":"Question","name":"Should revenue growth be included?","acceptedAnswer":{"@type":"Answer","text":"Yes, if the growth is real and already happening. The calculator applies it month by month and tells you when it changes the answer, for example when revenue overtakes expenses and the cash never runs out."}},
+{"@type":"Question","name":"Why is my runway different from my spreadsheet?","acceptedAnswer":{"@type":"Answer","text":"Timing matters. This page compounds growth monthly and interpolates the month in which the balance crosses zero. Taxes and one-off costs are not included, so a spreadsheet that includes them will differ."}},
+{"@type":"Question","name":"Does it work offline?","acceptedAnswer":{"@type":"Answer","text":"Yes, once the page has loaded. Nothing you type is sent anywhere or stored."}}
+]}
+</script>
+<style>
+:root{
+--paper:#F7F4ED;--paper2:#FBF9F4;--card:#FFFFFF;--ink:#141619;--ink2:#3A3E44;
+--muted:#6E6A60;--line:#E2DBCB;--line2:#CFC7B4;--accent:#0F6B4F;--accent-soft:#E6F0E9;
+--clay:#9A6B3F;--clay-soft:#F2E8DC;--loss:#A9342B;--loss-soft:#F6E4E1;--seg:#EFEADD;
+--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Liberation Sans",Helvetica,Arial,sans-serif;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Liberation Serif","Times New Roman",serif;
+--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+--pad:24px;
+--shadow:0 1px 0 rgba(20,22,25,.04),0 10px 30px -24px rgba(20,22,25,.35);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);background-image:linear-gradient(to bottom,var(--paper2),var(--paper) 480px);background-repeat:no-repeat;color:var(--ink2);font:16px/1.6 var(--sans);overflow-x:hidden}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--ink);letter-spacing:-.01em;margin:0}
+a{color:var(--accent)}
+.topbar{position:sticky;top:0;z-index:10;min-height:60px;border-bottom:1px solid var(--line);background:rgba(247,244,237,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px max(var(--pad),calc((100% - 1120px)/2))}
+.brand{display:flex;align-items:baseline;gap:10px;white-space:nowrap;text-decoration:none}
+.brand b{font-family:var(--serif);font-weight:500;letter-spacing:.12em;color:var(--ink);font-size:18px}
+.brand span,.eyebrow,.lbl{font-size:10.5px;text-transform:uppercase;letter-spacing:.14em;font-weight:600;color:var(--muted)}
+.eyebrow{color:var(--accent)}
+nav{display:flex;gap:20px;font-size:14px}
+nav a{text-decoration:none;color:var(--ink2)}
+nav a.ext{color:var(--accent);font-weight:600}
+main{max-width:1120px;margin:0 auto;padding:0 var(--pad)}
+.hero{padding:64px 0 32px}
+.hero h1{font-size:clamp(32px,5.4vw,52px);line-height:1.1;margin:12px 0 16px;max-width:20ch}
+.lede{max-width:66ch;font-size:17.5px;margin:0 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.chips li{border:1px solid var(--line2);background:var(--card);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--ink2)}
+section{margin:36px 0}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;box-shadow:var(--shadow)}
+.card h2{font-size:22px;margin-bottom:16px}
+.f{margin-bottom:16px}
+.f label{display:block;font-size:14px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.fld{position:relative}
+.fld span{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-family:var(--mono);color:var(--muted);pointer-events:none}
+.fld input{width:100%;height:42px;background:#fff;border:1px solid var(--line2);border-radius:6px;font:16px var(--mono);color:var(--ink);padding:0 12px 0 28px}
+.fld.pct input{padding:0 28px 0 12px}
+.fld.pct span{left:auto;right:12px}
+input:focus,button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.help{font-size:13px;color:var(--muted);margin:5px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;border-radius:6px;padding:0 20px;font:600 15px var(--sans);background:var(--accent);color:#fff;border:1px solid var(--accent);text-decoration:none;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--accent)}
+.note{font-size:13px;color:var(--muted);margin:12px 0 0}
+.results{background:var(--paper2);border:1px solid var(--line);border-radius:8px;padding:22px}
+.big{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:clamp(34px,5vw,46px);font-weight:600;letter-spacing:-.02em;color:var(--ink);line-height:1.1;overflow-wrap:anywhere}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 0;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.stat b{display:block;font:600 20px var(--mono);font-variant-numeric:tabular-nums;color:var(--ink);overflow-wrap:anywhere}
+.stat .lbl{display:block;margin-top:4px;font-size:10px}
+.pill{display:inline-flex;align-items:center;gap:8px;text-transform:uppercase;font-size:11px;font-weight:700;letter-spacing:.12em;border-radius:999px;padding:5px 12px;margin-top:18px}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.pill.ok{background:var(--accent-soft);color:var(--accent)}
+.pill.caution{background:var(--clay-soft);color:var(--clay)}
+.pill.bad{background:var(--loss-soft);color:var(--loss)}
+#netNow{margin:12px 0 0;color:var(--ink2)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{font-size:10.5px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);font-weight:600;text-align:right;padding:12px 14px;border-bottom:1px solid var(--line2);white-space:nowrap}
+td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+tr:last-child td{border-bottom:0}
+tr.neg td{background:var(--loss-soft);color:var(--loss)}
+.flag{font:700 10px var(--sans);text-transform:uppercase;letter-spacing:.1em;margin-left:8px}
+.ref th,.ref td{text-align:left;font-family:var(--sans);white-space:normal}
+.ref td:first-child{font-weight:600;color:var(--ink)}
+.formula{font-family:var(--mono);font-size:14px;background:var(--seg);border-radius:8px;padding:16px 18px;margin:0 0 14px;overflow-wrap:anywhere}
+.formula div{margin:4px 0}
+.prose{max-width:72ch}
+.upsell{background:var(--accent-soft);border:1px solid #C9DDD0;border-left:3px solid var(--accent);border-radius:10px;padding:24px 28px;display:flex;gap:28px;align-items:center;justify-content:space-between}
+.upsell h2{font-size:21px;margin-bottom:6px}
+.upsell p{margin:0;max-width:62ch}
+.upsell .btn{flex:0 0 auto}
+.more{font-size:15px}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{font:18px var(--serif);color:var(--ink);padding:16px 36px 16px 0;cursor:pointer;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font:22px var(--sans);color:var(--muted)}
+details[open] summary::after{content:"\2212"}
+details p{max-width:68ch;margin:0 0 16px}
+footer{border-top:1px solid var(--line2);background:var(--paper2);margin-top:48px;padding:24px var(--pad);font-size:13.5px;color:var(--muted)}
+footer div{max-width:1072px;margin:0 auto}
+footer p{margin:4px 0}
+@media (max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){.topbar{position:static}nav a:not(.ext){display:none}.upsell{flex-direction:column;align-items:flex-start}}
+@media (max-width:560px){main{padding:0 18px}.hero{padding-top:40px}.card{padding:18px}.upsell{padding:20px}.upsell .btn{width:100%}.stats{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){
+.tw{overflow-x:visible}
+.proj thead{display:none}
+.proj,.proj tbody,.proj tr,.proj td{display:block}
+.proj tr{padding:12px 16px;border-bottom:1px solid var(--line)}
+.proj tr:last-child{border-bottom:0}
+.proj td{border:0;padding:1px 0;white-space:normal;display:flex;justify-content:space-between;gap:16px;text-align:right}
+.proj td:first-child{font-family:var(--sans);font-weight:600;color:var(--ink);font-size:15px;text-align:left;margin-bottom:4px}
+.proj td::before{color:var(--muted);font-family:var(--sans);font-size:12.5px;text-align:left;white-space:nowrap}
+.proj td:nth-child(2)::before{content:"Revenue"}
+.proj td:nth-child(3)::before{content:"Expenses"}
+.proj td:nth-child(4)::before{content:"Net"}
+.proj td:nth-child(5)::before{content:"Ending cash"}
+.proj tr.neg{background:var(--loss-soft)}
+.proj tr.neg td{background:transparent;color:var(--ink2)}
+.proj tr.neg td:first-child,.proj tr.neg td:nth-child(4),.proj tr.neg td:nth-child(5){color:var(--loss)}
+}
+@media print{.topbar,nav,.upsell,.more,.nojs{display:none}body{background:#fff}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="../"><b>GRUTREE</b><span>Free Tools</span></a>
+<nav aria-label="Primary"><a href="../">All tools</a><a class="ext" href="https://grutree.gumroad.com" rel="noopener">Store ↗</a></nav>
+</header>
+<main>
+<div class="hero">
+<div class="eyebrow">Free · No sign-up · Nothing leaves your browser</div>
+<h1>How many months of cash do you have left?</h1>
+<p class="lede">Runway is the cash you have divided by the money you lose each month, adjusted for growth. This page counts it month by month and shows the month your bank balance hits zero. It is the free cut-down version of the $19 Startup Runway, Burn &amp; SaaS Metrics Studio.</p>
+<ul class="chips"><li>Runs offline once loaded</li><li>No account, no email</li><li>Month-by-month, not a single division</li></ul>
+</div>
+
+<section class="grid" aria-label="Runway calculator">
+<form class="card" id="form" onsubmit="return false" novalidate>
+<h2>Your numbers</h2>
+<div class="f"><label for="cash">Cash in bank ($)</label><div class="fld"><span>$</span><input id="cash" type="number" inputmode="decimal" min="0" step="100" value="24000"></div></div>
+<div class="f"><label for="revenue">Monthly revenue ($)</label><div class="fld"><span>$</span><input id="revenue" type="number" inputmode="decimal" min="0" step="100" value="3000"></div></div>
+<div class="f"><label for="expenses">Monthly expenses ($)</label><div class="fld"><span>$</span><input id="expenses" type="number" inputmode="decimal" min="0" step="100" value="4500"></div></div>
+<div class="f"><label for="growth">Monthly revenue growth (%)</label><div class="fld pct"><input id="growth" type="number" inputmode="decimal" min="-50" max="100" step="0.5" value="0"><span>%</span></div><p class="help">Applied to revenue from the second month on.</p></div>
+<button type="button" class="btn ghost" id="sample">Load sample</button>
+<p class="note">Nothing you type is stored or sent.</p>
+</form>
+
+<div class="card" aria-labelledby="rh">
+<h2 id="rh">Result</h2>
+<div class="results" aria-live="polite">
+<div class="big" id="runwayMonths">—</div>
+<div class="lbl">Months of runway</div>
+<div><span class="pill ok" id="verdict">—</span></div>
+<p id="netNow"></p>
+<div class="stats" style="margin-top:18px">
+<div class="stat"><b id="burn">—</b><span class="lbl">Net monthly burn</span></div>
+<div class="stat"><b id="zeroDate">—</b><span class="lbl">Zero-cash month</span></div>
+<div class="stat"><b id="revenueAtZero">—</b><span class="lbl">Revenue in that month</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="th">
+<h2 id="th" style="margin-bottom:14px">12-month cash projection</h2>
+<div class="tw"><table class="proj">
+<thead><tr><th scope="col">Month</th><th scope="col">Revenue</th><th scope="col">Expenses</th><th scope="col">Net</th><th scope="col">Ending cash</th></tr></thead>
+<tbody id="rows"></tbody>
+</table></div>
+</section>
+
+<section class="prose" aria-labelledby="hh">
+<h2 id="hh" style="margin-bottom:14px">How this is calculated</h2>
+<div class="formula">
+<div>Net burn = monthly expenses − monthly revenue</div>
+<div>Runway = the first month the ending balance goes below zero, with the fraction of that month interpolated</div>
+<div>Revenue in month m = current revenue × (1 + growth)^(m−1)</div>
+</div>
+<p>Month 1 of the projection is next month and uses today's revenue, so growth only starts to count in month 2. The zero-cash month is a real calendar month counted from today. Taxes, one-off purchases, seasonality, receivables timing and new hires are not modelled. The paid studio models hiring plans and Bear, Base and Bull scenarios.</p>
+</section>
+
+<section aria-labelledby="gh">
+<h2 id="gh" style="margin-bottom:14px">Rules of thumb</h2>
+<div class="tw"><table class="ref">
+<thead><tr><th scope="col">Runway</th><th scope="col">Rule of thumb</th></tr></thead>
+<tbody>
+<tr><td>Under 6 months</td><td>Time to act. Either raise money or cut costs, and start now, because both take longer than expected.</td></tr>
+<tr><td>6 to 12 months</td><td>Plan your next round or your next cost decision. You have time, but not a lot of it.</td></tr>
+<tr><td>12 to 18 months</td><td>A steady position. Keep hiring measured and check the numbers monthly.</td></tr>
+<tr><td>Over 18 months</td><td>You have room to invest in growth, as long as burn stays where you expect it.</td></tr>
+<tr><td>Cash-flow positive</td><td>Revenue covers expenses, so you no longer depend on funding for survival.</td></tr>
+</tbody>
+</table></div>
+<p class="note">These are general planning notes, not investment advice. They do not predict any outcome.</p>
+</section>
+
+<section class="upsell" aria-labelledby="uh">
+<div>
+<h2 id="uh">One line is not a plan.</h2>
+<p>The $19 Startup Runway, Burn &amp; SaaS Metrics Studio adds a hiring plan, Bear, Base and Bull scenarios, a 24-month chart, the 12 SaaS metrics that matter (MRR, ARR, LTV:CAC, payback, churn, NRR) and a one-page investor report. One HTML file you own. No account, no subscription.</p>
+</div>
+<a class="btn" href="https://grutree.gumroad.com/l/startup-runway-metrics-studio" rel="noopener">Get the $19 studio →</a>
+</section>
+
+<p class="more"><b>More free tools:</b> <a href="../">All tools</a> · <a href="../roas-check/">Free break-even ROAS &amp; ad margin calculator</a> · <a href="https://grutree.gumroad.com" rel="noopener">Store</a></p>
+
+<section aria-labelledby="fh">
+<h2 id="fh" style="margin-bottom:14px">Questions</h2>
+<details><summary>What counts as runway?</summary><p>Runway is the cash you have available divided by the rate at which you spend it, measured in months. This page uses net burn, which is expenses minus revenue.</p></details>
+<details><summary>Should revenue growth be included?</summary><p>Yes, if the growth is real and already happening. The calculator applies it month by month and tells you when it changes the answer, for example when revenue overtakes expenses and the cash never runs out.</p></details>
+<details><summary>Why is my runway different from my spreadsheet?</summary><p>Timing matters. This page compounds growth monthly and interpolates the month in which the balance crosses zero. Taxes and one-off costs are not included, so a spreadsheet that includes them will differ.</p></details>
+<details><summary>Does it work offline?</summary><p>Yes, once the page has loaded. Nothing you type is sent anywhere or stored.</p></details>
+</section>
+</main>
+<footer><div>
+<p>Built by Dongmin Cha · <a href="https://myeongdangjari.com" rel="noopener">myeongdangjari.com</a> · <a href="https://grutree.gumroad.com" rel="noopener">Store</a></p>
+<p>No cookies, no analytics, no requests after load.</p>
+<p>Last updated December 2026</p>
+</div></footer>
+
+<script>
+(function(){
+"use strict";
+var MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+var MF=["January","February","March","April","May","June","July","August","September","October","November","December"];
+var DEF={cash:24000,revenue:3000,expenses:4500,growth:0};
+var fmt=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
+function $(id){return document.getElementById(id);}
+function money(n){
+  if(!isFinite(n))return "—";
+  var s=fmt.format(Math.abs(n));
+  if(n<0&&Math.round(Math.abs(n)*100)>0)return "\u2212"+s;
+  return s;
+}
+function num(id,min,max){
+  var el=$(id);if(!el)return 0;
+  var v=parseFloat(String(el.value).replace(/,/g,''));
+  if(isNaN(v)||!isFinite(v))v=0;
+  if(v<min)v=min;
+  if(max!==undefined&&v>max)v=max;
+  return v;
+}
+function setText(id,t){var el=$(id);if(el)el.textContent=t;}
+function monthAt(base,m){ // m=1 is next month
+  var d=new Date(base.getFullYear(),base.getMonth()+m,1);
+  return d;
+}
+function calc(){
+  var cash=num('cash',0),rev=num('revenue',0),exp=num('expenses',0),g=num('growth',-50,100);
+  var r=g/100,now=new Date();
+  var bal=cash,cross=0,runway=null,revAtCross=null;
+  for(var m=1;m<=120;m++){
+    var rv=rev*Math.pow(1+r,m-1),net=rv-exp,end=bal+net;
+    if(end<=1e-9){cross=m;runway=(m-1)+(net<0?bal/(-net):0);revAtCross=rv;break;}
+    bal=end;
+  }
+  var burn=exp-rev,positive=rev>=exp;
+  var gtxt=g===0?"no growth":"growth of "+String(g)+"% a month";
+  var v=$('verdict'),cls="ok",label,sentence;
+  if(positive){
+    label="Cash-flow positive";
+    sentence="Revenue of "+money(rev)+" covers expenses of "+money(exp)+" in month one, so "+money(cash)+" in the bank is not being spent down.";
+    setText('runwayMonths',"No limit");setText('zeroDate',"—");setText('revenueAtZero',"—");
+  }else if(!cross){
+    label="Never runs out";
+    var turn=0,q;
+    for(q=1;q<=120;q++){if(rev*Math.pow(1+r,q-1)>=exp){turn=q;break;}}
+    var td2=turn?monthAt(now,turn):null;
+    var turnTxt=turn?("revenue covers expenses from "+MF[td2.getMonth()]+" "+td2.getFullYear()+" on, so "):("revenue grows until it covers expenses, so ");
+    sentence="At "+money(burn)+" out the door in month one and "+gtxt+", "+turnTxt+"the balance never reaches zero within 120 months.";
+    setText('runwayMonths',"No limit");setText('zeroDate',"—");setText('revenueAtZero',"—");
+  }else{
+    label=runway<6?"Under 6 months":runway<12?"6 to 12 months":"Comfortable";
+    cls=runway<6?"bad":runway<12?"caution":"ok";
+    var zd=monthAt(now,cross);
+    var zs=MF[zd.getMonth()]+" "+zd.getFullYear();
+    setText('runwayMonths',runway.toFixed(1)+" months");
+    setText('zeroDate',MN[zd.getMonth()]+" "+zd.getFullYear());
+    setText('revenueAtZero',money(revAtCross));
+    sentence="At "+money(burn)+" out the door each month and "+gtxt+", "+money(cash)+" lasts "+runway.toFixed(1)+" months — the balance reaches zero in "+zs+".";
+  }
+  setText('burn',money(Math.max(0,burn)));
+  if(v){v.className="pill "+cls;v.textContent=label;}
+  setText('netNow',sentence);
+  // table
+  var tb=$('rows');if(!tb)return;
+  tb.innerHTML="";
+  var b=cash;
+  for(var k=1;k<=12;k++){
+    var rr=rev*Math.pow(1+r,k-1),nn=rr-exp;b+=nn;
+    var d=monthAt(now,k),tr=document.createElement('tr');
+    var neg=b<-0.005;
+    if(neg)tr.className="neg";
+    var vals=[MN[d.getMonth()]+" "+d.getFullYear(),money(rr),money(exp),money(nn),money(b)];
+    for(var c=0;c<5;c++){
+      var td=document.createElement('td');
+      td.textContent=vals[c];
+      if(c===0&&neg){var f=document.createElement('span');f.className="flag";f.textContent="below zero";td.appendChild(f);}
+      tr.appendChild(td);
+    }
+    tb.appendChild(tr);
+  }
+}
+function load(){
+  for(var k in DEF){var e=$(k);if(e)e.value=DEF[k];}
+  calc();
+}
+["cash","revenue","expenses","growth"].forEach(function(id){
+  var e=$(id);if(!e)return;
+  e.addEventListener('input',calc);e.addEventListener('change',calc);
+});
+var s=$('sample');if(s)s.addEventListener('click',load);
+calc();
+})();
+</script>
+</body>
+</html>

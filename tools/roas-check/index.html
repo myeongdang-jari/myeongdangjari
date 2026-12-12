@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Break-Even ROAS &amp; Ad Margin Calculator — Grutree Tools</title>
+<meta name="description" content="Enter price, product cost, shipping and fees, and ad spend to get your break-even ROAS, net profit per order and maximum CPA. Free, no sign-up, runs in your browser.">
+<link rel="canonical" href="https://myeongdang-jari.github.io/myeongdangjari/tools/roas-check/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Break-Even ROAS &amp; Ad Margin Calculator — Grutree Tools">
+<meta property="og:description" content="Enter price, product cost, shipping and fees, and ad spend to get your break-even ROAS, net profit per order and maximum CPA. Free, no sign-up, runs in your browser.">
+<meta property="og:url" content="https://myeongdang-jari.github.io/myeongdangjari/tools/roas-check/">
+<meta property="og:site_name" content="Grutree Tools">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Break-Even ROAS &amp; Ad Margin Calculator — Grutree Tools">
+<meta name="twitter:description" content="Enter price, product cost, shipping and fees, and ad spend to get your break-even ROAS, net profit per order and maximum CPA. Free, no sign-up, runs in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F6B4F'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='white'%3EG%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Free Break-Even ROAS & Ad Margin Calculator","url":"https://myeongdang-jari.github.io/myeongdangjari/tools/roas-check/","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is break-even ROAS?","acceptedAnswer":{"@type":"Answer","text":"Break-even ROAS is the revenue earned per dollar of ad spend at which an order makes exactly zero profit. Above it you earn money on the order. Below it, the ads lose money."}},
+{"@type":"Question","name":"Is break-even ROAS the same as target ROAS?","acceptedAnswer":{"@type":"Answer","text":"No. Break-even ROAS is the floor, where profit is zero. Target ROAS is higher because it includes the margin you want to keep after ad costs."}},
+{"@type":"Question","name":"Does shipping count in ROAS?","acceptedAnswer":{"@type":"Answer","text":"Yes, in this calculator shipping and fees are a cost of the order, so they lower the contribution that ads must cover. Note that ad platforms sometimes exclude shipping from the revenue they report as ROAS, so check how your platform counts it."}},
+{"@type":"Question","name":"Do I need an account?","acceptedAnswer":{"@type":"Answer","text":"No. The maths runs in the page. Nothing is sent or stored."}}
+]}
+</script>
+<style>
+:root{
+  --paper:#F7F4ED; --paper2:#FBF9F4; --card:#FFFFFF; --ink:#141619; --ink2:#3A3E44;
+  --muted:#6E6A60; --line:#E2DBCB; --line2:#CFC7B4; --accent:#0F6B4F; --accent-soft:#E6F0E9;
+  --clay:#9A6B3F; --clay-soft:#F2E8DC; --loss:#A9342B; --loss-soft:#F6E4E1;
+  --seg:#EFEADD;
+  --sans:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Liberation Sans", Helvetica, Arial, sans-serif;
+  --serif:"Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Liberation Serif", "Times New Roman", serif;
+  --mono:ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  --pad:24px;
+  --shadow:0 1px 0 rgba(20,22,25,.04), 0 10px 30px -24px rgba(20,22,25,.35);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);background-image:linear-gradient(to bottom,var(--paper2),var(--paper) 480px);background-repeat:no-repeat;color:var(--ink2);font:16px/1.6 var(--sans);overflow-wrap:break-word}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--ink);letter-spacing:-.01em;line-height:1.15;margin:0}
+a{color:var(--accent)}
+.eyebrow,label.lbl,.lbl{font-size:10.5px;text-transform:uppercase;letter-spacing:.14em;font-weight:600;color:var(--muted)}
+.eyebrow{color:var(--accent)}
+.top{position:sticky;top:0;z-index:10;min-height:60px;border-bottom:1px solid var(--line);background:rgba(247,244,237,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 max(var(--pad),calc((100% - 1120px)/2))}
+.brand{font-family:var(--serif);letter-spacing:.12em;color:var(--ink);font-size:18px;white-space:nowrap;text-decoration:none}
+.brand small{font-family:var(--sans);font-size:10.5px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin-left:10px;font-weight:600}
+.top nav{display:flex;gap:20px;align-items:center;font-size:14px}
+.top nav a{text-decoration:none;color:var(--ink2)}
+.top nav a.ext{color:var(--accent);font-weight:600}
+main{max-width:1120px;margin:0 auto;padding:var(--pad)}
+.hero{padding-top:64px}
+.hero h1{font-size:clamp(34px,6vw,56px);margin:14px 0 18px;max-width:18ch}
+.lede{max-width:62ch;font-size:18px;margin:0 0 20px}
+.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:var(--seg);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--ink2)}
+section{margin-top:56px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px;box-shadow:var(--shadow);min-width:0}
+.field{margin-top:18px}
+.field:first-of-type{margin-top:14px}
+.field label{display:block;font-weight:600;color:var(--ink);font-size:15px;margin-bottom:6px}
+.inp{position:relative}
+.inp span{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-family:var(--mono);color:var(--muted);pointer-events:none}
+.inp input{width:100%;height:42px;background:#fff;border:1px solid var(--line2);border-radius:6px;padding:0 12px 0 28px;font:16px var(--mono);color:var(--ink)}
+input:focus,button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.help{font-size:13px;color:var(--muted);margin:6px 0 0}
+.actions{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 20px;border-radius:6px;background:var(--accent);color:#fff;font:600 15px var(--sans);text-decoration:none;border:1px solid var(--accent);cursor:pointer}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--line2)}
+.note{font-size:13px;color:var(--muted)}
+.results{background:var(--paper2);border:1px solid var(--line);border-radius:8px;padding:22px}
+.big{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:clamp(34px,5vw,46px);font-weight:600;letter-spacing:-.02em;color:var(--ink);line-height:1.1}
+.biglbl{margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 0;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.stat b{display:block;font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:20px;font-weight:600;color:var(--ink)}
+.stat .lbl{display:block;margin-top:2px}
+.pill{display:inline-block;margin-top:18px;text-transform:uppercase;font-size:11px;font-weight:700;letter-spacing:.12em;border-radius:999px;padding:5px 12px}
+.pill::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;margin-right:8px;vertical-align:1px}
+.pill.ok{background:var(--accent-soft);color:var(--accent)}
+.pill.warn{background:var(--clay-soft);color:var(--clay)}
+.pill.bad{background:var(--loss-soft);color:var(--loss)}
+.sentence{margin:14px 0 0}
+.small{font-size:14px;color:var(--muted);margin:8px 0 0;font-family:var(--mono);font-variant-numeric:tabular-nums}
+h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:14px}
+.formulas{display:grid;gap:12px;grid-template-columns:minmax(0,1fr);margin:16px 0}
+.formula{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 18px}
+.formula code{display:block;font-family:var(--mono);color:var(--ink);font-size:14.5px;margin-bottom:4px}
+.formula p{margin:0}
+.example{font-family:var(--mono);font-size:14px;background:var(--seg);border-radius:8px;padding:14px 18px;font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:10.5px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);font-weight:600;padding:12px 16px;border-bottom:1px solid var(--line)}
+td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+tr.lossrow td{background:var(--loss-soft)}
+td:first-child{font-family:var(--mono);font-variant-numeric:tabular-nums;color:var(--ink)}
+.upsell{background:var(--accent-soft);border:1px solid #C9DDD0;border-left:3px solid var(--accent);border-radius:10px;padding:24px 28px;display:flex;gap:28px;align-items:center;justify-content:space-between}
+.upsell h2{font-size:21px;margin-bottom:8px}
+.upsell p{margin:0;max-width:62ch}
+.upsell .btn{flex:none}
+.more a{margin-right:6px}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{font-family:var(--serif);font-size:18px;color:var(--ink);padding:16px 36px 16px 0;cursor:pointer;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-family:var(--sans);font-size:22px;color:var(--muted)}
+details[open] summary::after{content:"\2212"}
+details p{max-width:68ch;margin:0 0 16px}
+footer{margin-top:72px;border-top:1px solid var(--line2);background:var(--paper2);color:var(--muted);font-size:13.5px;padding:24px var(--pad)}
+footer div{max-width:1120px;margin:0 auto}
+footer p{margin:0 0 4px}
+@media (max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){.top{position:static}.top nav a:not(.ext){display:none}.hero{padding-top:40px}.upsell{flex-direction:column;align-items:flex-start}}
+@media (max-width:560px){main{padding:18px}.card{padding:20px}.upsell{padding:20px}.upsell .btn{width:100%}.stats{grid-template-columns:minmax(0,1fr)}.top{padding:0 18px}.brand small{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:600px){
+  .read thead{display:none}
+  .read,.read tbody,.read tr,.read td{display:block}
+  .read tr{padding:12px 16px;border-top:1px solid var(--line)}
+  .read tr:first-child{border-top:0}
+  .read td{border:0;padding:2px 0;white-space:normal}
+  .read td:first-child{font-family:var(--sans);font-weight:600;color:var(--ink);font-size:15px;margin-bottom:2px}
+  .read td::before{display:block;font:600 10px var(--sans);text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin:8px 0 1px}
+  .read td:first-child::before{display:none}
+  .read td:nth-child(2)::before{content:"What it means"}
+  .read td:nth-child(3)::before{content:"What to do"}
+  .read tr.lossrow{background:var(--loss-soft)}
+  .read tr.lossrow td{background:transparent}
+}
+@media print{.top,.upsell,.actions,.chips{display:none}body{background:#fff}.card,.results{box-shadow:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../">GRUTREE<small>Free Tools</small></a>
+  <nav aria-label="Primary">
+    <a href="../">All tools</a>
+    <a class="ext" href="https://grutree.gumroad.com" rel="noopener">Store ↗</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">Free · No sign-up · Nothing leaves your browser</div>
+    <h1>Break-even ROAS, from four numbers.</h1>
+    <p class="lede">Break-even ROAS is the return an ad has to earn before the order makes any money. Most calculators ask for ten fields. This one asks for four. It is the free cut-down version of the $19 E-commerce Profit, Margin &amp; ROAS Studio.</p>
+    <ul class="chips">
+      <li>Runs offline once loaded</li>
+      <li>No account, no email</li>
+      <li>Same maths as the paid studio</li>
+    </ul>
+  </section>
+
+  <section class="grid" aria-label="Calculator" style="margin-top:40px">
+    <form class="card" id="form" onsubmit="return false" aria-label="Order inputs">
+      <div class="eyebrow">Your order</div>
+      <div class="field">
+        <label for="price">Product price ($)</label>
+        <div class="inp"><span>$</span><input id="price" type="number" min="0" step="0.01" inputmode="decimal" value="100"></div>
+      </div>
+      <div class="field">
+        <label for="cogs">COGS / product cost ($)</label>
+        <div class="inp"><span>$</span><input id="cogs" type="number" min="0" step="0.01" inputmode="decimal" value="30"></div>
+        <p class="help">What the item costs you landed, per order.</p>
+      </div>
+      <div class="field">
+        <label for="shipFees">Shipping &amp; fees ($)</label>
+        <div class="inp"><span>$</span><input id="shipFees" type="number" min="0" step="0.01" inputmode="decimal" value="12"></div>
+        <p class="help">Postage you pay, packaging, payment and platform fees, per order.</p>
+      </div>
+      <div class="field">
+        <label for="adSpend">Ad spend per order ($)</label>
+        <div class="inp"><span>$</span><input id="adSpend" type="number" min="0" step="0.01" inputmode="decimal" value="20"></div>
+        <p class="help">Cost per acquisition. Use your blended CPA if you do not know it per order.</p>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn ghost" id="sample">Load sample</button>
+        <span class="note">Nothing is stored or sent.</span>
+      </div>
+    </form>
+
+    <div class="card" aria-label="Results">
+      <div class="eyebrow">Results</div>
+      <div class="results" aria-live="polite" style="margin-top:14px">
+        <div class="big" id="beRoas">—</div>
+        <div class="lbl biglbl">Break-even ROAS</div>
+        <div class="stats">
+          <div class="stat"><b id="netProfit">—</b><span class="lbl">Net profit per order</span></div>
+          <div class="stat"><b id="maxCpa">—</b><span class="lbl">Max CPA</span></div>
+          <div class="stat"><b id="margin">—</b><span class="lbl">Net margin</span></div>
+        </div>
+        <span class="pill ok" id="verdict">Profitable</span>
+        <p class="sentence" id="sentence"></p>
+        <p class="small" id="currentRoas"></p>
+        <p class="small" id="contribution"></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How this is calculated</h2>
+    <div class="formulas">
+      <div class="formula"><code>Contribution before ads = price − COGS − shipping &amp; fees</code><p>What is left of the sale once the product and the order costs are paid.</p></div>
+      <div class="formula"><code>Break-even ROAS = price ÷ contribution before ads</code><p>The revenue each ad dollar must bring back for the order to make zero profit.</p></div>
+      <div class="formula"><code>Max CPA = contribution before ads</code><p>The most an order can pay for itself in ads before it stops making money.</p></div>
+    </div>
+    <p class="example">Example: price $100, cost $30, shipping and fees $12, ad spend $20 → contribution $58, break-even ROAS 1.72×, net profit $38, max CPA $58.</p>
+    <p>If contribution before ads is zero or negative, no ad spend can make the order profitable. The calculator then shows "Not reachable" instead of a number.</p>
+  </section>
+
+  <section>
+    <h2>Reading the result</h2>
+    <div class="tw">
+      <table class="read">
+        <thead><tr><th>What you see</th><th>What it means</th><th>What to do</th></tr></thead>
+        <tbody>
+          <tr><td>Break-even ROAS below your current ROAS</td><td>Each order earns more than its ads cost.</td><td>You have room to scale. Raise budget slowly and watch whether ROAS holds.</td></tr>
+          <tr class="lossrow"><td>Current ROAS under break-even</td><td>Ads cost more than the order contributes. Every sale loses money.</td><td>Cut spend, fix targeting, or lift price or order value until the gap closes.</td></tr>
+          <tr><td>Ad spend at or above max CPA</td><td>The order has used up all of its contribution.</td><td>Cut spend, or raise price or average order value.</td></tr>
+          <tr class="lossrow"><td>"Not reachable"</td><td>Product and order costs already eat the whole price.</td><td>Fix price, cost or fees first. Ads cannot help.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="upsell">
+      <div>
+        <h2>Want the whole SKU picture?</h2>
+        <p>The $19 E-commerce Profit, Margin &amp; ROAS Studio adds Shopify, Etsy, Amazon FBA and TikTok Shop fee presets, target-margin reverse pricing, a break-even ROAS and max CPA per product, a side-by-side SKU comparison table, CSV export and a one-page print report. One HTML file you own. No account, no subscription.</p>
+      </div>
+      <a class="btn" href="https://grutree.gumroad.com/l/ecom-profit-roas-studio" rel="noopener">Get the $19 studio →</a>
+    </div>
+  </section>
+
+  <section class="more">
+    <div class="eyebrow">More free tools</div>
+    <p><a href="../">All free tools</a> · <a href="../runway-check/">Free startup runway &amp; burn rate calculator</a> · <a href="https://grutree.gumroad.com" rel="noopener">Store ↗</a></p>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <details><summary>What is break-even ROAS?</summary><p>Break-even ROAS is the revenue earned per dollar of ad spend at which an order makes exactly zero profit. Above it you earn money on the order. Below it, the ads lose money.</p></details>
+    <details><summary>Is break-even ROAS the same as target ROAS?</summary><p>No. Break-even ROAS is the floor, where profit is zero. Target ROAS is higher because it includes the margin you want to keep after ad costs.</p></details>
+    <details><summary>Does shipping count in ROAS?</summary><p>Yes, in this calculator shipping and fees are a cost of the order, so they lower the contribution that ads must cover. Note that ad platforms sometimes exclude shipping from the revenue they report as ROAS, so check how your platform counts it.</p></details>
+    <details><summary>Do I need an account?</summary><p>No. The maths runs in the page. Nothing is sent or stored.</p></details>
+  </section>
+</main>
+<footer>
+  <div>
+    <p>Built by Dongmin Cha · <a href="https://myeongdangjari.com" rel="noopener">myeongdangjari.com</a> · <a href="https://grutree.gumroad.com" rel="noopener">Store</a></p>
+    <p>No cookies, no analytics, no requests after load.</p>
+    <p>Last updated December 2026</p>
+  </div>
+</footer>
+<script>
+(function(){
+  "use strict";
+  var money=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
+  var DEF={price:100,cogs:30,shipFees:12,adSpend:20};
+  function $(id){return document.getElementById(id);}
+  function num(id){
+    var el=$(id); if(!el) return 0;
+    var v=parseFloat(String(el.value).replace(/,/g,''));
+    if(!isFinite(v)||v<0) return 0;
+    return v;
+  }
+  function usd(n){
+    if(!isFinite(n)) return '—';
+    var s=money.format(Math.abs(n));
+    return (n<0 && Math.round(Math.abs(n)*100)>0)?'\u2212'+s:s;
+  }
+  function set(id,t){var el=$(id); if(el) el.textContent=t;}
+  function setPill(cls,t){
+    var p=$('verdict'); if(!p) return;
+    p.className='pill '+cls; p.textContent=t;
+  }
+  function calc(){
+    if(!$('price')) return;
+    var price=num('price'),cogs=num('cogs'),ship=num('shipFees'),ads=num('adSpend');
+    var contrib=price-cogs-ship;
+    var net=contrib-ads;
+    var reachable=contrib>0 && price>0;
+    set('netProfit',usd(net));
+    set('contribution','Contribution before ads: '+usd(contrib)+' per order.');
+    set('margin',price>0?(net/price*100).toFixed(1).replace('-','−')+'%':'—');
+    if(ads>0&&price>0){
+      set('currentRoas','Your ROAS at '+usd(ads)+' ad spend per order: '+(price/ads).toFixed(2)+'×.');
+    } else if(ads>0){
+      set('currentRoas','Add a sale price to work out your ROAS.');
+    } else {
+      set('currentRoas','Add ad spend to compare');
+    }
+    if(!reachable){
+      set('beRoas','Not reachable');
+      set('maxCpa','—');
+      setPill('bad','Losing money');
+      set('sentence','After product, shipping and fees, '+(price>0?'this order leaves '+usd(contrib)+' of '+usd(price):'there is no sale price to work with')+'. No ad spend can make it profitable, so there is no break-even ROAS. Fix price, cost or fees first.');
+      return;
+    }
+    set('beRoas',(price/contrib).toFixed(2)+'×');
+    set('maxCpa',usd(contrib));
+    var cents=Math.round(net*100);
+    if(cents>0) setPill('ok','Profitable');
+    else if(cents===0) setPill('warn','Breaking even');
+    else setPill('bad','Losing money');
+    set('sentence','Before ads you keep '+usd(contrib)+' of every '+usd(price)+' order after product, shipping and fees, and ads can cost up to '+usd(contrib)+' before the order stops making money. At '+usd(ads)+' of ads, net profit is '+usd(net)+' per order.');
+  }
+  ['price','cogs','shipFees','adSpend'].forEach(function(id){
+    var el=$(id); if(!el) return;
+    el.addEventListener('input',calc);
+    el.addEventListener('change',calc);
+  });
+  var s=$('sample');
+  if(s) s.addEventListener('click',function(){
+    Object.keys(DEF).forEach(function(k){var el=$(k); if(el) el.value=DEF[k];});
+    calc();
+  });
+  calc();
+})();
+</script>
+</body>
+</html>
