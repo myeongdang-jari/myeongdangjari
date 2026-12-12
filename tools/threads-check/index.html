@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Threads Engagement Rate &amp; Post Grader — Grutree Tools</title>
+<meta name="description" content="Paste one Threads post with its views, likes, replies and reposts to get the engagement rate, reply-to-like ratio, a link penalty check, a readability grade and five fixes to try next. Free, no sign-up, runs in your browser.">
+<link rel="canonical" href="https://myeongdang-jari.github.io/myeongdangjari/tools/threads-check/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Threads Engagement Rate &amp; Post Grader — Grutree Tools">
+<meta property="og:description" content="Paste one Threads post with its views, likes, replies and reposts to get the engagement rate, reply-to-like ratio, a link penalty check, a readability grade and five fixes to try next. Free, no sign-up, runs in your browser.">
+<meta property="og:url" content="https://myeongdang-jari.github.io/myeongdangjari/tools/threads-check/">
+<meta property="og:site_name" content="Grutree Tools">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Threads Engagement Rate &amp; Post Grader — Grutree Tools">
+<meta name="twitter:description" content="Paste one Threads post with its views, likes, replies and reposts to get the engagement rate, reply-to-like ratio, a link penalty check, a readability grade and five fixes to try next. Free, no sign-up, runs in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230F6B4F'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='white'%3EG%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Free Threads Engagement Rate & Post Grader","url":"https://myeongdang-jari.github.io/myeongdangjari/tools/threads-check/","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is a good engagement rate on Threads?","acceptedAnswer":{"@type":"Answer","text":"Engagement rate here is (likes + replies + reposts) ÷ views. Below 1% is quiet, 1-3% is normal for a small account, above 3% is strong; a big account usually scores lower on the same post because views grow faster than taps."}},
+{"@type":"Question","name":"Does putting a link in a Threads post hurt reach?","acceptedAnswer":{"@type":"Answer","text":"Many creators report that posts carrying an off-platform link get fewer views than the same post without one. The check here flags it rather than proving it, because Threads does not publish a link penalty. The usual workaround is to post without the link and put it in the first reply or in your profile."}},
+{"@type":"Question","name":"How is the readability grade calculated?","acceptedAnswer":{"@type":"Answer","text":"It uses the Flesch Reading Ease and Flesch-Kincaid grade level formulas on the words in the post, the same ones word processors use. Posts under 20 words are marked low confidence because the formula is unreliable on short text."}},
+{"@type":"Question","name":"Is my post or my numbers uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The page makes no requests after it loads. All the maths runs in your browser and nothing is stored."}},
+{"@type":"Question","name":"What does the paid studio add?","acceptedAnswer":{"@type":"Answer","text":"The $19 Threads Analytics Studio grades 50 or more posts at once, charts views by post format, length, weekday and hour, ranks your best and worst posts, exports CSV and prints a PDF report. This page grades one post and sells nothing else."}}
+]}
+</script>
+<style>
+:root{
+  --paper:#F7F4ED; --paper2:#FBF9F4; --card:#FFFFFF; --ink:#141619; --ink2:#3A3E44;
+  --muted:#6E6A60; --line:#E2DBCB; --line2:#CFC7B4; --accent:#0F6B4F; --accent-soft:#E6F0E9;
+  --clay:#9A6B3F; --clay-soft:#F2E8DC; --loss:#A9342B; --loss-soft:#F6E4E1;
+  --seg:#EFEADD;
+  --sans:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Liberation Sans", Helvetica, Arial, sans-serif;
+  --serif:"Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Liberation Serif", "Times New Roman", serif;
+  --mono:ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  --pad:24px;
+  --shadow:0 1px 0 rgba(20,22,25,.04), 0 10px 30px -24px rgba(20,22,25,.35);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);background-image:linear-gradient(to bottom,var(--paper2),var(--paper) 480px);background-repeat:no-repeat;color:var(--ink2);font:16px/1.6 var(--sans);overflow-wrap:break-word}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--ink);letter-spacing:-.01em;line-height:1.15;margin:0}
+a{color:var(--accent)}
+.eyebrow,label.lbl,.lbl{font-size:10.5px;text-transform:uppercase;letter-spacing:.14em;font-weight:600;color:var(--muted)}
+.eyebrow{color:var(--accent)}
+.top{position:sticky;top:0;z-index:10;min-height:60px;border-bottom:1px solid var(--line);background:rgba(247,244,237,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 max(var(--pad),calc((100% - 1120px)/2))}
+.brand{font-family:var(--serif);letter-spacing:.12em;color:var(--ink);font-size:18px;white-space:nowrap;text-decoration:none}
+.brand small{font-family:var(--sans);font-size:10.5px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin-left:10px;font-weight:600}
+.top nav{display:flex;gap:20px;align-items:center;font-size:14px}
+.top nav a{text-decoration:none;color:var(--ink2)}
+.top nav a.ext{color:var(--accent);font-weight:600}
+main{max-width:1120px;margin:0 auto;padding:var(--pad)}
+.hero{padding-top:64px}
+.hero h1{font-size:clamp(34px,6vw,56px);margin:14px 0 18px;max-width:18ch}
+.lede{max-width:62ch;font-size:18px;margin:0 0 20px}
+.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:var(--seg);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--ink2)}
+section{margin-top:56px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:32px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px;box-shadow:var(--shadow);min-width:0}
+.field{margin-top:18px}
+.field:first-of-type{margin-top:14px}
+.field label{display:block;font-weight:600;color:var(--ink);font-size:15px;margin-bottom:6px}
+.inp{position:relative}
+.inp span{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-family:var(--mono);color:var(--muted);pointer-events:none}
+.inp input{width:100%;height:42px;background:#fff;border:1px solid var(--line2);border-radius:6px;padding:0 12px 0 28px;font:16px var(--mono);color:var(--ink)}
+input:focus,button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.help{font-size:13px;color:var(--muted);margin:6px 0 0}
+.actions{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 20px;border-radius:6px;background:var(--accent);color:#fff;font:600 15px var(--sans);text-decoration:none;border:1px solid var(--accent);cursor:pointer}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--line2)}
+.note{font-size:13px;color:var(--muted)}
+.results{background:var(--paper2);border:1px solid var(--line);border-radius:8px;padding:22px}
+.big{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:clamp(34px,5vw,46px);font-weight:600;letter-spacing:-.02em;color:var(--ink);line-height:1.1}
+.biglbl{margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 0;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.stat b{display:block;font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:20px;font-weight:600;color:var(--ink)}
+.stat .lbl{display:block;margin-top:2px}
+.pill{display:inline-block;margin-top:18px;text-transform:uppercase;font-size:11px;font-weight:700;letter-spacing:.12em;border-radius:999px;padding:5px 12px}
+.pill::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;margin-right:8px;vertical-align:1px}
+.pill.ok{background:var(--accent-soft);color:var(--accent)}
+.pill.warn{background:var(--clay-soft);color:var(--clay)}
+.pill.bad{background:var(--loss-soft);color:var(--loss)}
+.sentence{margin:14px 0 0}
+.small{font-size:14px;color:var(--muted);margin:8px 0 0;font-family:var(--mono);font-variant-numeric:tabular-nums}
+h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:14px}
+.formulas{display:grid;gap:12px;grid-template-columns:minmax(0,1fr);margin:16px 0}
+.formula{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 18px}
+.formula code{display:block;font-family:var(--mono);color:var(--ink);font-size:14.5px;margin-bottom:4px}
+.formula p{margin:0}
+.example{font-family:var(--mono);font-size:14px;background:var(--seg);border-radius:8px;padding:14px 18px;font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:10.5px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);font-weight:600;padding:12px 16px;border-bottom:1px solid var(--line)}
+td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+tr.lossrow td{background:var(--loss-soft)}
+td:first-child{font-family:var(--mono);font-variant-numeric:tabular-nums;color:var(--ink)}
+.upsell{background:var(--accent-soft);border:1px solid #C9DDD0;border-left:3px solid var(--accent);border-radius:10px;padding:24px 28px;display:flex;gap:28px;align-items:center;justify-content:space-between}
+.upsell h2{font-size:21px;margin-bottom:8px}
+.upsell p{margin:0;max-width:62ch}
+.upsell .btn{flex:none}
+.more a{margin-right:6px}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{font-family:var(--serif);font-size:18px;color:var(--ink);padding:16px 36px 16px 0;cursor:pointer;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-family:var(--sans);font-size:22px;color:var(--muted)}
+details[open] summary::after{content:"\2212"}
+details p{max-width:68ch;margin:0 0 16px}
+footer{margin-top:72px;border-top:1px solid var(--line2);background:var(--paper2);color:var(--muted);font-size:13.5px;padding:24px var(--pad)}
+footer div{max-width:1120px;margin:0 auto}
+footer p{margin:0 0 4px}
+@media (max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){.top{position:static}.top nav a:not(.ext){display:none}.hero{padding-top:40px}.upsell{flex-direction:column;align-items:flex-start}}
+@media (max-width:560px){main{padding:18px}.card{padding:20px}.upsell{padding:20px}.upsell .btn{width:100%}.stats{grid-template-columns:minmax(0,1fr)}.top{padding:0 18px}.brand small{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:600px){
+  .read thead{display:none}
+  .read,.read tbody,.read tr,.read td{display:block}
+  .read tr{padding:12px 16px;border-top:1px solid var(--line)}
+  .read tr:first-child{border-top:0}
+  .read td{border:0;padding:2px 0;white-space:normal}
+  .read td:first-child{font-family:var(--sans);font-weight:600;color:var(--ink);font-size:15px;margin-bottom:2px}
+  .read td::before{display:block;font:600 10px var(--sans);text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin:8px 0 1px}
+  .read td:first-child::before{display:none}
+  .read td:nth-child(2)::before{content:"What it means"}
+  .read td:nth-child(3)::before{content:"What to do"}
+  .read tr.lossrow{background:var(--loss-soft)}
+  .read tr.lossrow td{background:transparent}
+}
+@media print{.top,.upsell,.actions,.chips{display:none}body{background:#fff}.card,.results{box-shadow:none}}
+
+/* additions */
+textarea{display:block;width:100%;min-height:180px;background:#fff;border:1px solid var(--line2);border-radius:6px;padding:10px 12px;font:15px/1.5 var(--sans);color:var(--ink);resize:vertical}
+textarea:focus{outline:2px solid var(--accent);outline-offset:2px}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.nums .field{min-width:0}
+.nums input{display:block;width:100%;height:42px;background:#fff;border:1px solid var(--line2);border-radius:6px;padding:0 12px;font:16px var(--mono);font-variant-numeric:tabular-nums;color:var(--ink)}
+.text-stats{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:13px;color:var(--muted);margin:8px 0 0}
+.stats.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.stats.two .stat b{font-size:18px}
+#grade{font-size:clamp(44px,8vw,64px)}
+#linkWarn{color:var(--loss);font-family:var(--sans);font-size:14px;margin:14px 0 0}
+#linkWarn::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;margin-right:8px;vertical-align:1px}
+#tips{margin:12px 0 0;padding-left:22px}
+#tips li{margin:0 0 10px;padding-left:4px}
+#tips strong{color:var(--ink)}
+.card h3{font-size:20px;margin-top:26px}
+.upsell .small2{font-size:13px;color:var(--ink2);margin:10px 0 0}
+.upsell .col{min-width:0}
+@media (max-width:560px){.nums{grid-template-columns:1fr}.stats.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../">GRUTREE<small>Free Tools</small></a>
+  <nav aria-label="Primary"><a href="../">All tools</a><a class="ext" href="https://grutree.gumroad.com" rel="noopener">Store ↗</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow">Free · No sign-up · Nothing leaves your browser</div>
+  <h1>Is this post working? Grade it in one screen.</h1>
+  <p class="lede">Paste the text of one Threads post and the four numbers Threads shows under it. You get the engagement rate, the reply-to-like ratio, a link check, a readability grade and five specific fixes. It is the free single-post cut of the $19 Threads Analytics Studio.</p>
+  <ul class="chips">
+    <li>Runs offline once loaded</li>
+    <li>No account, no email</li>
+    <li>One post at a time — the $19 studio does 50+</li>
+  </ul>
+</section>
+
+<section class="grid" aria-label="Grader" style="margin-top:40px">
+  <form class="card" id="form" onsubmit="return false" aria-label="Post inputs">
+    <div class="eyebrow">The post</div>
+    <div class="field">
+      <label for="postText">Post text</label>
+      <textarea id="postText" rows="8" spellcheck="false">Three months of posting here taught me one thing: the first line does more work than the rest of the post combined.
+
+Now I write the ending first. If the ending is a question a stranger can answer in one line, the post gets replies. If it is not, I rewrite it until it is.
+
+The full breakdown, with the formats that worked and the ones that did not: https://example.com/threads-breakdown</textarea>
+      <p class="text-stats" id="textStats" aria-live="off"></p>
+    </div>
+    <div class="nums">
+      <div class="field">
+        <label for="views">Views</label>
+        <input id="views" type="number" min="0" step="1" value="6120" inputmode="numeric">
+        <p class="help">The view count Threads shows under the post.</p>
+      </div>
+      <div class="field">
+        <label for="likes">Likes</label>
+        <input id="likes" type="number" min="0" step="1" value="96" inputmode="numeric">
+      </div>
+      <div class="field">
+        <label for="replies">Replies</label>
+        <input id="replies" type="number" min="0" step="1" value="7" inputmode="numeric">
+      </div>
+      <div class="field">
+        <label for="reposts">Reposts</label>
+        <input id="reposts" type="number" min="0" step="1" value="5" inputmode="numeric">
+        <p class="help">Reposts and quotes, combined.</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn ghost" id="sample">Load sample</button>
+      <span class="note">Nothing is stored or sent.</span>
+    </div>
+  </form>
+
+  <div class="card" aria-label="Results">
+    <div class="eyebrow">Grade</div>
+    <div class="results" aria-live="polite" style="margin-top:14px">
+      <div class="big" id="grade">—</div>
+      <div class="lbl biglbl">Post grade</div>
+      <div class="stats two">
+        <div class="stat"><b id="er">—</b><span class="lbl">Engagement rate</span></div>
+        <div class="stat"><b id="rl">—</b><span class="lbl">Reply-to-like ratio</span></div>
+        <div class="stat"><b id="read">—</b><span class="lbl">Readability</span></div>
+        <div class="stat"><b id="linkChk">—</b><span class="lbl">Link check</span></div>
+      </div>
+      <p class="small" id="linkWarn" hidden></p>
+      <span class="pill ok" id="verdict">Strong post</span>
+      <p class="sentence" id="sentence"></p>
+      <p class="small" id="gradeWhy"></p>
+      <p class="small" id="reachNote"></p>
+    </div>
+    <h3>Five things to try next</h3>
+    <ol id="tips"></ol>
+  </div>
+</section>
+
+<section>
+  <h2>How each number is worked out</h2>
+  <div class="formulas">
+    <div class="formula"><code>Engagement rate = (likes + replies + reposts) ÷ views × 100</code><p>Taps per view. Replies and reposts count as engagement, reposts are the strongest signal.</p></div>
+    <div class="formula"><code>Reply-to-like ratio = replies ÷ likes × 100</code><p>How many replies the post earned per 100 likes. Conversation, rather than agreement.</p></div>
+    <div class="formula"><code>Link check = does the text contain a URL?</code><p>A URL anywhere in the post (http, https, www, or a domain like example.com, threads.net/@name) is flagged.</p></div>
+    <div class="formula"><code>Readability = Flesch Reading Ease and Flesch-Kincaid grade</code><p>Word and sentence length. Aim for grade 5-8: short, spoken sentences.</p></div>
+  </div>
+  <p class="example" id="example">Sample: 6,120 views, 96 likes, 7 replies, 5 reposts, 70 words over 5 sentences → engagement rate 1.8%, reply-to-like 7.3%, link found, readability grade 6 (Flesch ease 80), post grade C. The link alone costs 12 of the 100 points in the grade.</p>
+</section>
+
+<section>
+  <h2>Reading the result</h2>
+  <div class="tw">
+    <table class="read">
+      <thead><tr><th>What you see</th><th>What it means</th><th>What to do</th></tr></thead>
+      <tbody>
+        <tr><td>Engagement rate under 1%</td><td>Views arrived but almost nobody tapped.</td><td>The hook or the first line is the problem, not the topic. Rewrite the opening line and post again.</td></tr>
+        <tr><td>Engagement rate 1-3%</td><td>Normal for a small account.</td><td>Keep the format, work on the ending: a specific question lifts replies.</td></tr>
+        <tr><td>Engagement rate over 3%</td><td>Strong. The post earned taps per view.</td><td>Repeat the structure, not the topic. Note the length and the opening line.</td></tr>
+        <tr><td>Reply-to-like under 5%</td><td>People agreed quietly, or read and left.</td><td>Ask one concrete question in the last line. Reply to the first five comments within the hour.</td></tr>
+        <tr><td>Reply-to-like over 30%</td><td>The post is provoking replies, sometimes argument.</td><td>Check the replies before you amplify it. Controversy travels faster than the point.</td></tr>
+        <tr><td>Link found</td><td>A URL in the post may cost views.</td><td>Post the text alone, put the link in your first reply, or keep it in your profile.</td></tr>
+        <tr><td>Readability above grade 9</td><td>Sentences are long for a scroll feed.</td><td>Cut each sentence at the first full stop you can. Break the text into 3-5 short lines.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="upsell">
+  <div class="col">
+    <h2>One post is a guess. Fifty is a pattern.</h2>
+    <p>The $19 Threads Analytics Studio grades 50 or more posts at once and charts what your best posts share: views by format, by length, by weekday and by hour, a heat map of weekday and time, your best and worst posts ranked, CSV export and a one-page PDF report. One HTML file you own. No account, no subscription.</p>
+    <p class="small2">Analyze 50+ posts at once with trend charts &amp; PDF reports.</p>
+  </div>
+  <a class="btn" href="https://grutree.gumroad.com/l/threads-analytics-studio" rel="noopener">Get Threads Analytics Studio ($19) →</a>
+</section>
+
+<section class="more">
+  <div class="eyebrow">More free tools</div>
+  <p><a href="../">All free tools</a> · <a href="../roas-check/">Free break-even ROAS calculator</a> · <a href="../runway-check/">Free startup runway calculator</a> · <a href="https://grutree.gumroad.com" rel="noopener">Store ↗</a></p>
+</section>
+
+<section>
+  <h2>Questions</h2>
+  <details><summary>What is a good engagement rate on Threads?</summary><p>Engagement rate here is (likes + replies + reposts) ÷ views. Below 1% is quiet, 1-3% is normal for a small account, above 3% is strong; a big account usually scores lower on the same post because views grow faster than taps.</p></details>
+  <details><summary>Does putting a link in a Threads post hurt reach?</summary><p>Many creators report that posts carrying an off-platform link get fewer views than the same post without one. The check here flags it rather than proving it, because Threads does not publish a link penalty. The usual workaround is to post without the link and put it in the first reply or in your profile.</p></details>
+  <details><summary>How is the readability grade calculated?</summary><p>It uses the Flesch Reading Ease and Flesch-Kincaid grade level formulas on the words in the post, the same ones word processors use. Posts under 20 words are marked low confidence because the formula is unreliable on short text.</p></details>
+  <details><summary>Is my post or my numbers uploaded anywhere?</summary><p>No. The page makes no requests after it loads. All the maths runs in your browser and nothing is stored.</p></details>
+  <details><summary>What does the paid studio add?</summary><p>The $19 Threads Analytics Studio grades 50 or more posts at once, charts views by post format, length, weekday and hour, ranks your best and worst posts, exports CSV and prints a PDF report. This page grades one post and sells nothing else.</p></details>
+</section>
+</main>
+<footer>
+  <div>
+    <p>Built by Dongmin Cha · <a href="https://myeongdangjari.com" rel="noopener">myeongdangjari.com</a> · <a href="https://grutree.gumroad.com" rel="noopener">Store</a></p>
+    <p>No cookies, no analytics, no requests after load.</p>
+    <p>Last updated December 2026</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var SAMPLE = "Three months of posting here taught me one thing: the first line does more work than the rest of the post combined.\n\nNow I write the ending first. If the ending is a question a stranger can answer in one line, the post gets replies. If it is not, I rewrite it until it is.\n\nThe full breakdown, with the formats that worked and the ones that did not: https://example.com/threads-breakdown";
+  var ids = ["views","likes","replies","reposts"];
+
+  function num(id){
+    var v = Number($(id).value);
+    if (!isFinite(v) || isNaN(v) || v < 0) return 0;
+    return v;
+  }
+  function syllables(w){
+    w = w.toLowerCase().replace(/[^a-z]/g, "");
+    if (!w) return 1;
+    var m = w.match(/[aeiouy]+/g);
+    var n = m ? m.length : 0;
+    if (w.length > 3 && /e$/.test(w) && !/le$/.test(w) && !/ee$/.test(w)) n -= 1;
+    return Math.max(1, n);
+  }
+  function pct(v){ return v === null ? "\u2014" : v.toFixed(1) + "%"; }
+  function plural(n, s){ return n + " " + s + (n === 1 ? "" : "s"); }
+
+  function render(){
+    var text = $("postText").value;
+    var views = num("views"), likes = num("likes"), replies = num("replies"), reposts = num("reposts");
+
+    var chars = [...text].length;
+    var wordList = text.trim().split(/\s+/).filter(Boolean);
+    var words = wordList.length;
+    var lineArr = text.split("\n");
+    var lines = lineArr.length;
+    var lower = text.toLowerCase();
+    var hasLink = /(https?:\/\/|www\.|\b[a-z0-9-]+\.(com|net|org|io|co|app|dev|ai|me|ly|so|gg|kr|to)\b)/i.test(lower);
+    var nonEmpty = lineArr.filter(function(l){ return l.trim() !== ""; });
+    var lastLine = nonEmpty.length ? nonEmpty[nonEmpty.length - 1].trim() : "";
+    var endsQ = lastLine.indexOf("?") !== -1;
+    var isQuestion = text.indexOf("?") !== -1 || endsQ ||
+      /^(how|what|why|when|where|who|which|should|would|can|do|does|did|is|are)\s/i.test(lastLine);
+    var hashtags = (text.match(/#[A-Za-z0-9_]+/g) || []).length;
+    var longest = 0;
+    lineArr.forEach(function(l){ var n = [...l].length; if (n > longest) longest = n; });
+
+    $("textStats").textContent = plural(chars, "character") + " \u00B7 " + plural(words, "word") + " \u00B7 " + plural(lines, "line") +
+      " \u00B7 link: " + (hasLink ? "yes" : "no") + " \u00B7 question: " + (isQuestion ? "yes" : "no") + " \u00B7 " + plural(hashtags, "hashtag");
+
+    var er = views > 0 ? (likes + replies + reposts) / views * 100 : null;
+    var rl = likes > 0 ? replies / likes * 100 : null;
+
+    // readability
+    var sentences = text.split(/\.[\s\n]+|[!?]+[\s\n]+|\n+/).filter(function(s){ return s.trim() !== ""; }).length;
+    if (sentences < 1) sentences = 1;
+    var syl = 0;
+    wordList.forEach(function(w){ syl += syllables(w); });
+    var grade = 0, ease = 0;
+    if (words >= 1){
+      ease = 206.835 - 1.015 * (words / sentences) - 84.6 * (syl / words);
+      grade = 0.39 * (words / sentences) + 11.8 * (syl / words) - 15.59;
+    }
+    if (grade < 1) grade = 1;
+
+    // score
+    var pE = 0;
+    if (views > 0){
+      if (er >= 3) pE = 40; else if (er >= 1) pE = 28; else if (er >= 0.5) pE = 18; else if (er > 0) pE = 8;
+    }
+    var pR = 0;
+    if (likes > 0 && rl !== null){
+      if (rl >= 15) pR = 20; else if (rl >= 8) pR = 15; else if (rl >= 4) pR = 9; else if (rl > 0) pR = 4;
+    }
+    var pL = hasLink ? 0 : 12;
+    var pD;
+    if (grade >= 4 && grade <= 9) pD = 12;
+    else if (grade < 4 || (grade >= 10 && grade <= 12)) pD = 7;
+    else if (grade > 12) pD = 2;
+    else pD = 7;
+    var s1 = (lines - 1) >= 2, s2 = longest < 220;
+    var pS = (s1 && s2) ? 8 : (s1 || s2) ? 4 : 0;
+    var pQ = endsQ ? 8 : 0;
+    var score = pE + pR + pL + pD + pS + pQ;
+
+    var letter = score >= 90 ? "A+" : score >= 82 ? "A" : score >= 74 ? "B+" : score >= 66 ? "B" : score >= 58 ? "C+" : score >= 50 ? "C" : score >= 40 ? "D" : "F";
+    if (views === 0) letter = "\u2014";
+    var g = $("grade");
+    g.textContent = letter;
+    var c = "var(--ink)";
+    if (letter.charAt(0) === "A" || letter.charAt(0) === "B") c = "var(--accent)";
+    else if (letter.charAt(0) === "C") c = "var(--clay)";
+    else if (letter === "D" || letter === "F") c = "var(--loss)";
+    g.style.color = c;
+
+    var erEl = $("er");
+    erEl.textContent = pct(er);
+    erEl.style.color = er === null ? "var(--ink)" : er < 1 ? "var(--clay)" : er <= 3 ? "var(--ink)" : "var(--accent)";
+    $("rl").textContent = pct(rl);
+    $("read").textContent = "Grade " + Math.round(grade) + (words < 20 ? " (low confidence)" : "");
+    $("linkChk").textContent = hasLink ? "Link found" : "No link";
+    var lw = $("linkWarn");
+    if (hasLink){
+      lw.hidden = false;
+      lw.textContent = "Link penalty check: a URL in the post can cost views. Post the text alone and put the link in the first reply.";
+    } else {
+      lw.hidden = true;
+      lw.textContent = "";
+    }
+
+    var v = $("verdict");
+    if (score >= 74){ v.className = "pill ok"; v.textContent = "Strong post"; }
+    else if (score >= 50){ v.className = "pill warn"; v.textContent = "Fixable"; }
+    else { v.className = "pill bad"; v.textContent = "Needs work"; }
+
+    var sentence;
+    if (views === 0) sentence = "Add the view count to grade the post.";
+    else if (likes === 0) sentence = "The post has no likes yet, so there is nothing to measure beyond views; rewrite the opening line and post again.";
+    else if (er < 1) sentence = "Views arrived but only " + er.toFixed(1) + "% tapped, so the opening line is the biggest gap.";
+    else if (hasLink) sentence = "The post carries a link, which many creators report costs views; move it to the first reply.";
+    else if (rl !== null && rl < 5) sentence = "Replies are only " + rl.toFixed(1) + " per 100 likes, so people agreed quietly; end with one concrete question.";
+    else if (grade > 10) sentence = "The sentences read at grade " + Math.round(grade) + " (Flesch ease " + Math.round(ease) + "), which is long for a scroll feed.";
+    else if (!s1) sentence = "The text is a single block; break it into three to five short lines.";
+    else if (!isQuestion) sentence = "The post does not end on a question, and a specific question is the cheapest way to lift replies.";
+    else sentence = "Engagement is " + pct(er) + " and replies run at " + (rl === null ? "no likes yet" : rl.toFixed(1) + " per 100 likes") + ", so repeat this structure on the next post.";
+    $("sentence").textContent = sentence;
+
+    $("gradeWhy").textContent = "Engagement " + pE + "/40 \u00B7 replies " + pR + "/20 \u00B7 link " + pL + "/12 \u00B7 readability " + pD + "/12 \u00B7 structure " + pS + "/8 \u00B7 question " + pQ + "/8";
+    $("reachNote").textContent = views === 0 ? "Add the view count to grade this post." :
+      "Flesch ease " + Math.round(ease) + " over " + plural(words, "word") + " and " + plural(sentences, "sentence") + ".";
+
+    // tips
+    var cand = [];
+    if (er !== null && er < 1 || score < 50) cand.push([1, "Rewrite the first line.", "Views arrived and few tapped: the opening line has to promise something specific in the first six words."]);
+    if (hasLink) cand.push([2, "Move the link to the first reply.", "A URL in the post is the most common thing that separates a quiet post from a loud one."]);
+    if (!endsQ) cand.push([3, "End with one concrete question.", "\u201CWhat would you add?\u201D is too wide. Ask about one decision you actually face."]);
+    if (rl !== null && rl < 8) cand.push([4, "Reply to the first five comments.", "Replies you post count as engagement and pull the thread back into feeds."]);
+    if (longest >= 220) cand.push([5, "Cut the longest line.", "Any line over 220 characters wraps into a block on a phone and gets skipped."]);
+    if (lines < 3) cand.push([6, "Break the text into 3-5 lines.", "Short lines with white space between them read faster in a feed."]);
+    if (grade > 10) cand.push([7, "Shorten the sentences.", "Readability is above grade 10; aim for one idea per sentence."]);
+    if (er !== null && er >= 3) cand.push([9, "Keep this structure.", "Engagement is above 3%. Note the length and the opening line, then repeat them rather than the topic."]);
+    if (hashtags > 3) cand.push([10, "Drop or cap the hashtags.", "More than three hashtags reads as a broadcast, not a post."]);
+    cand.sort(function(a, b){ return a[0] - b[0]; });
+    var pads = [
+      ["Post the same idea again in a week.", "Repetition is how a good post reaches the people who missed it."],
+      ["Screenshot the numbers.", "One line in your notes: format, length, weekday, reply ratio."],
+      ["Ask one person what they took from it.", "A DM reply is worth more than a like."],
+      ["Cut the post by a third.", "The point usually survives."],
+      ["Post at the hour your replies came in.", "Your own replies are a signal of when your readers are awake."]
+    ];
+    var items = cand.slice(0, 5).map(function(t){ return [t[1], t[2]]; });
+    var pi = 0;
+    while (items.length < 5 && pi < pads.length){ items.push(pads[pi]); pi++; }
+    var ol = $("tips");
+    ol.innerHTML = "";
+    items.forEach(function(t){
+      var li = document.createElement("li");
+      var st = document.createElement("strong");
+      st.textContent = t[0];
+      li.appendChild(st);
+      li.appendChild(document.createTextNode(" " + t[1]));
+      ol.appendChild(li);
+    });
+  }
+
+  $("postText").addEventListener("input", render);
+  ids.forEach(function(id){ $(id).addEventListener("input", render); });
+  $("sample").addEventListener("click", function(){
+    $("postText").value = SAMPLE;
+    $("views").value = 6120; $("likes").value = 96; $("replies").value = 7; $("reposts").value = 5;
+    render();
+  });
+  render();
+})();
+</script>
+</body>
+</html>

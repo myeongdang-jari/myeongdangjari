@@ -131,6 +131,19 @@
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "url": "https://myeongdang-jari.github.io/myeongdangjari/tools/runway-check/"
       }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Free Threads engagement and post grader",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any (web browser)",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "url": "https://myeongdang-jari.github.io/myeongdangjari/tools/threads-check/"
+      }
     }
   ]
 }
@@ -464,6 +477,8 @@ input::placeholder{color:#9A958A}
 .store-more h2,.faq h2{font-family:var(--serif);font-weight:500;font-size:clamp(26px,3.4vw,36px);line-height:1.15;color:var(--ink);letter-spacing:-.01em}
 .store-more .sub{margin-top:8px;color:var(--muted)}
 .store-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:26px}
+#deeper .store-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:980px){#deeper .store-grid{grid-template-columns:minmax(0,1fr)}}
 .store-card{
   background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);
   padding:26px;display:flex;flex-direction:column;gap:10px;min-width:0;
@@ -821,8 +836,8 @@ input::placeholder{color:#9A958A}
 
   <!-- ===================== MORE ENGLISH CALCULATORS (separate pages) ===================== -->
   <section class="store-more" id="deeper" aria-labelledby="deeper-h">
-    <h2 id="deeper-h">Two more English calculators, on their own pages</h2>
-    <p class="sub">The short checks above give you a number. These two give you the number, the working, and a table you can send to someone.</p>
+    <h2 id="deeper-h">Three more free tools, on their own pages</h2>
+    <p class="sub">The short checks above give you a number. These give you the number, the working, and where to go next.</p>
     <div class="store-grid">
       <article class="store-card">
         <h3>Break-even ROAS &amp; ad margin calculator — free</h3>
@@ -833,6 +848,11 @@ input::placeholder{color:#9A958A}
         <h3>Startup runway &amp; burn rate calculator — free</h3>
         <p>Cash, monthly revenue, expenses and growth in; months of runway, net burn, the month the balance hits zero and a 12-month cash table out. Counted month by month, not one division.</p>
         <a href="runway-check/">Open the runway calculator →</a>
+      </article>
+      <article class="store-card">
+        <h3>Threads post grader — free</h3>
+        <p>The text of one Threads post and four numbers in; engagement rate, reply-to-like ratio, a link penalty check, a readability grade, an A-to-F post grade and five things to try next out. The free single-post cut of the $19 Threads Analytics Studio.</p>
+        <a href="threads-check/">Grade a Threads post →</a>
       </article>
     </div>
   </section>
