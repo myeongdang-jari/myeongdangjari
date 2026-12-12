@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>커스텀 견적·마진 계산기 (KRW/USD) — GRUTREE 무료 도구</title>
+<meta name="description" content="공급처 단가·툴링비·샘플비·배송비·관세·수수료·환율·목표 마진을 넣으면 착지 원가, 단위 이익, 마진율, 권장 판매가를 계산하고 고객용 견적서를 PDF로 저장하는 무료 KRW/USD 도구입니다.">
+<link rel="canonical" href="https://myeongdang-jari.github.io/myeongdangjari/tools/custom-quote/">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="커스텀 견적·마진 계산기 (KRW/USD) — GRUTREE 무료 도구">
+<meta property="og:description" content="착지 원가, 단위 이익, 마진율, 권장 판매가를 계산하고 고객용 견적서를 PDF로 저장하는 무료 도구.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://myeongdang-jari.github.io/myeongdangjari/tools/custom-quote/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F6B4F'/%3E%3Ctext x='16' y='23' font-size='20' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='white'%3EG%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"커스텀 견적·마진 계산기","url":"https://myeongdang-jari.github.io/myeongdangjari/tools/custom-quote/","applicationCategory":"BusinessApplication","operatingSystem":"Any","inLanguage":"ko","description":"공급처 단가·툴링비·배송비·관세·수수료·환율·목표 마진으로 권장 판매가를 계산하고 고객용 견적서를 인쇄하는 무료 도구.","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<style>
+:root{
+--paper:#F7F4ED; --paper2:#FBF9F4; --card:#FFFFFF; --ink:#141619; --ink2:#3A3E44;
+--muted:#6E6A60; --line:#E2DBCB; --line2:#CFC7B4; --accent:#0F6B4F; --accent-soft:#E6F0E9;
+--clay:#9A6B3F; --clay-soft:#F2E8DC; --loss:#A9342B; --loss-soft:#F6E4E1;
+--seg:#EFEADD;
+--sans:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Liberation Sans", Helvetica, Arial, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+--serif:"Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Liberation Serif", "Times New Roman", serif;
+--mono:ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+--pad:24px;
+--shadow:0 1px 0 rgba(20,22,25,.04), 0 10px 30px -24px rgba(20,22,25,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);font-size:15px;line-height:1.6;color:var(--ink);background:var(--paper) linear-gradient(180deg,var(--paper2),var(--paper) 480px) no-repeat;overflow-x:hidden}
+a{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--pad)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(251,249,244,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:baseline;gap:10px;font-weight:700;letter-spacing:.04em}
+.brand span{font-weight:400;letter-spacing:0;color:var(--muted);font-size:13px}
+.topbar nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13.5px}
+.topbar nav a{color:var(--ink2);text-decoration:none;padding:2px 0;border-bottom:1px solid transparent}
+.topbar nav a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+
+/* hero */
+.hero{padding:56px 0 8px}
+h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.25}
+h1{font-size:clamp(28px,5vw,42px);letter-spacing:-.01em}
+.hero p{max-width:680px;margin:14px 0 18px;color:var(--ink2)}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{font-size:12.5px;color:var(--ink2);background:var(--seg);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+
+section{margin-top:52px;scroll-margin-top:76px}
+h2{font-size:26px}
+.sec-desc{margin:8px 0 18px;color:var(--ink2);max-width:720px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow)}
+
+/* calc */
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:20px;align-items:start}
+#calcForm,#result{padding:24px}
+#calcForm h3{font-size:16px;margin:0 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+#calcForm h3:not(:first-child){margin-top:26px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px 14px}
+.f{min-width:0}
+.f label{display:block;font-size:13px;font-weight:600;color:var(--ink2);margin-bottom:5px}
+.hint{margin:5px 0 0;font-size:12px;line-height:1.45;color:var(--muted)}
+input[type=number],input[type=date],textarea,select,#quote input{font:inherit;color:var(--ink)}
+.f input[type=number],.f input[type=date]{width:100%;min-height:40px;padding:8px 10px;border:1px solid var(--line2);border-radius:6px;background:#fff}
+input[type=number],input[type=date]{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+select{width:100%;min-height:40px;padding:6px 8px}
+.ig{display:flex;align-items:stretch;border:1px solid var(--line2);border-radius:6px;background:#fff;overflow:hidden}
+.ig:focus-within{outline:2px solid var(--accent);outline-offset:1px}
+.ig input[type=number]{border:0!important;border-radius:0!important;flex:1;min-width:0;outline:0}
+.unit{display:flex;align-items:center;justify-content:center;min-width:34px;padding:0 9px;background:var(--seg);color:var(--muted);font-family:var(--mono);font-size:13px;border-right:1px solid var(--line)}
+.ig .unit.end{border-right:0;border-left:1px solid var(--line)}
+
+/* result */
+.rec-label{font-size:13px;color:var(--muted)}
+.rec{display:block;font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:clamp(30px,5vw,42px);font-weight:700;color:var(--accent);line-height:1.2;overflow-wrap:anywhere}
+.rec-alt{display:block;font-family:var(--mono);font-size:13px;color:var(--muted);margin-top:2px;min-height:1.4em}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0 14px}
+.stat{background:var(--paper2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-width:0}
+.stat .k{display:block;font-size:12.5px;color:var(--muted)}
+.stat .v{display:block;font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:18px;font-weight:600;overflow-wrap:anywhere}
+.sub-lines{margin:0;font-size:13.5px;color:var(--ink2)}
+.sub-lines div{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dashed var(--line)}
+.sub-lines span:last-child{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+.res-h{font-size:14px;font-family:var(--sans);font-weight:700;margin:20px 0 6px}
+#outCostBreak{list-style:none;margin:0;padding:0;font-size:13.5px;color:var(--ink2)}
+#outCostBreak li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dashed var(--line)}
+#outCostBreak li span:last-child{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+.status{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:18px;font-size:13px;color:var(--ink2)}
+.pill{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 12px;border-radius:999px;background:var(--seg);color:var(--ink2);border:1px solid var(--line2)}
+.pill.is-ok{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.pill.is-low{background:var(--clay-soft);color:var(--clay);border-color:var(--clay)}
+.pill.is-loss{background:var(--loss-soft);color:var(--loss);border-color:var(--loss)}
+.warn{margin-top:18px;padding:14px 16px;background:var(--loss-soft);border:1px solid var(--loss);border-radius:8px;color:var(--loss)}
+.warn[hidden]{display:none}
+.warn p{margin:0 0 10px;font-weight:600}
+.warn label{display:block;font-size:13px;font-weight:600;margin-bottom:4px}
+.warn textarea{width:100%;padding:8px 10px;border:1px solid var(--loss);border-radius:6px;background:#fff;resize:vertical}
+.warn .warn-note{margin:8px 0 0;font-size:12.5px;font-weight:400}
+
+/* tables */
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:520px}
+th,td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{background:var(--paper2);font-size:13px;font-weight:600;color:var(--ink2)}
+td{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:14px}
+th:first-child,td:first-child{text-align:left}
+tbody tr:last-child td{border-bottom:0}
+tr.cur td{background:var(--accent-soft);font-weight:700}
+.fine{margin:10px 0 0;font-size:12.5px;color:var(--muted)}
+#fx table{min-width:640px}
+
+/* button */
+.btn{font:inherit;font-weight:600;background:var(--accent);color:#fff;border:0;border-radius:8px;padding:11px 22px;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn:disabled{background:#B9B6AD;color:#fff;cursor:not-allowed;filter:none}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.actions .hint{margin:0;font-size:13px}
+
+/* quote paper */
+#quote{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);padding:32px;max-width:794px;margin:22px auto 0;aspect-ratio:210/297;color:#111;font-size:14px}
+#quote input{width:100%;border:0;border-bottom:1px dashed var(--line2);background:transparent;padding:3px 0;font-family:var(--sans);font-size:inherit;border-radius:0}
+#quote input:focus{outline:0;border-bottom-color:var(--accent);background:var(--paper2)}
+.q-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px;padding-bottom:14px;border-bottom:2px solid #111}
+.q-title{font-family:var(--serif);font-size:34px;font-weight:700;letter-spacing:.2em;line-height:1.1}
+.q-sub{font-family:var(--serif);font-size:12px;letter-spacing:.3em;color:var(--muted);margin-top:4px}
+.q-head dl{margin:0;display:grid;grid-template-columns:auto auto;gap:2px 14px;font-size:13px}
+.q-head dt{color:var(--muted)}
+.q-head dd{margin:0;font-family:var(--mono);text-align:right}
+.q-parties{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:22px 0}
+.q-parties h3{font-family:var(--sans);font-size:12px;color:var(--muted);font-weight:600;margin:0 0 6px;letter-spacing:.1em}
+.q-parties .qrow{margin-bottom:6px}
+#quote .tw{box-shadow:none;border-radius:0;border-left:0;border-right:0}
+#quote table{min-width:440px}
+#quote th{background:#F4F1EA;color:#111}
+#quote td{font-family:var(--mono);vertical-align:middle}
+#quote td:first-child{font-family:var(--sans)}
+.q-total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:14px;padding:10px 0;border-top:2px solid #111;border-bottom:1px solid var(--line2);font-weight:700;font-size:1.15em}
+.q-total span:last-child{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.q-vat{margin:6px 0 0;text-align:right;font-size:12.5px;color:var(--muted)}
+.q-terms{display:grid;grid-template-columns:110px 1fr;gap:8px 14px;margin:24px 0 0;font-size:13.5px;align-items:center}
+.q-terms dt{color:var(--muted);margin:0}
+.q-terms dt label{font-weight:400}
+.q-terms dd{margin:0;font-family:var(--sans)}
+.q-foot{margin-top:26px;padding-top:12px;border-top:1px solid var(--line2);font-size:12px;color:var(--muted)}
+.q-foot p{margin:2px 0}
+
+/* faq */
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:10px;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;padding:14px 18px;font-weight:600;list-style-position:inside}
+.faq details p{margin:0;padding:0 18px 16px;color:var(--ink2);font-size:14px}
+.faq h2{margin-bottom:16px}
+
+footer{margin-top:64px;padding:28px 0 40px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;flex-direction:column;gap:4px}
+footer strong{color:var(--ink2)}
+
+@media (max-width:860px){
+ .grid{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+ :root{--pad:16px}
+ .hero{padding-top:36px}
+ #calcForm,#result{padding:18px}
+ .g2{grid-template-columns:1fr}
+ #quote{padding:20px}
+ .q-parties{grid-template-columns:1fr;gap:12px}
+ .q-terms{grid-template-columns:1fr;gap:2px}
+ .q-terms dd{margin-bottom:8px}
+ .q-title{font-size:28px}
+}
+
+@media print{
+ body *{visibility:hidden}
+ #quote,#quote *{visibility:visible}
+ html,body{background:#fff!important;margin:0;padding:0;overflow:visible}
+ #quote{position:absolute;left:0;top:0;width:100%;max-width:none;margin:0;padding:0;border:0;box-shadow:none;background:#fff;aspect-ratio:auto;font-size:11.5pt;color:#000}
+ .q-top,.hint,.btn,.warn,.faq,footer,header,.hero,#calc,#tiers,#fx{display:none!important}
+ #quoteSec>:not(#quote){display:none!important}
+ #quote input{border:0;padding:0;background:transparent}
+ #quote input::placeholder{color:transparent}
+ #quote .tw{overflow:visible;border:0}
+ #quote table{min-width:0}
+ #quote th{background:#eee!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .q-title{font-size:26pt}
+ .q-head dl,.q-terms{font-size:11pt}
+ .q-foot,.q-vat{font-size:10pt}
+ @page{margin:14mm}
+}
+
+/* --- 2026-12-13 폴리시 수정 --- */
+/* 한국어는 단어 단위로만 줄바꿈하고, 한 줄에 안 들어가는 긴 URL·금액만 강제로 끊는다 */
+html body{word-break:keep-all;overflow-wrap:break-word;line-break:strict}
+/* 링크·URL은 칸을 넘치지 않도록 어디서든 끊을 수 있게 한다 */
+a[href],.url{overflow-wrap:anywhere;word-break:break-all}
+/* 금액은 숫자 중간에서 끊기지 않게 하고, 칸이 좁으면 줄바꿈 대신 줄어들게 한다 */
+.amount,.price,.total{white-space:nowrap;font-variant-numeric:tabular-nums}
+@media print{
+ /* 인쇄 시 placeholder만 보이는 빈 input은 자리에서 제외한다(값이 있는 input은 유지) */
+ #quote input:placeholder-shown{display:none}
+ /* 인쇄 시 본문 줄바꿈도 단어 단위를 유지한다 */
+ #quote{word-break:keep-all;overflow-wrap:break-word}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+ <div class="wrap bar">
+  <div class="brand">GRUTREE <span>견적·마진</span></div>
+  <nav aria-label="페이지 이동">
+   <a href="#calc">계산기</a>
+   <a href="#tiers">수량 구간</a>
+   <a href="#fx">환율 영향</a>
+   <a href="#quoteSec">고객용 견적서</a>
+   <a href="../">도구 모음 ↗</a>
+  </nav>
+ </div>
+</header>
+
+<main class="wrap">
+
+ <div class="hero">
+  <h1>커스텀 견적·마진 계산기</h1>
+  <p>공급처 단가, 툴링비, 샘플비, 배송비, 관세, 수수료, 환율, 목표 마진을 넣으면 개당 착지 원가와 단위 이익, 마진율, 권장 판매가를 보여 드립니다. 수량 구간별 가격과 환율 변동 영향까지 한 화면에서 비교하고, 고객에게 보낼 견적서는 인쇄해 PDF로 저장할 수 있습니다.</p>
+  <ul class="chips">
+   <li>로그인 없음</li>
+   <li>입력값은 브라우저 밖으로 나가지 않음</li>
+   <li>KRW·USD</li>
+  </ul>
+ </div>
+
+ <section id="calc">
+  <h2>계산기</h2>
+  <p class="sec-desc">왼쪽 칸을 채우면 오른쪽에 결과가 나타납니다. 모든 금액은 위에서 고른 통화 기준으로 입력합니다.</p>
+  <div class="grid">
+   <form id="calcForm" class="card" autocomplete="off">
+    <h3>발주·공급처</h3>
+    <div class="g2">
+     <div class="f">
+      <label for="qty">수량</label>
+      <input type="number" id="qty" value="100" min="1" step="1" inputmode="numeric">
+      <p class="hint">한 번에 발주하는 개수입니다.</p>
+     </div>
+     <div class="f">
+      <label for="cur">통화</label>
+      <select id="cur"><option value="KRW" selected>KRW (원)</option><option value="USD">USD (달러)</option></select>
+      <p class="hint">공급처 단가·비용을 입력하는 통화입니다.</p>
+     </div>
+     <div class="f">
+      <label for="unitCost">공급처 단가(개당)</label>
+      <div class="ig"><span class="unit" id="unitUnitCost">₩</span><input type="number" id="unitCost" value="8500" min="0" step="any" inputmode="decimal"></div>
+      <p class="hint">공급처가 제시한 개당 단가입니다.</p>
+     </div>
+     <div class="f">
+      <label for="toolingFee">툴링비(1회)</label>
+      <div class="ig"><span class="unit" id="unitTooling">₩</span><input type="number" id="toolingFee" value="300000" min="0" step="any" inputmode="decimal"></div>
+      <p class="hint">금형·판·인쇄 틀 등 처음 한 번 드는 비용입니다.</p>
+     </div>
+     <div class="f">
+      <label for="sampleFee">샘플비(1회)</label>
+      <div class="ig"><span class="unit" id="unitSample">₩</span><input type="number" id="sampleFee" value="50000" min="0" step="any" inputmode="decimal"></div>
+      <p class="hint">샘플 제작과 샘플 배송에 든 비용을 합해 넣으세요.</p>
+     </div>
+     <div class="f">
+      <label for="shippingCost">배송비(발주 총액)</label>
+      <div class="ig"><span class="unit" id="unitShip">₩</span><input type="number" id="shippingCost" value="250000" min="0" step="any" inputmode="decimal"></div>
+      <p class="hint">이번 발주 전체의 운송·통관 대행비 합계입니다.</p>
+     </div>
+    </div>
+
+    <h3>세금·수수료</h3>
+    <div class="g2">
+     <div class="f">
+      <label for="dutyPct">관세·부가세 추정 %</label>
+      <div class="ig"><input type="number" id="dutyPct" value="8" min="0" step="0.1" inputmode="decimal"><span class="unit end">%</span></div>
+      <p class="hint">실제 고지액과 다를 수 있는 추정 비율입니다.</p>
+     </div>
+     <div class="f">
+      <label for="payFeePct">결제 수수료 %</label>
+      <div class="ig"><input type="number" id="payFeePct" value="3.3" min="0" step="0.1" inputmode="decimal"><span class="unit end">%</span></div>
+      <p class="hint">카드·PG사가 판매가에서 떼는 비율입니다.</p>
+     </div>
+     <div class="f">
+      <label for="platformFeePct">플랫폼 수수료 %</label>
+      <div class="ig"><input type="number" id="platformFeePct" value="0" min="0" step="0.1" inputmode="decimal"><span class="unit end">%</span></div>
+      <p class="hint">마켓·스토어 판매 시 부과되는 비율, 직거래면 0입니다.</p>
+     </div>
+    </div>
+
+    <h3>환율·표시</h3>
+    <div class="g2">
+     <div class="f">
+      <label for="fxRate">환율(1 USD = ? 원)</label>
+      <div class="ig"><span class="unit">₩</span><input type="number" id="fxRate" value="1380" min="0" step="any" inputmode="decimal"></div>
+      <p class="hint">달러 1개를 사는 데 필요한 원화입니다.</p>
+     </div>
+     <div class="f">
+      <label for="fxDate">환율 기준일</label>
+      <input type="date" id="fxDate">
+      <p class="hint">견적서에 환율 기준으로 표시됩니다.</p>
+     </div>
+     <div class="f">
+      <label for="dispCur">표시 통화</label>
+      <select id="dispCur"><option value="KRW" selected>KRW (원)</option><option value="USD">USD (달러)</option></select>
+      <p class="hint">결과와 견적서에 보여 줄 통화입니다.</p>
+     </div>
+    </div>
+
+    <h3>마진·판매가</h3>
+    <div class="g2">
+     <div class="f">
+      <label for="targetMargin">목표 마진 %</label>
+      <div class="ig"><input type="number" id="targetMargin" value="35" min="0" max="99" step="0.5" inputmode="decimal"><span class="unit end">%</span></div>
+      <p class="hint">권장 판매가를 계산할 때 쓰는 목표 비율입니다.</p>
+     </div>
+     <div class="f">
+      <label for="floorMargin">마진 하한 %</label>
+      <div class="ig"><input type="number" id="floorMargin" value="20" min="0" max="99" step="0.5" inputmode="decimal"><span class="unit end">%</span></div>
+      <p class="hint">이 아래로 내려가면 경고가 표시됩니다.</p>
+     </div>
+     <div class="f">
+      <label for="sellPrice">실제 판매가(선택, 표시 통화)</label>
+      <div class="ig"><span class="unit" id="unitSell">₩</span><input type="number" id="sellPrice" min="0" step="any" inputmode="decimal" placeholder="비우면 권장가"></div>
+      <p class="hint">정해 둔 가격이 있으면 넣어 마진율을 확인하세요.</p>
+     </div>
+    </div>
+   </form>
+
+   <div id="result" class="card">
+    <span class="rec-label">권장 판매가</span>
+    <span class="rec" id="outRec">—</span>
+    <span class="rec-alt" id="outRecAlt">—</span>
+
+    <div class="stats">
+     <div class="stat"><span class="k">착지 원가/개</span><span class="v" id="outLanded">—</span></div>
+     <div class="stat"><span class="k">수수료/개</span><span class="v" id="outFee">—</span></div>
+     <div class="stat"><span class="k">단위 이익</span><span class="v" id="outProfit">—</span></div>
+     <div class="stat"><span class="k">마진율</span><span class="v" id="outMargin">—</span></div>
+    </div>
+
+    <div class="sub-lines">
+     <div><span>발주 총액</span><span id="outTotal">—</span></div>
+     <div><span>총 이익</span><span id="outTotalProfit">—</span></div>
+    </div>
+
+    <h3 class="res-h">원가 구성</h3>
+    <ul id="outCostBreak"></ul>
+
+    <div class="status">
+     <span class="pill" id="outPill">—</span>
+     <span id="outPillNote"></span>
+    </div>
+
+    <div id="warnBox" class="warn" role="alert" hidden>
+     <p id="warnText"></p>
+     <label for="overReason">사유</label>
+     <textarea id="overReason" rows="2" placeholder="예: 첫 거래라 하한을 잠시 낮춤"></textarea>
+     <p class="warn-note" id="overState">사유를 적으면 인쇄가 열립니다.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="tiers">
+  <h2>수량 구간별 가격</h2>
+  <p class="sec-desc">같은 조건에서 수량만 바꿨을 때 개당 원가와 권장 판매가가 어떻게 달라지는지 비교합니다.</p>
+  <div class="tw">
+   <table>
+    <thead><tr><th>수량</th><th>착지 원가/개</th><th>권장 판매가</th><th>마진율</th><th>총 이익</th></tr></thead>
+    <tbody id="tierBody"></tbody>
+   </table>
+  </div>
+  <p class="fine" id="tierNote"></p>
+ </section>
+
+ <section id="fx">
+  <h2>환율 ±3% 영향</h2>
+  <p class="sec-desc">환율이 3% 오르거나 내릴 때 착지 원가와 권장 판매가가 얼마나 움직이는지 확인합니다.</p>
+  <div class="tw">
+   <table>
+    <thead><tr><th>환율(원/$)</th><th>착지 원가(KRW)</th><th>착지 원가(USD)</th><th>권장가(KRW)</th><th>권장가(USD)</th><th>마진율</th></tr></thead>
+    <tbody id="fxBody"></tbody>
+   </table>
+  </div>
+  <p class="fine" id="fxNote"></p>
+ </section>
+
+ <section id="quoteSec">
+  <h2>고객용 견적서</h2>
+  <p class="sec-desc">고객에게 보내는 견적서에는 원가와 마진이 들어가지 않고 단가·수량·금액·조건만 표시됩니다. 점선 칸은 직접 고칠 수 있습니다.</p>
+  <div class="actions">
+   <button type="button" id="printBtn" class="btn">견적서 인쇄 / PDF 저장</button>
+   <p class="hint" id="printHint">브라우저 인쇄 창에서 PDF로 저장을 고르세요.</p>
+  </div>
+
+  <article id="quote" aria-label="고객용 견적서">
+   <div class="q-head">
+    <div>
+     <div class="q-title">견적서</div>
+     <div class="q-sub">QUOTE</div>
+    </div>
+    <dl>
+     <dt>견적번호</dt><dd><span id="qNo">—</span></dd>
+     <dt>작성일</dt><dd><span id="qDate">—</span></dd>
+     <dt>유효기간</dt><dd><span id="qValid">—</span></dd>
+    </dl>
+   </div>
+
+   <div class="q-parties">
+    <div>
+     <h3>공급자</h3>
+     <div class="qrow"><label class="sr" for="qSupName">공급자명</label><input id="qSupName" value="GRUTREE"></div>
+     <div class="qrow"><label class="sr" for="qSupPerson">담당자</label><input id="qSupPerson" placeholder="담당자"></div>
+     <div class="qrow"><label class="sr" for="qSupContact">연락처·이메일</label><input id="qSupContact" placeholder="연락처·이메일"></div>
+    </div>
+    <div>
+     <h3>수신</h3>
+     <div class="qrow"><label class="sr" for="qClient">고객명·회사</label><input id="qClient" placeholder="고객명·회사"></div>
+     <div class="qrow"><label class="sr" for="qProject">프로젝트명</label><input id="qProject" placeholder="프로젝트명"></div>
+    </div>
+   </div>
+
+   <div class="tw">
+    <table>
+     <thead><tr><th>품명·사양</th><th>수량</th><th>단가</th><th>금액</th></tr></thead>
+     <tbody>
+      <tr>
+       <td><label class="sr" for="qItem">품명·사양</label><input id="qItem" value="커스텀 굿즈 (사양 협의)"></td>
+       <td><span id="qQty">—</span></td>
+       <td><span id="qUnit">—</span></td>
+       <td><span id="qAmount">—</span></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+
+   <div class="q-total"><span>합계</span><span id="qTotal">—</span></div>
+   <p class="q-vat">부가세 별도</p>
+
+   <dl class="q-terms">
+    <dt><label for="qPay">결제 조건</label></dt><dd><input id="qPay" value="선입금 50%, 잔금 납품 전"></dd>
+    <dt><label for="qLead">납기</label></dt><dd><input id="qLead" value="입금 후 영업일 12일"></dd>
+    <dt><label for="qRev">시안 수정</label></dt><dd><input id="qRev" value="2회 포함"></dd>
+    <dt>견적 유효기간</dt><dd><span id="qValid2">—</span></dd>
+    <dt>환율 기준</dt><dd><span id="qFx">—</span></dd>
+   </dl>
+
+   <div class="q-foot">
+    <p>실물 색상·재질은 화면과 다를 수 있습니다.</p>
+    <p>수량·사양이 바뀌면 금액이 다시 계산됩니다.</p>
+    <p>본 견적서는 확정 발주서가 아닙니다.</p>
+   </div>
+  </article>
+ </section>
+
+ <section class="faq">
+  <h2>자주 묻는 질문</h2>
+  <details>
+   <summary>이 계산기는 무엇을 하나요?</summary>
+   <p>공급처 단가, 툴링비, 샘플비, 배송비, 관세·부가세 추정치, 결제·플랫폼 수수료, 환율을 합쳐 개당 착지 원가를 구하고, 목표 마진에 맞는 권장 판매가와 단위 이익, 마진율을 계산합니다. 수량 구간별 비교와 환율 ±3% 영향도 함께 보여 주며, 고객에게 보낼 견적서를 인쇄하거나 PDF로 저장할 수 있게 도와줍니다.</p>
+  </details>
+  <details>
+   <summary>입력한 값은 어디로 가나요?</summary>
+   <p>아무 데도 보내지 않습니다. 계산은 지금 열어 둔 브라우저 안에서만 이루어지고, 이 페이지는 서버·외부 서비스·분석 도구와 통신하지 않습니다. 쿠키도 사용하지 않습니다. 견적서를 PDF로 저장하면 그 파일은 내 기기에만 만들어집니다.</p>
+  </details>
+  <details>
+   <summary>숫자가 실제와 어긋날 수 있는 이유는 무엇인가요?</summary>
+   <p>관세와 부가세는 품목, 과세가격, 통관 방식에 따라 실제 고지액이 달라지고, 이 도구는 입력한 비율로 추정할 뿐입니다. 결제·플랫폼 수수료는 계약 조건과 시기에 따라 바뀔 수 있으며, 환율도 결제일에 따라 달라집니다. 반올림 방식 차이로 소액 오차가 생길 수도 있으므로, 최종 금액은 실제 고지서와 정산 내역으로 확인하세요.</p>
+  </details>
+  <details>
+   <summary>더 큰 도구도 있나요?</summary>
+   <p><a href="https://grutree.gumroad.com" rel="noopener">GRUTREE 스토어</a>에서 1인 셀러용 도구와 템플릿을 볼 수 있습니다. 이 무료 계산기와는 별개이며, 어떤 도구도 매출이나 수익을 보장하지 않습니다. 다른 무료 도구는 상단의 도구 모음에서 확인할 수 있습니다.</p>
+  </details>
+ </section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <strong>GRUTREE · 견적·마진 계산기</strong>
+  <span>계산 결과는 참고용입니다. 관세·부가세·수수료는 실제 고지로 확인하세요.</span>
+  <span>외부 요청 없음 · 쿠키 없음 · 분석 없음</span>
+  <span>2026년 12월</span>
+ </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  // 입력 통화로 계산한 뒤 표시 통화로 환산해 화면을 다시 그린다.
+  var $ = function (id) { return document.getElementById(id); };
+  var FX = 1380;
+  function set(id, t) { var e = $(id); if (e) e.textContent = t; }
+  function p2(n) { return (n < 10 ? "0" : "") + n; }
+  function ymd(d, s) { return d.getFullYear() + s + p2(d.getMonth() + 1) + s + p2(d.getDate()); }
+  function num(id, def) {
+    var e = $(id);
+    if (!e) return def;
+    var v = parseFloat(String(e.value).replace(/,/g, ""));
+    if (!isFinite(v)) return def;
+    return v < 0 ? 0 : v;
+  }
+  function sel(id) { var e = $(id); return e && e.value === "USD" ? "USD" : "KRW"; }
+  function conv(v, from, to, f) { return from === to ? v : (from === "USD" ? v * f : v / f); }
+  function R(v, c) { return (c === "USD" ? Math.round(v * 100) / 100 : Math.round(v)) || 0; }
+  function disp(v, from, to, f) { return R(conv(v, from, to, f === undefined ? FX : f), to); }
+  function fmt(v, c) {
+    var a = Math.abs(v);
+    var s = c === "USD"
+      ? "$" + a.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+      : "₩" + a.toLocaleString("en-US", { maximumFractionDigits: 0 });
+    return (v < 0 ? "−" : "") + s;
+  }
+  function pct(m) {
+    var s = Math.abs(m).toFixed(1);
+    return (m < 0 && Number(s) > 0 ? "−" : "") + s + "%";
+  }
+  function core(P, q) {
+    var shipUnit = P.ship / q;
+    var dutyUnit = (P.unitCost + shipUnit) * P.duty / 100;
+    var fixedUnit = (P.tool + P.sample) / q;
+    var landed = P.unitCost + fixedUnit + shipUnit + dutyUnit;
+    var den = 1 - P.fee - P.target / 100;
+    return { shipUnit: shipUnit, dutyUnit: dutyUnit, fixedUnit: fixedUnit, landed: landed, den: den, rec: den > 0.01 ? landed / den : NaN };
+  }
+  function addRow(body, cells, cls) {
+    var tr = document.createElement("tr");
+    if (cls) tr.className = cls;
+    cells.forEach(function (t) {
+      var td = document.createElement("td");
+      td.textContent = t;
+      tr.appendChild(td);
+    });
+    body.appendChild(tr);
+  }
+  function setPill(cls, text, note) {
+    var p = $("outPill");
+    if (p) { p.className = "pill" + (cls ? " " + cls : ""); p.textContent = text; }
+    set("outPillNote", note);
+  }
+  function renderBreak(parts, landed, cur, dc, ok) {
+    var ul = $("outCostBreak");
+    if (!ul) return;
+    ul.textContent = "";
+    parts.forEach(function (p) {
+      var li = document.createElement("li");
+      var a = document.createElement("span");
+      var b = document.createElement("span");
+      a.textContent = p[0];
+      b.textContent = ok ? fmt(disp(p[1], cur, dc), dc) + " · " + (landed > 0 ? Math.round(p[1] / landed * 100) : 0) + "%" : "—";
+      li.appendChild(a);
+      li.appendChild(b);
+      ul.appendChild(li);
+    });
+  }
+  function paint() {
+    var cur = sel("cur"), dc = sel("dispCur");
+    FX = num("fxRate", 1380);
+    var qty = Math.max(1, Math.round(num("qty", 1)));
+    var P = {
+      unitCost: num("unitCost", 0), tool: num("toolingFee", 0), sample: num("sampleFee", 0),
+      ship: num("shippingCost", 0), duty: num("dutyPct", 0),
+      fee: (num("payFeePct", 0) + num("platformFeePct", 0)) / 100, target: num("targetMargin", 0)
+    };
+    var floor = num("floorMargin", 0), sell = num("sellPrice", 0);
+    var sym = function (c) { return c === "USD" ? "$" : "₩"; };
+    ["unitUnitCost", "unitTooling", "unitSample", "unitShip"].forEach(function (id) { set(id, sym(cur)); });
+    set("unitSell", sym(dc));
+
+    var c = core(P, qty), reason = "", price = 0;
+    if (!(FX > 0)) reason = "환율은 0보다 커야 합니다.";
+    else if (!(c.den > 0.01)) reason = "목표 마진과 수수료 합이 100%를 넘어 판매가를 계산할 수 없습니다.";
+    else {
+      price = sell > 0 ? conv(sell, dc, cur, FX) : c.rec;
+      if (!(price > 0)) reason = "단가와 비용을 입력하면 판매가를 계산할 수 있습니다.";
+    }
+    var parts = [["공급가", P.unitCost], ["툴링·샘플", c.fixedUnit], ["배송", c.shipUnit], ["관세·부가세", c.dutyUnit]];
+    var warnBox = $("warnBox"), btn = $("printBtn");
+    var reasonTxt = $("overReason") ? $("overReason").value.trim() : "";
+    var unitDisp = null, total = null;
+
+    if (reason) {
+      ["outRec", "outRecAlt", "outLanded", "outFee", "outProfit", "outMargin", "outTotal", "outTotalProfit"].forEach(function (id) { set(id, "—"); });
+      renderBreak(parts, 0, cur, dc, false);
+      setPill("", "계산 불가", "입력값을 확인하세요.");
+      if (warnBox) warnBox.hidden = false;
+      set("warnText", reason);
+      set("overState", "계산할 수 있는 값을 입력하면 인쇄가 열립니다.");
+      if (btn) btn.disabled = true;
+    } else {
+      var feeAmt = price * P.fee;
+      var profit = price - c.landed - feeAmt;
+      var margin = profit / price * 100;
+      var alt = dc === "KRW" ? "USD" : "KRW";
+      unitDisp = disp(price, cur, dc);
+      var profitDisp = disp(profit, cur, dc);
+      total = R(unitDisp * qty, dc);
+      set("outRec", fmt(disp(c.rec, cur, dc), dc));
+      set("outRecAlt", "약 " + fmt(disp(c.rec, cur, alt), alt));
+      set("outLanded", fmt(disp(c.landed, cur, dc), dc));
+      set("outFee", fmt(disp(feeAmt, cur, dc), dc));
+      set("outProfit", fmt(profitDisp, dc));
+      set("outMargin", pct(margin));
+      set("outTotal", fmt(total, dc));
+      set("outTotalProfit", fmt(R(profitDisp * qty, dc), dc));
+      renderBreak(parts, c.landed, cur, dc, true);
+      var mr = Number(margin.toFixed(1));
+      var below = mr < floor - 1e-9;
+      var fl = String(Number(floor.toFixed(2)));
+      if (below) {
+        setPill("is-loss", "하한 미만", "하한보다 낮습니다. 가격이나 비용을 조정하세요.");
+        if (warnBox) warnBox.hidden = false;
+        set("warnText", "마진율 " + pct(margin) + "가 하한 " + fl + "%보다 낮습니다. 이대로는 인쇄할 수 없습니다.");
+        set("overState", reasonTxt ? "사유가 기록되었습니다. 인쇄가 열렸습니다." : "사유를 적으면 인쇄가 열립니다.");
+        if (btn) btn.disabled = !reasonTxt;
+      } else {
+        if (mr < floor + 3 - 1e-9) setPill("is-low", "하한 근접", "하한에 가깝습니다. 비용 변동에 유의하세요.");
+        else setPill("is-ok", "안전", "하한보다 여유가 있는 수준입니다.");
+        if (warnBox) warnBox.hidden = true;
+        if (btn) btn.disabled = false;
+      }
+    }
+
+    // 수량 구간 표
+    var tb = $("tierBody");
+    if (tb) {
+      tb.textContent = "";
+      var qs = [50, 100, 300, 500];
+      if (qs.indexOf(qty) < 0) { qs.push(qty); qs.sort(function (a, b) { return a - b; }); }
+      qs.forEach(function (q) {
+        var cc = core(P, q), row = [q === qty ? q + " (현재)" : String(q), "—", "—", "—", "—"];
+        if (FX > 0) {
+          row[1] = fmt(disp(cc.landed, cur, dc), dc);
+          if (cc.rec > 0) {
+            var pr = cc.rec - cc.landed - cc.rec * P.fee;
+            row[2] = fmt(disp(cc.rec, cur, dc), dc);
+            row[3] = pct(pr / cc.rec * 100);
+            row[4] = fmt(R(disp(pr, cur, dc) * q, dc), dc);
+          }
+        }
+        addRow(tb, row, q === qty ? "cur" : "");
+      });
+    }
+    set("tierNote", "툴링비·샘플비·배송비를 수량으로 나누기 때문에 수량이 늘수록 개당 원가가 내려갑니다.");
+
+    // 환율 ±3% 표
+    var fb = $("fxBody");
+    if (fb) {
+      fb.textContent = "";
+      [[0.97, " (−3%)"], [1, " (기준)"], [1.03, " (+3%)"]].forEach(function (m) {
+        var f = Math.round(FX * m[0]);
+        var row = [f.toLocaleString("en-US") + m[1], "—", "—", "—", "—", "—"];
+        if (f > 0) {
+          row[1] = fmt(disp(c.landed, cur, "KRW", f), "KRW");
+          row[2] = fmt(disp(c.landed, cur, "USD", f), "USD");
+          if (c.rec > 0) {
+            row[3] = fmt(disp(c.rec, cur, "KRW", f), "KRW");
+            row[4] = fmt(disp(c.rec, cur, "USD", f), "USD");
+            row[5] = pct((c.rec - c.landed - c.rec * P.fee) / c.rec * 100);
+          }
+        }
+        addRow(fb, row, m[0] === 1 ? "cur" : "");
+      });
+    }
+    set("fxNote", "입력 통화와 같은 쪽 금액은 환율에 영향받지 않고, 반대 통화 금액만 움직입니다.");
+
+    // 고객용 견적서
+    var now = new Date();
+    var valid = ymd(new Date(now.getFullYear(), now.getMonth(), now.getDate() + 14), ".");
+    var fd = $("fxDate") && $("fxDate").value ? $("fxDate").value : ymd(now, "-");
+    set("qNo", "Q-" + ymd(now, "").replace(/\D/g, "") + "-" + String(qty).padStart(3, "0"));
+    set("qDate", ymd(now, "."));
+    set("qValid", valid);
+    set("qValid2", valid);
+    set("qQty", qty + "개");
+    set("qUnit", unitDisp === null ? "—" : fmt(unitDisp, dc));
+    set("qAmount", total === null ? "—" : fmt(total, dc));
+    set("qTotal", total === null ? "—" : fmt(total, dc));
+    set("qFx", "환율 기준 " + fd + " · 1 USD = " + (FX > 0 ? FX.toLocaleString("en-US") : "—") + "원");
+  }
+
+  var form = $("calcForm");
+  if (form) {
+    Array.prototype.forEach.call(form.querySelectorAll("input,select"), function (el) {
+      el.addEventListener("input", paint);
+      el.addEventListener("change", paint);
+    });
+  }
+  if ($("overReason")) $("overReason").addEventListener("input", paint);
+  if ($("printBtn")) $("printBtn").addEventListener("click", function () { window.print(); });
+  if ($("fxDate") && !$("fxDate").value) $("fxDate").value = ymd(new Date(), "-");
+  paint();
+})();
+</script>
+</body>
+</html>
