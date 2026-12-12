@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>상가 수익률·권리금 회수 1초 계산기 — GRUTREE 무료 도구</title>
+<meta name="description" content="보증금·월세·권리금·대출금·금리만 넣으면 상가 임대의 연 순수익, 표면·실질·레버리지 수익률, 권리금 회수 개월 수를 바로 계산합니다. 가입 없이 브라우저에서만 계산.">
+<link rel="canonical" href="https://myeongdang-jari.github.io/myeongdangjari/tools/commercial-yield/">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="상가 수익률·권리금 회수 1초 계산기 — GRUTREE 무료 도구">
+<meta property="og:description" content="보증금·월세·권리금·대출금·금리만 넣으면 상가 임대의 연 순수익, 표면·실질·레버리지 수익률, 권리금 회수 개월 수를 바로 계산합니다. 가입 없이 브라우저에서만 계산.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://myeongdang-jari.github.io/myeongdangjari/tools/commercial-yield/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"상가 수익률·권리금 회수 1초 계산기","url":"https://myeongdang-jari.github.io/myeongdangjari/tools/commercial-yield/","inLanguage":"ko","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"표면 수익률과 실질 수익률은 무엇이 다른가요?","acceptedAnswer":{"@type":"Answer","text":"표면은 월세×12를 투자금으로 나눈 값이고, 실질은 대출이자와 임대인 부담 비용을 뺀 순수익으로 나눈 값입니다. 대출이 있으면 둘의 차이가 크게 벌어집니다."}},
+{"@type":"Question","name":"레버리지 수익률은 왜 더 높게 나오나요?","acceptedAnswer":{"@type":"Answer","text":"내 돈(자기자본)만 분모로 쓰기 때문입니다. 대출이자보다 임대수익률이 높으면 레버리지가 수익률을 끌어올리고, 반대면 떨어뜨립니다."}},
+{"@type":"Question","name":"권리금 회수 개월은 어떻게 보나요?","acceptedAnswer":{"@type":"Answer","text":"권리금을 월 영업 순이익으로 나눈 값입니다. 통상 24개월 안쪽이면 무난하다고 보지만, 남은 임대기간이 회수 기간보다 긴지 반드시 확인해야 합니다."}},
+{"@type":"Question","name":"이 계산 결과로 계약해도 되나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 추정치입니다. 등기부등본, 건축물대장, 실제 임대차계약서, 상권 매출 자료로 확인하고 필요하면 전문가 상담을 받으세요."}}]}</script>
+<style>
+:root{
+--paper:#F7F4ED; --paper2:#FBF9F4; --card:#FFFFFF; --ink:#141619; --ink2:#3A3E44;
+--muted:#6E6A60; --line:#E2DBCB; --line2:#CFC7B4; --accent:#0F6B4F; --accent-soft:#E6F0E9;
+--clay:#9A6B3F; --clay-soft:#F2E8DC; --loss:#A9342B; --loss-soft:#F6E4E1;
+--seg:#EFEADD;
+--sans:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Liberation Sans", Helvetica, Arial, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+--serif:"Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Liberation Serif", "Times New Roman", serif;
+--mono:ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+--pad:24px;
+--shadow:0 1px 0 rgba(20,22,25,.04), 0 10px 30px -24px rgba(20,22,25,.35);
+}
+*{box-sizing:border-box}
+html,body{margin:0;overflow-x:hidden}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6;font-size:16px}
+.topbar{position:sticky;top:0;z-index:10;min-height:60px;background:rgba(247,244,237,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.brand{font-weight:700;letter-spacing:.04em;white-space:nowrap}
+.brand small{font-weight:400;color:var(--muted);font-size:12px;letter-spacing:0;margin-left:8px}
+.topbar nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;justify-content:flex-end}
+.topbar nav a{color:var(--ink2);text-decoration:none}
+.topbar nav a:hover{color:var(--accent)}
+a{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:32px var(--pad)}
+h1,h2{font-family:var(--serif);line-height:1.25;margin:0 0 12px}
+h1{font-size:clamp(28px,5vw,40px)}
+h2{font-size:clamp(21px,3.5vw,26px);margin-top:40px}
+.lead{color:var(--ink2);max-width:720px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.chips li{background:var(--seg);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:13px;color:var(--ink2)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.grid>*{min-width:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);padding:var(--pad)}
+.field{margin-bottom:16px}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+.inp{position:relative}
+input{width:100%;height:44px;font-size:16px;font-family:var(--mono);padding:0 64px 0 12px;border:1px solid var(--line2);border-radius:8px;background:var(--paper2);color:var(--ink)}
+input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.unit{position:absolute;right:8px;top:50%;transform:translateY(-50%);font-size:12px;background:var(--seg);color:var(--muted);border-radius:6px;padding:2px 8px}
+.hint{font-size:13px;color:var(--muted);margin:4px 0 0}
+.big{font-family:var(--sans);font-variant-numeric:tabular-nums;font-size:clamp(32px,5.5vw,44px);font-weight:700;color:var(--accent);line-height:1.2;letter-spacing:-.02em;word-break:break-all}
+.lbl{font-weight:700;margin-top:4px}
+.sub{color:var(--muted);font-size:14px;margin:4px 0 16px;font-family:var(--mono)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}
+.stat{background:var(--paper2);border:1px solid var(--line);border-radius:8px;padding:10px;min-width:0}
+.stat small{display:block;color:var(--muted);font-size:12px}
+.stat b{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:15px;word-break:break-all}
+table{width:100%;border-collapse:collapse;font-size:14px;table-layout:fixed}
+th,td{padding:8px 4px;border-top:1px solid var(--line);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{font-weight:500;color:var(--ink2);width:58%}
+td{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:3px 12px;border-radius:99px;font-weight:700;font-size:13px;margin-top:14px}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.ok{background:var(--accent-soft);color:var(--accent)}
+.mid{background:var(--clay-soft);color:var(--clay)}
+.bad{background:var(--loss-soft);color:var(--loss)}
+.note{margin:6px 0 0;font-size:14px;color:var(--ink2)}
+.warn{font-size:13px;color:var(--muted);margin-top:12px}
+.info{border-left:3px solid var(--accent);background:var(--card);border-radius:10px;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:var(--pad);margin-top:40px;box-shadow:var(--shadow)}
+.info h3,.cta h3{margin:0 0 8px;font-family:var(--serif);font-size:20px}
+.info ul{margin:0;padding-left:20px;color:var(--ink2)}
+.cta{background:var(--accent-soft);border:1px solid var(--line);border-radius:10px;padding:var(--pad);margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;margin:8px 8px 0 0}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:8px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 0;color:var(--ink2)}
+footer{border-top:1px solid var(--line);padding:24px var(--pad);text-align:center;color:var(--muted);font-size:13px}
+footer p{margin:4px 0}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+@media(max-width:420px){:root{--pad:16px}.stats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<div class="brand">GRUTREE<small>무료 도구</small></div>
+<nav><a href="../">도구 허브</a><a href="../33-tax-calc/">3.3% 세금 계산기</a><a href="https://myeongdangjari.com/" rel="noopener">명당자리 ↗</a></nav>
+</div></header>
+<main class="wrap">
+<h1>상가 수익률, 숫자로 먼저 재보기</h1>
+<p class="lead">보증금·월세·권리금·대출만 넣으면 연 순수익과 실질 수익률이 나옵니다. 세입자로 들어갈 때는 권리금을 몇 달에 회수하는지도 같이 계산하세요.</p>
+<ul class="chips"><li>가입 없음</li><li>브라우저에서만 계산</li><li>대출 원금 상환은 제외</li></ul>
+
+<h2>① 임대인: 이 상가, 수익률이 몇 %인가</h2>
+<div class="grid">
+<div class="card">
+<form id="leaseForm" onsubmit="return false" autocomplete="off">
+<div class="field"><label for="deposit">보증금</label><div class="inp"><input id="deposit" type="number" inputmode="decimal" min="0" step="any" value="10000"><span class="unit">만원</span></div><p class="hint" id="hDeposit"></p></div>
+<div class="field"><label for="premium">권리금</label><div class="inp"><input id="premium" type="number" inputmode="decimal" min="0" step="any" value="3000"><span class="unit">만원</span></div><p class="hint">매매·인수 때 지급하는 권리금. 총투자금에 포함합니다. <span id="hPremium"></span></p></div>
+<div class="field"><label for="rent">월세</label><div class="inp"><input id="rent" type="number" inputmode="decimal" min="0" step="any" value="200"><span class="unit">만원</span></div><p class="hint" id="hRent"></p></div>
+<div class="field"><label for="maintenance">임대인 부담 관리비·수선비 (월)</label><div class="inp"><input id="maintenance" type="number" inputmode="decimal" min="0" step="any" value="0"><span class="unit">만원</span></div></div>
+<div class="field"><label for="vacancy">연 공실 개월</label><div class="inp"><input id="vacancy" type="number" inputmode="decimal" min="0" max="12" step="0.5" value="0"><span class="unit">개월</span></div><p class="hint">1년 중 비어 있을 달 수. 월세 수입에서 뺍니다.</p></div>
+<div class="field"><label for="loan">대출금</label><div class="inp"><input id="loan" type="number" inputmode="decimal" min="0" step="any" value="8000"><span class="unit">만원</span></div><p class="hint" id="hLoan"></p></div>
+<div class="field"><label for="rate">대출 금리 (연 %)</label><div class="inp"><input id="rate" type="number" inputmode="decimal" min="0" step="any" value="4.5"><span class="unit">%</span></div></div>
+</form>
+</div>
+<div class="card" aria-live="polite">
+<div class="big" id="yieldReal">—</div>
+<div class="lbl">실질 수익률</div>
+<div class="sub" id="yieldRealSub"></div>
+<div class="stats">
+<div class="stat"><small>연 순수익</small><b id="statNetYear">—</b></div>
+<div class="stat"><small>월 현금흐름</small><b id="statCashMonth">—</b></div>
+<div class="stat"><small>투자금 회수(년)</small><b id="statPayback">—</b></div>
+</div>
+<table><tbody>
+<tr><th scope="row">표면 수익률 (연 임대수익 ÷ 총투자금)</th><td id="tSurface">—</td></tr>
+<tr><th scope="row">레버리지 수익률 (연 순수익 ÷ 자기자본)</th><td id="tLeverage">—</td></tr>
+<tr><th scope="row">연 임대수익</th><td id="tRentYear">—</td></tr>
+<tr><th scope="row">연 대출이자</th><td id="tInterest">—</td></tr>
+<tr><th scope="row">총투자금 (보증금+권리금)</th><td id="tTotal">—</td></tr>
+<tr><th scope="row">자기자본 (총투자금−대출금)</th><td id="tEquity">—</td></tr>
+</tbody></table>
+<span class="pill ok" id="yieldVerdict">—</span>
+<p class="note" id="yieldNote"></p>
+<p class="warn">대출 원금 상환, 취득세·등기비, 중개보수, 법인세·소득세는 포함하지 않습니다.</p>
+</div>
+</div>
+
+<h2>② 세입자: 권리금, 몇 달이면 뽑나</h2>
+<div class="grid">
+<div class="card">
+<form id="tenantForm" onsubmit="return false" autocomplete="off">
+<div class="field"><label for="keyMoney">권리금</label><div class="inp"><input id="keyMoney" type="number" inputmode="decimal" min="0" step="any" value="3000"><span class="unit">만원</span></div></div>
+<div class="field"><label for="monthlyProfit">월 예상 순수익</label><div class="inp"><input id="monthlyProfit" type="number" inputmode="decimal" min="0" step="any" value="120"><span class="unit">만원</span></div><p class="hint">월세·인건비·재료비를 모두 빼고 남는 영업이익</p></div>
+</form>
+<p class="warn">권리금은 상권·업종·남은 임대기간에 따라 크게 달라집니다. 계약 전 시세를 3곳 이상 비교하세요.</p>
+</div>
+<div class="card" aria-live="polite">
+<div class="big" id="paybackMonths">—</div>
+<div class="lbl">권리금 회수</div>
+<div class="stats">
+<div class="stat"><small>회수 연수</small><b id="paybackYears">—</b></div>
+<div class="stat"><small>회수 후 연 수익률</small><b id="profitYield">—</b></div>
+<div class="stat"><small>1년 순이익</small><b id="profitMonthTotal">—</b></div>
+</div>
+<span class="pill ok" id="premiumVerdict">—</span>
+<p class="note" id="premiumNote"></p>
+</div>
+</div>
+
+<section class="info">
+<h3>이 계산기가 가정한 것</h3>
+<ul>
+<li>수익률의 분모를 '보증금+권리금'으로 봤습니다. 매매가로 사는 상가는 매매가를 보증금 자리에 넣고 권리금을 0으로 두세요.</li>
+<li>실질 수익률은 연 순수익 ÷ 총투자금, 레버리지 수익률은 연 순수익 ÷ 자기자본입니다.</li>
+<li>공실·관리비·수선비는 입력한 값만 반영하고, 임대료 인상·세금·원금 상환은 넣지 않았습니다.</li>
+<li>권리금 회수는 세입자 영업이익 기준이며, 임대차 종료 시 권리금 회수 가능성은 보장되지 않습니다.</li>
+</ul>
+</section>
+
+<section class="cta">
+<h3>이 주소, 지형과 동네 자료까지 보고 고르세요</h3>
+<p>명당자리에서 주소 하나로 실거래·교통·학교·옛이야기 자료를 무료로 봅니다. 상권을 계약 전에 확인하세요.</p>
+<a class="btn" href="https://myeongdangjari.com/?utm_source=tools&utm_medium=free-tool&utm_campaign=commercial-yield" rel="noopener">이 주소의 입지·동네 자료 보기 →</a>
+<a class="btn ghost" href="../">무료 도구 더 보기 →</a>
+</section>
+
+<h2>자주 묻는 질문</h2>
+<details><summary>표면 수익률과 실질 수익률은 무엇이 다른가요?</summary><p>표면은 월세×12를 투자금으로 나눈 값이고, 실질은 대출이자와 임대인 부담 비용을 뺀 순수익으로 나눈 값입니다. 대출이 있으면 둘의 차이가 크게 벌어집니다.</p></details>
+<details><summary>레버리지 수익률은 왜 더 높게 나오나요?</summary><p>내 돈(자기자본)만 분모로 쓰기 때문입니다. 대출이자보다 임대수익률이 높으면 레버리지가 수익률을 끌어올리고, 반대면 떨어뜨립니다.</p></details>
+<details><summary>권리금 회수 개월은 어떻게 보나요?</summary><p>권리금을 월 영업 순이익으로 나눈 값입니다. 통상 24개월 안쪽이면 무난하다고 보지만, 남은 임대기간이 회수 기간보다 긴지 반드시 확인해야 합니다.</p></details>
+<details><summary>이 계산 결과로 계약해도 되나요?</summary><p>아니요. 추정치입니다. 등기부등본, 건축물대장, 실제 임대차계약서, 상권 매출 자료로 확인하고 필요하면 전문가 상담을 받으세요.</p></details>
+</main>
+<footer>
+<p>만든 사람 동민 차 · myeongdangjari.com</p>
+<p>추정치입니다 — 계약 전 등기부·건축물대장·상권 자료로 확인하세요.</p>
+<p>쿠키·분석·외부 요청 없음</p>
+<p>2026년 12월 기준</p>
+</footer>
+<script>
+(function(){
+'use strict';
+var nf=new Intl.NumberFormat('ko-KR');
+function $(id){return document.getElementById(id);}
+function num(id){var v=parseFloat($(id).value);return isFinite(v)?v:0;}
+function won(n){return nf.format(Math.round(n))+'원';}
+function kr(n){
+  var neg=n<0,a=Math.round(Math.abs(n)/10000);
+  var s;
+  if(a>=10000){
+    var e=Math.floor(a/10000),m=a%10000;
+    s=nf.format(e)+'억'+(m?' '+nf.format(m)+'만원':'');
+  }else s=nf.format(a)+'만원';
+  return (neg?'-':'')+s;
+}
+function money(n){
+  return won(n);
+}
+function short(n){return kr(n);}
+function pct(n){return n===null||!isFinite(n)?'—':n.toFixed(1)+'%';}
+function setPill(el,cls,t){el.className='pill '+cls;el.textContent=t;}
+function lease(){
+  var deposit=Math.max(0,num('deposit')),premium=Math.max(0,num('premium')),rent=Math.max(0,num('rent')),
+  maint=Math.max(0,num('maintenance')),loan=Math.max(0,num('loan')),rate=Math.max(0,num('rate'));
+  var vac=Math.min(12,Math.max(0,num('vacancy')));
+  var rentYear=rent*(12-vac)*10000;
+  var interestYear=loan*rate/100*10000;
+  var maintYear=maint*12*10000;
+  var netYear=rentYear-interestYear-maintYear;
+  var total=(deposit+premium)*10000;
+  var equity=total-loan*10000;
+  var surface=total>0?rentYear/total*100:0;
+  var real=total>0?netYear/total*100:0;
+  var lev=equity>0?netYear/equity*100:null;
+  var cash=netYear/12;
+  var pb=netYear>0?total/netYear:null;
+  $('hDeposit').textContent=deposit>0?'= '+kr(deposit*10000):'';
+  $('hPremium').textContent=premium>0?'= '+kr(premium*10000):'';
+  $('hRent').textContent=rent>0?'= 월 '+kr(rent*10000):'';
+  $('hLoan').textContent=loan>0?'= '+kr(loan*10000):'';
+  $('yieldReal').textContent=pct(real);
+  $('yieldRealSub').textContent='연 순수익 '+short(netYear)+' ÷ 총투자금 '+short(total);
+  $('statNetYear').textContent=short(netYear);
+  $('statCashMonth').textContent=money(cash);
+  $('statPayback').textContent=pb===null?'—':pb.toFixed(1)+'년';
+  $('tSurface').textContent=pct(surface);
+  $('tLeverage').textContent=pct(lev);
+  $('tRentYear').textContent=money(rentYear);
+  $('tInterest').textContent=money(interestYear);
+  $('tTotal').textContent=money(total);
+  $('tEquity').textContent=money(equity);
+  var v=$('yieldVerdict'),note='';
+  if(netYear<=0){setPill(v,'bad','역마진');note='대출이자와 비용이 월세를 넘습니다.';}
+  else if(real>=6){setPill(v,'ok','양호');note='실질 수익률이 '+pct(real)+'입니다.';}
+  else if(real>=3){setPill(v,'mid','보통');note='실질 수익률이 '+pct(real)+'입니다.';}
+  else{setPill(v,'bad','낮음');note='실질 수익률이 '+pct(real)+'입니다.';}
+  if(equity<=0)note+=(note?' ':'')+'대출이 총투자금보다 큽니다.';
+  $('yieldNote').textContent=note;
+}
+function tenant(){
+  var key=Math.max(0,num('keyMoney')),mp=Math.max(0,num('monthlyProfit'));
+  var pm=mp>0?key/mp:null;
+  var py=pm===null?null:pm/12;
+  var py2=key>0?mp*12/key*100:0;
+  $('paybackMonths').textContent=pm===null?'—':pm.toFixed(1)+'개월';
+  $('paybackYears').textContent=py===null?'—':py.toFixed(1)+'년';
+  $('profitYield').textContent=pct(py2);
+  $('profitMonthTotal').textContent=short(mp*12*10000);
+  var v=$('premiumVerdict'),n=$('premiumNote');
+  if(pm===null){setPill(v,'bad','느림');n.textContent='월 순수익이 0원 이하이면 권리금을 회수할 수 없습니다.';return;}
+  if(pm<=24)setPill(v,'ok','빠름');else if(pm<=36)setPill(v,'mid','무난');else setPill(v,'bad','느림');
+  n.textContent='월 순수익이 '+nf.format(mp)+'만원일 때 권리금 '+nf.format(key)+'만원을 '+pm.toFixed(1)+'개월에 회수합니다.';
+}
+['deposit','premium','rent','maintenance','vacancy','loan','rate'].forEach(function(id){
+  $(id).addEventListener('input',lease);$(id).addEventListener('change',lease);
+});
+['keyMoney','monthlyProfit'].forEach(function(id){
+  $(id).addEventListener('input',tenant);$(id).addEventListener('change',tenant);
+});
+lease();tenant();
+})();
+</script>
+</body>
+</html>
