@@ -1900,7 +1900,7 @@ def build():
 """)
 
     digest = hashlib.sha1(json.dumps(data, ensure_ascii=False).encode()).hexdigest()[:12]
-    out.append(f"<!-- build:{digest} · tools/build_bridge.py 로 생성 -->\n</body>\n</html>\n")
+    out.append(f"<!-- build:{digest} · _build/build_bridge.py 로 생성 -->\n</body>\n</html>\n")
 
     page = "".join(out)
     patch_dir = pathlib.Path(__file__).resolve().parent
