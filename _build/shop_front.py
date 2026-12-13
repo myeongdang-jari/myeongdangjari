@@ -21,6 +21,7 @@ TABS = [
         "label": "오늘의 특가",
         "desc": "이번 주에 새로 담은 물건부터, 상품평이 두껍게 쌓인 것까지 지금 눈에 들어오는 순서로 놓았습니다.",
         "ids": [
+            "bm-bulgom-insoles-260", "bm-littlecloud-bath-chair",
             "bm-mini-wireless-humidifier-oa-hm048", "bm-comet-folding-bath-tub",
             "bm-speedi-handwarmer-powerbank", "bm-stanley-mini-bottle-236",
             "bm-unimax-bath-heater-upt-b3205w", "bm-minix-shift-kimchi-39l",
@@ -36,6 +37,7 @@ TABS = [
         "label": "사우나·방한템",
         "desc": "집 안에서 땀 빼는 사우나·족욕부터 출퇴근길 방한까지, 겨울에 몸을 데우는 쪽으로 모았습니다.",
         "ids": [
+            "bm-bulgom-insoles-260",
             "bm-comet-folding-bath-tub",
             "bm-home-sauna", "bm-foot-spa", "bm-unimax-bath-heater-upt-b3205w",
             "bm-bathroom-heater", "bm-leg-warmer", "bm-touch-gloves",
@@ -49,6 +51,7 @@ TABS = [
         "label": "주방·살림",
         "desc": "설거지·청소·수납처럼 매일 손이 가는 일을 덜어 주는 것들만 골랐습니다.",
         "ids": [
+            "bm-littlecloud-bath-chair",
             "bm-thermal-pot", "bm-veg-spinner", "bm-silicone-container-s",
             "bm-orivo-fold-dishrack", "bm-electric-grill", "bm-fishbread-maker",
             "bm-sink-splash", "bm-filter-shower", "bm-shower-rod-shelf",
@@ -78,12 +81,9 @@ TABS = [
     },
 ]
 
-# 이번 주에 새로 담은 상품 — 카드에 '신상' 표시를 붙인다(2026-12-06 ~ 12-10 등록분).
+# 이번 주에 새로 담은 상품 — 카드에 '신상' 표시를 붙인다(2026-12-13 등록분).
 NEW_IDS = {
-    "bm-mini-wireless-humidifier-oa-hm048", "bm-comet-folding-bath-tub",
-    "bm-speedi-handwarmer-powerbank", "bm-stanley-mini-bottle-236",
-    "bm-unimax-bath-heater-upt-b3205w", "bm-minix-shift-kimchi-39l",
-    "bm-taesa-3layer-bubble-10m", "bm-comet-quilted-thermal-curtain",
+    "bm-bulgom-insoles-260", "bm-littlecloud-bath-chair",
 }
 
 SHOP_DISC = ("카드의 링크는 쿠팡 파트너스·토스쇼핑 쉐어링크 활동의 일환으로, "
