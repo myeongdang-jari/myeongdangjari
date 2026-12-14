@@ -38,6 +38,10 @@ INDEX = ROOT / "index.html"
 DETAILS_PATH = ROOT / "data" / "details.json"
 DETAILS = json.loads(DETAILS_PATH.read_text(encoding="utf-8")) if DETAILS_PATH.exists() else {}
 
+# 사이트 FAQ(2026-12-14, 클로드 API 생성). JSON-LD FAQPage 로만 쓰고 화면 문구는 건드리지 않는다.
+FAQ_PATH = ROOT / "data" / "faq.json"
+FAQ = json.loads(FAQ_PATH.read_text(encoding="utf-8")).get("faq", []) if FAQ_PATH.exists() else []
+
 FTC = ("이 페이지의 쿠팡 상품 링크는 쿠팡 파트너스 활동의 일환으로, "
        "이에 따른 일정액의 수수료를 제공받습니다.")
 
@@ -170,6 +174,7 @@ NAVER_SITE_VERIFICATION = ""
 
 # 릴스 띠에 세울 상품 순서(왼쪽부터). 여기 없는 video 상품은 데이터 순서대로 뒤에 붙는다.
 REEL_ORDER = [
+    "bm-gulgang-muscle-mug",
     "bm-thermal-pot",
     "bm-veg-spinner",
     "bm-silicone-container-s",
@@ -366,9 +371,7 @@ HEAD = """<!DOCTYPE html>
 <meta name="twitter:description" content="{desc}">
 <meta name="twitter:image" content="{ogimg}">
 <meta name="theme-color" content="#FAF7F0">
-<script type="application/ld+json">
 {jsonld}
-</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&display=swap">
@@ -1215,6 +1218,73 @@ def mdj_banner():
 '''
 
 
+def geo_jsonld(data, details, faq, site=SITE):
+    """GEO용 구조화 데이터 — ItemList(전체 상품) + Product(상세 있는 상품) + FAQPage.
+
+    2026-12-14 대표님 지시: 챗GPT·메타 AI 같은 외부 비서와 검색엔진이 이미지가 아니라
+    텍스트로 읽고 추천할 수 있게 JSON-LD 를 붙인다. offers(가격)는 확인할 수 없으므로 넣지 않는다.
+    """
+    def absurl(u):
+        if not u:
+            return u
+        if u.startswith(("http://", "https://")):
+            return u
+        return site.rstrip("/") + "/" + u.lstrip("/")
+
+    def first_img(item):
+        imgs = item.get("imgs") or []
+        return imgs[0] if imgs else None
+
+    def block(obj):
+        s = json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+        s = s.replace("<", "\\u003c")
+        return '<script type="application/ld+json">' + s + "</script>"
+
+    elements = []
+    for i, it in enumerate(data, 1):
+        el = {"@type": "ListItem", "position": i,
+              "name": it.get("title", ""), "url": absurl(it.get("link", ""))}
+        img = first_img(it)
+        if img:
+            el["image"] = img
+        elements.append(el)
+    item_list = {"@context": "https://schema.org", "@type": "ItemList", "name": "도깨비 시장",
+                 "numberOfItems": len(elements), "itemListElement": elements}
+
+    products = []
+    for it in data:
+        pid = it.get("id")
+        d = details.get(pid) or details.get(str(pid))
+        if not d:
+            continue
+        p = {"@type": "Product", "name": it.get("title", ""),
+             "url": absurl(it.get("link", "")),}
+        brand = next((spec[1] for spec in (d.get("specs") or [])
+                      if len(spec) >= 2 and spec[0] == "브랜드" and spec[1]), None)
+        if brand:
+            p["brand"] = {"@type": "Brand", "name": str(brand)}
+        if d.get("summary"):
+            p["description"] = d["summary"]
+        img = first_img(it)
+        if img:
+            p["image"] = img
+        props = []
+        for spec in d.get("specs") or []:
+            if len(spec) >= 2 and spec[0] and spec[1] not in (None, ""):
+                props.append({"@type": "PropertyValue", "name": str(spec[0]), "value": str(spec[1])})
+        if props:
+            p["additionalProperty"] = props
+        products.append(p)
+    product_graph = {"@context": "https://schema.org", "@graph": products}
+
+    faq_page = {"@context": "https://schema.org", "@type": "FAQPage",
+                "mainEntity": [{"@type": "Question", "name": f.get("q", ""),
+                                "acceptedAnswer": {"@type": "Answer", "text": f.get("a", "")}}
+                               for f in faq]}
+
+    return "\n".join([block(item_list), block(product_graph), block(faq_page)])
+
+
 def build():
     src = INDEX.read_text(encoding="utf-8")
     m = re.search(r'\n<script type="application/json" id="d">(\[.*?)</script>', src, re.S)
@@ -1225,6 +1295,11 @@ def build():
     title = re.search(r"<title>(.*?)</title>", src, re.S).group(1).strip()
     desc = re.search(r'<meta name="description" content="(.*?)"', src).group(1).strip()
     ogimg = re.search(r'<meta property="og:image" content="(.*?)"', src).group(1).strip()
+
+    # 제목·설명의 품목 수는 데이터에서 다시 센다 — 상품을 넣고 빌드하면 숫자가 저절로 맞는다
+    # (2026-12-14: 132가지로 멈춰 있던 title·description·og·twitter·JSON-LD 를 142가지로 정정).
+    title = re.sub(r"\d+가지", "%d가지" % len(data), title)
+    desc = re.sub(r"\d+가지", "%d가지" % len(data), desc)
 
     labels = {s["slug"]: s["label"] for s in SECTIONS}
     counts = {s["slug"]: 0 for s in SECTIONS}
@@ -1245,7 +1320,7 @@ def build():
     reels.sort(key=lambda p: (REEL_ORDER.index(p["id"]) if p["id"] in REEL_ORDER else len(REEL_ORDER),
                               data.index(p)))
 
-    jsonld = json.dumps({
+    jsonld = geo_jsonld(data, DETAILS, FAQ) + "\n" + ('<script type="application/ld+json">' + json.dumps({
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "명당 밤도깨비 시장",
@@ -1255,7 +1330,7 @@ def build():
         "inLanguage": "ko-KR",
         "publisher": {"@type": "Organization", "name": "명당자리",
                       "url": "https://myeongdangjari.com"},
-    }, ensure_ascii=False, separators=(",", ":"))
+    }, ensure_ascii=False, separators=(",", ":")) + "</script>")
 
     verification = ""
     if GOOGLE_SITE_VERIFICATION:

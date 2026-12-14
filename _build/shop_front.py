@@ -21,6 +21,7 @@ TABS = [
         "label": "오늘의 특가",
         "desc": "이번 주에 새로 담은 물건부터, 상품평이 두껍게 쌓인 것까지 지금 눈에 들어오는 순서로 놓았습니다.",
         "ids": [
+            "bm-gulgang-muscle-mug",
             "bm-bulgom-insoles-260", "bm-littlecloud-bath-chair",
             "bm-mini-wireless-humidifier-oa-hm048", "bm-comet-folding-bath-tub",
             "bm-speedi-handwarmer-powerbank", "bm-stanley-mini-bottle-236",
@@ -81,8 +82,9 @@ TABS = [
     },
 ]
 
-# 이번 주에 새로 담은 상품 — 카드에 '신상' 표시를 붙인다(2026-12-13 등록분).
+# 이번 주에 새로 담은 상품 — 카드에 '신상' 표시를 붙인다(2026-12-14 등록분 포함).
 NEW_IDS = {
+    "bm-gulgang-muscle-mug",
     "bm-bulgom-insoles-260", "bm-littlecloud-bath-chair",
 }
 

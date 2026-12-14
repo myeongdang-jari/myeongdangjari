@@ -76,6 +76,8 @@ REELS = {
     # 2026-11-30: 신규 2종 숏클립(render_shortclip.py, 7초 1080x1920)
     "bm-pipe-heat-cable": "v/bm-pipe-heat-cable-night.mp4",
     "bm-toilet-paper": "v/bm-toilet-paper-night.mp4",
+    # 2026-12-14: 굴뚝강아지 근육남 반전 머그컵 — 인스타 08:00 업로드분(1080x1920 실사)
+    "bm-gulgang-muscle-mug": "v/reel-gulgang-muscle-mug.mp4",
 }
 
 
@@ -103,13 +105,14 @@ def main():
     src = src[:m.start(1)] + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + src[m.end(1):]
     INDEX.write_text(src, encoding="utf-8")
     print(f"video 키 {hit}건 반영")
-    subprocess.run(["python3", str(ROOT / "tools" / "build_bridge.py")], check=True)
+    subprocess.run(["python3", str(ROOT / "_build" / "build_bridge.py")], check=True,
+                   cwd=str(ROOT / "_build"))
 
     # 빌드 결과에 릴스 띠가 그대로 들어갔는지 확인
     built = INDEX.read_text(encoding="utf-8")
     if 'id="s-reels"' not in built:
         raise SystemExit("빌드는 끝났지만 index.html에 릴스 띠(#s-reels)가 없습니다.")
-    in_band = len(re.findall(r'<a class="rl" href="#p=', built))
+    in_band = len(re.findall(r'<a class="rl"[^>]*href="#p=', built))
     for pid in REELS:
         if f'href="#p={pid}"' not in built:
             raise SystemExit(f"릴스 띠에 {pid} 가 없습니다.")
