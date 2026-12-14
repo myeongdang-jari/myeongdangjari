@@ -276,6 +276,7 @@ TOSS_DISC = ("✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으
 TOSS_ITEMS = [
     {
         "id": "toss-sparkle-water", "no": "01", "tag": "생수",
+        "checked": "2026-12-09",
         "name": "스파클 생수, 무라벨, 500ml 60병",
         "desc": "라벨을 뗀 500ml 생수 60병 묶음입니다.",
         "benefit": "아이 물통에 채우거나 국물 낼 때 자주 트는 크기",
@@ -285,6 +286,7 @@ TOSS_ITEMS = [
     },
     {
         "id": "toss-guwonran-egg", "no": "02", "tag": "계란",
+        "checked": "2026-12-09",
         "name": "맛꾼 구운란, 대란, 30구",
         "desc": "껍질을 깨지 않고 바로 먹는 구운 계란 30구입니다.",
         "benefit": "아침에 하나씩 집어 먹기 좋은 한 판",
@@ -294,6 +296,7 @@ TOSS_ITEMS = [
     },
     {
         "id": "toss-pepsi-zero", "no": "03", "tag": "음료",
+        "checked": "2026-12-09",
         "name": "롯데칠성 펩시 제로슈거 라임, 245ml 30개",
         "desc": "한 캔에 245ml인 업소용 크기 30개 묶음입니다.",
         "benefit": "냉장고에 넣어 두고 하나씩 꺼내 마시는 캔",
@@ -303,6 +306,7 @@ TOSS_ITEMS = [
     },
     {
         "id": "toss-gyangchun-kim", "no": "04", "tag": "김",
+        "checked": "2026-12-09",
         "name": "3대째 달인 광천김, 4g 40봉",
         "desc": "한 봉에 4g씩, 40봉으로 나뉜 조미김입니다.",
         "benefit": "도시락이나 주먹밥에 한 봉씩 뜯어 쓰는 크기",
@@ -312,6 +316,7 @@ TOSS_ITEMS = [
     },
     {
         "id": "toss-haeru-oat", "no": "05", "tag": "보리음료",
+        "checked": "2026-12-09",
         "name": "풀무원 하루귀리 무라벨, 500ml 20개",
         "desc": "귀리로 만든 500ml 보리 음료 20병입니다.",
         "benefit": "아이 간식이나 식사 대신으로 냉장고에 두는 병",
@@ -321,6 +326,7 @@ TOSS_ITEMS = [
     },
     {
         "id": "toss-sandeulnaeeum-eggs-60", "no": "06", "tag": "달걀",
+        "checked": "2026-12-14",
         "name": "산들내음 산림방사 유정란, 난각번호 1번, 60구",
         "desc": "달걀 60개가 한 박스에 들어 있는 대용량 구성입니다.",
         "benefit": "계란을 자주 쓰는 집에서 넉넉히 두고 쓰기 좋은 양",
@@ -330,6 +336,7 @@ TOSS_ITEMS = [
     },
     {
         "id": "toss-gogung-sesame-oil", "no": "07", "tag": "참기름",
+        "checked": "2026-12-14",
         "name": "고궁 통참깨 참기름, 350ml 2개",
         "desc": "병 하나에 350ml가 담겼고, 두 병이 한 구성입니다.",
         "benefit": "무침과 비빔밥에 쓰다가 한 병 남겨 두기 좋은 양",
@@ -339,6 +346,7 @@ TOSS_ITEMS = [
     },
     {
         "id": "toss-jeju-gamgyul-10kg", "no": "08", "tag": "감귤",
+        "checked": "2026-12-14",
         "name": "오늘다팜 제주 햇 극조생 효돈감귤, 중대과, 10kg",
         "desc": "중대과 크기 감귤을 10kg 한 단위로 묶은 구성입니다.",
         "benefit": "식구들이 간식으로 나눠 먹기 좋은 넉넉한 양",
@@ -348,6 +356,7 @@ TOSS_ITEMS = [
     },
     {
         "id": "toss-mlekobita-milk-1l", "no": "09", "tag": "우유",
+        "checked": "2026-12-14",
         "name": "믈레코비타 아이러브밀크 3.5% 우유, 1L 12개",
         "desc": "1L짜리 우유가 12개, 모두 합쳐 12L 구성입니다.",
         "benefit": "아침 식사나 음료로 자주 마시는 집의 냉장고용",
@@ -357,6 +366,7 @@ TOSS_ITEMS = [
     },
     {
         "id": "toss-sariwon-bulgogi-500", "no": "10", "tag": "불고기",
+        "checked": "2026-12-14",
         "name": "사리원 소불고기, 500g 2팩",
         "desc": "500g씩 담긴 2팩으로, 합쳐서 1kg 구성입니다.",
         "benefit": "한 팩씩 나눠 두 번의 식사로 차리기 좋은 양",
@@ -366,6 +376,7 @@ TOSS_ITEMS = [
     },
     {
         "id": "toss-victoria-sparkling-500", "no": "11", "tag": "탄산수",
+        "checked": "2026-12-14",
         "name": "더 빅토리아, 플레인, 500ml 20개",
         "desc": "플레인 맛 500ml 병 20개가 한 구성입니다.",
         "benefit": "식탁 옆이나 냉장고에 두고 꺼내 마시기 좋은 병",
@@ -375,6 +386,7 @@ TOSS_ITEMS = [
     },
     {
         "id": "toss-momslab-capsule-detergent", "no": "12", "tag": "세탁",
+        "checked": "2026-12-14",
         "name": "맘스럽 아토워시 프렌치 라벤더 캡슐세제, 8g 200개입",
         "desc": "한 알 8g짜리 캡슐이 파우치 한 개에 200개 들어 있습니다.",
         "benefit": "빨래할 때마다 한 알씩 넣어 쓰는 크기",
@@ -384,6 +396,7 @@ TOSS_ITEMS = [
     },
     {
         "id": "toss-bluna-wipes-100", "no": "13", "tag": "물티슈",
+        "checked": "2026-12-14",
         "name": "블루나 본 물티슈 퓨어 캡형, 100매 10팩",
         "desc": "한 팩에 100매, 10팩이 한 박스로 묶여 있습니다.",
         "benefit": "집 곳곳에 한 팩씩 두고 번갈아 꺼내 쓰기 좋은 양",
@@ -393,6 +406,7 @@ TOSS_ITEMS = [
     },
     {
         "id": "toss-merhent-car-deodorizer", "no": "14", "tag": "차량용",
+        "checked": "2026-12-14",
         "name": "메르헨트 차량용 고체탈취제, 프레쉬 린넨, 250g 2개",
         "desc": "개당 250g, 고체 형태로 2개가 한 묶음입니다.",
         "benefit": "차 안 냄새가 신경 쓰일 때 하나씩 나눠 두는 구성",
@@ -402,6 +416,7 @@ TOSS_ITEMS = [
     },
     {
         "id": "toss-raomet-patch-legend", "no": "15", "tag": "패치",
+        "checked": "2026-12-14",
         "name": "라오메뜨 전설의패치 레전드, 준대형, 40매",
         "desc": "준대형 크기 패치 40장이 한 개 단위로 들어 있습니다.",
         "benefit": "한 번 사 두고 여러 번 나눠 붙여 쓰기 좋은 장수",
@@ -1656,7 +1671,7 @@ def build():
         "id": it["id"], "no": it["no"], "toss": True, "s": "toss",
         "title": it["name"], "hook": it["desc"],
         "pts": [it["benefit"],
-                f'평점 {it["rate"]} · 후기 {it["reviews"]}개 (2026-12-09 상품 페이지 확인)'],
+                f'평점 {it["rate"]} · 후기 {it["reviews"]}개 ({it.get("checked", "2026-12-14")} 상품 페이지 확인)'],
         "imgs": [it["img"]], "link": it["url"], "naver": "",
     } for it in TOSS_ITEMS if it.get("id")]
     out.append('<script type="application/json" id="dd">'
