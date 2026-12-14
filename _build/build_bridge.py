@@ -267,9 +267,10 @@ BEST_NOTES = {
 LIFE_DISC = ("이 페이지의 추천 링크·코드를 통해 가입하거나 이용하면 일정 수수료를 제공받습니다. "
              "혜택과 조건은 각 서비스 안내를 확인해 주세요.")
 
-# 토스 하루특가 — 쿠팡 130종과 겹치지 않는 토스쇼핑 특가 먹거리 5종.
-# 링크는 토스쇼핑 쉐어링크 콘솔(sharelink.toss.im)에서 상품별로 발급받은 것(2026-12-09).
-# 평점·후기 수는 같은 날 상품 페이지에서 확인한 값이고, 가격 숫자는 쓰지 않는다(브릿지 규칙).
+# 토스 하루특가 — 쿠팡 상품과 겹치지 않는 토스쇼핑 특가·BEST 15종.
+# 링크는 토스쇼핑 쉐어링크 콘솔(sharelink.toss.im/home)의 「링크 발급」으로 상품별 발급.
+# 01~05는 2026-12-09 발급분, 06~15는 2026-12-14 발급분(302 목적지 상품 ID 대조 완료).
+# 평점·후기 수는 2026-12-14 홈 화면에서 확인한 값이고, 가격 숫자는 쓰지 않는다(브릿지 규칙).
 TOSS_DISC = ("✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, "
              "이에 따른 일정액의 수수료를 제공받습니다.")
 TOSS_ITEMS = [
@@ -317,6 +318,96 @@ TOSS_ITEMS = [
         "rate": "4.7", "reviews": "1,410",
         "url": "https://toss.shopping/_m/z3nE9bK2",
         "img": "img/toss/toss-haeru-oat.jpg",
+    },
+    {
+        "id": "toss-sandeulnaeeum-eggs-60", "no": "06", "tag": "달걀",
+        "name": "산들내음 산림방사 유정란, 난각번호 1번, 60구",
+        "desc": "달걀 60개가 한 박스에 들어 있는 대용량 구성입니다.",
+        "benefit": "계란을 자주 쓰는 집에서 넉넉히 두고 쓰기 좋은 양",
+        "rate": "4.5", "reviews": "4,138",
+        "url": "https://toss.shopping/_m/1QiEZ0ig",
+        "img": "img/toss/toss-sandeulnaeeum-eggs-60.jpg",
+    },
+    {
+        "id": "toss-gogung-sesame-oil", "no": "07", "tag": "참기름",
+        "name": "고궁 통참깨 참기름, 350ml 2개",
+        "desc": "병 하나에 350ml가 담겼고, 두 병이 한 구성입니다.",
+        "benefit": "무침과 비빔밥에 쓰다가 한 병 남겨 두기 좋은 양",
+        "rate": "4.5", "reviews": "1,863",
+        "url": "https://toss.shopping/_m/1JtY2n4f",
+        "img": "img/toss/toss-gogung-sesame-oil.jpg",
+    },
+    {
+        "id": "toss-jeju-gamgyul-10kg", "no": "08", "tag": "감귤",
+        "name": "오늘다팜 제주 햇 극조생 효돈감귤, 중대과, 10kg",
+        "desc": "중대과 크기 감귤을 10kg 한 단위로 묶은 구성입니다.",
+        "benefit": "식구들이 간식으로 나눠 먹기 좋은 넉넉한 양",
+        "rate": "4.0", "reviews": "2,078",
+        "url": "https://toss.shopping/_m/7HdTr7gg",
+        "img": "img/toss/toss-jeju-gamgyul-10kg.jpg",
+    },
+    {
+        "id": "toss-mlekobita-milk-1l", "no": "09", "tag": "우유",
+        "name": "믈레코비타 아이러브밀크 3.5% 우유, 1L 12개",
+        "desc": "1L짜리 우유가 12개, 모두 합쳐 12L 구성입니다.",
+        "benefit": "아침 식사나 음료로 자주 마시는 집의 냉장고용",
+        "rate": "4.8", "reviews": "2,061",
+        "url": "https://toss.shopping/_m/1ZDdXn4z",
+        "img": "img/toss/toss-mlekobita-milk-1l.jpg",
+    },
+    {
+        "id": "toss-sariwon-bulgogi-500", "no": "10", "tag": "불고기",
+        "name": "사리원 소불고기, 500g 2팩",
+        "desc": "500g씩 담긴 2팩으로, 합쳐서 1kg 구성입니다.",
+        "benefit": "한 팩씩 나눠 두 번의 식사로 차리기 좋은 양",
+        "rate": "4.4", "reviews": "5,205",
+        "url": "https://toss.shopping/_m/b2TMxy6",
+        "img": "img/toss/toss-sariwon-bulgogi-500.jpg",
+    },
+    {
+        "id": "toss-victoria-sparkling-500", "no": "11", "tag": "탄산수",
+        "name": "더 빅토리아, 플레인, 500ml 20개",
+        "desc": "플레인 맛 500ml 병 20개가 한 구성입니다.",
+        "benefit": "식탁 옆이나 냉장고에 두고 꺼내 마시기 좋은 병",
+        "rate": "4.8", "reviews": "5,152",
+        "url": "https://toss.shopping/_m/LKpJIlMd",
+        "img": "img/toss/toss-victoria-sparkling-500.jpg",
+    },
+    {
+        "id": "toss-momslab-capsule-detergent", "no": "12", "tag": "세탁",
+        "name": "맘스럽 아토워시 프렌치 라벤더 캡슐세제, 8g 200개입",
+        "desc": "한 알 8g짜리 캡슐이 파우치 한 개에 200개 들어 있습니다.",
+        "benefit": "빨래할 때마다 한 알씩 넣어 쓰는 크기",
+        "rate": "4.7", "reviews": "28,948",
+        "url": "https://toss.shopping/_m/7WQ7c3K1",
+        "img": "img/toss/toss-momslab-capsule-detergent.jpg",
+    },
+    {
+        "id": "toss-bluna-wipes-100", "no": "13", "tag": "물티슈",
+        "name": "블루나 본 물티슈 퓨어 캡형, 100매 10팩",
+        "desc": "한 팩에 100매, 10팩이 한 박스로 묶여 있습니다.",
+        "benefit": "집 곳곳에 한 팩씩 두고 번갈아 꺼내 쓰기 좋은 양",
+        "rate": "4.3", "reviews": "4,288",
+        "url": "https://toss.shopping/_m/5q3Tau3f",
+        "img": "img/toss/toss-bluna-wipes-100.jpg",
+    },
+    {
+        "id": "toss-merhent-car-deodorizer", "no": "14", "tag": "차량용",
+        "name": "메르헨트 차량용 고체탈취제, 프레쉬 린넨, 250g 2개",
+        "desc": "개당 250g, 고체 형태로 2개가 한 묶음입니다.",
+        "benefit": "차 안 냄새가 신경 쓰일 때 하나씩 나눠 두는 구성",
+        "rate": "4.6", "reviews": "1,623",
+        "url": "https://toss.shopping/_m/pMCi8d0f",
+        "img": "img/toss/toss-merhent-car-deodorizer.jpg",
+    },
+    {
+        "id": "toss-raomet-patch-legend", "no": "15", "tag": "패치",
+        "name": "라오메뜨 전설의패치 레전드, 준대형, 40매",
+        "desc": "준대형 크기 패치 40장이 한 개 단위로 들어 있습니다.",
+        "benefit": "한 번 사 두고 여러 번 나눠 붙여 쓰기 좋은 장수",
+        "rate": "4.4", "reviews": "13,362",
+        "url": "https://toss.shopping/_m/ZRlM6tOd",
+        "img": "img/toss/toss-raomet-patch-legend.jpg",
     },
 ]
 
@@ -1135,9 +1226,9 @@ def toss_section():
     <div class="lhead">
       <div>
         <p class="leyebrow">토스 하루특가 &middot; {len(TOSS_ITEMS)}</p>
-        <h2 id="h-toss">오늘만 특가로 올라온, 우리 집 먹거리 다섯</h2>
+        <h2 id="h-toss">먹거리부터 살림까지, 오늘의 하루특가</h2>
       </div>
-      <p class="lsub">토스쇼핑 하루특가에 올라온 것 중에서 집에서 자주 트는 것들만 골랐습니다. 평점과 후기 수는 상품 페이지에서 확인한 값이에요.</p>
+      <p class="lsub">토스 하루특가와 BEST에서 골라 담았습니다. 평점과 후기 수는 각 상품 페이지에서 확인한 값입니다.</p>
     </div>
     <p class="ldisc">{TOSS_DISC}</p>
     <ul class="lgrid">
@@ -1160,7 +1251,7 @@ def toss_section():
       </li>
 ''')
     out.append(f'''    </ul>
-    <p class="tnote">평점 &middot; 후기 수는 2026-12-09 토스쇼핑 상품 페이지에서 확인한 값입니다. 링크를 누르면 토스쇼핑 앱이나 웹으로 이어집니다.</p>
+    <p class="tnote">평점과 후기 수는 2026-12-14에 상품 페이지에서 확인한 값이며, 이후 달라질 수 있습니다. 링크를 누르면 토스쇼핑 앱이나 웹으로 이어집니다.</p>
   </div>
 </section>
 

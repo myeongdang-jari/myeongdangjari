@@ -464,7 +464,7 @@ def render(data, labels, toss_items, details, best_notes, newest_ids=None):
       <p>저녁 설거지를 마치고 애들을 재운 뒤, 불을 끄기 전에 휴대폰으로 하나씩 담아 둔 물건입니다.
       사진은 판매 중인 상품 사진이고, 일기는 꾸며 쓴 이야기예요.</p>
     </details>
-    <a href="#s-life">생활 혜택 4가지</a><a href="#s-toss">토스 하루특가 5가지</a>
+    <a href="#s-life">생활 혜택 4가지</a><a href="#s-toss">토스 하루특가 {len(toss_items or [])}가지</a>
     <a href="https://myeongdangjari.com" target="_blank" rel="noopener noreferrer">명당자리 바로가기</a>
   </div>
 </section>
