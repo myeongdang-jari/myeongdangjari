@@ -270,7 +270,7 @@ LIFE_DISC = ("이 페이지의 추천 링크·코드를 통해 가입하거나 �
 # 토스 하루특가 — 쿠팡 상품과 겹치지 않는 토스쇼핑 특가·BEST 15종.
 # 링크는 토스쇼핑 쉐어링크 콘솔(sharelink.toss.im/home)의 「링크 발급」으로 상품별 발급.
 # 01~05는 2026-12-09 발급분, 06~15는 2026-12-14 발급분, 16~22는 2026-12-15 발급분(302 목적지 상품 ID 대조 완료).
-# 16~22는 2026-12-15 홈 화면 하루특가에서 새로 뜬 상품만 골랐고, 이미 있던 상품(스파클 500ml·빅토리아)은 중복이라 제외했다.
+# 16~22는 2026-12-15, 23~29는 2026-12-16 발급분(302 대조). # 16~22는 2026-12-15 홈 화면 하루특가에서 새로 뜬 상품만 골랐고, 이미 있던 상품(스파클 500ml·빅토리아)은 중복이라 제외했다.
 # 평점·후기 수는 확인한 날(12-09/12-14/12-15) 홈 화면에서 본 값이고, 가격 숫자는 쓰지 않는다(브릿지 규칙).
 TOSS_DISC = ("✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, "
              "이에 따른 일정액의 수수료를 제공받습니다.")
@@ -494,6 +494,76 @@ TOSS_ITEMS = [
         "rate": "4.7", "reviews": "1,845",
         "url": "https://toss.shopping/_m/jpSuqiX7",
         "img": "img/toss/toss-anseong-goshihikari-rice-10kg.jpg",
+    },
+    {
+        "id": "toss-hanip-samgyeopsal-500g-4", "no": "23", "tag": "삼겹살",
+        "checked": "2026-12-16",
+        "name": "한입 삼겹살, 500g, 4개",
+        "desc": "한입 크기로 나온 삼겹살을 500g씩 4개로 담았습니다.",
+        "benefit": "한 번에 쓸 양을 500g씩 나눠 두기 좋은 구성",
+        "rate": "4.4", "reviews": "7,607",
+        "url": "https://toss.shopping/_m/tuZafvya",
+        "img": "img/toss/toss-hanip-samgyeopsal-500g-4.jpg",
+    },
+    {
+        "id": "toss-vera-4zero-classic-30roll-2", "no": "24", "tag": "화장지",
+        "checked": "2026-12-16",
+        "name": "베라 무해력 4ZERO 클래식, 3겹, 30롤, 25m, 2팩",
+        "desc": "3겹 30롤 두 팩으로 묶인 화장지입니다.",
+        "benefit": "롤 하나가 25m라 화장지 다 쓸 때까지 버티는 양",
+        "rate": "4.7", "reviews": "12,827",
+        "url": "https://toss.shopping/_m/fwRMS6Og",
+        "img": "img/toss/toss-vera-4zero-classic-30roll-2.jpg",
+    },
+    {
+        "id": "toss-hueplus-eye-massager-cordzero-el1", "no": "25", "tag": "눈마사지기",
+        "checked": "2026-12-16",
+        "name": "휴플러스 무선 온열 눈 마사지기, CORDZERO-EL1, 화이트, 1개",
+        "desc": "무선으로 쓰는 온열 눈 마사지기입니다.",
+        "benefit": "선 없이 쓰는 안경형이라 앉아서도 누워서도 씁니다",
+        "rate": "4.6", "reviews": "1,548",
+        "url": "https://toss.shopping/_m/hSPKuz1f",
+        "img": "img/toss/toss-hueplus-eye-massager-cordzero-el1.jpg",
+    },
+    {
+        "id": "toss-sosorak-dakgangjeong-set", "no": "26", "tag": "닭강정",
+        "checked": "2026-12-16",
+        "name": "소소락 순살 닭강정, 양념 500g 1개 + 마늘간장 500g 1개, 1세트",
+        "desc": "순살 닭강정 두 가지 맛을 500g씩 묶은 세트입니다.",
+        "benefit": "맛 두 가지를 한 번에 두고 골라 먹는 구성",
+        "rate": "4.6", "reviews": "992",
+        "url": "https://toss.shopping/_m/LJuOvizm",
+        "img": "img/toss/toss-sosorak-dakgangjeong-set.jpg",
+    },
+    {
+        "id": "toss-hollys-decaf-americano-450ml-24", "no": "27", "tag": "커피",
+        "checked": "2026-12-16",
+        "name": "할리스 디카페인 아메리카노, 450ml, 24개",
+        "desc": "카페인을 뺀 아메리카노 450ml를 24개 담았습니다.",
+        "benefit": "큰 병에 담긴 디카페인 커피를 한 박스로 두는 구성",
+        "rate": "4.8", "reviews": "593",
+        "url": "https://toss.shopping/_m/ttf1vLi6",
+        "img": "img/toss/toss-hollys-decaf-americano-450ml-24.jpg",
+    },
+    {
+        "id": "toss-benebedding-heating-blanket-ss", "no": "28", "tag": "차렵이불",
+        "checked": "2026-12-16",
+        "name": "베네베딩 극세사 발열 리버서블 차렵이불, 다크그레이, SS, 1개",
+        "desc": "극세사 발열 차렵이불 한 장입니다. 앞뒤로 쓸 수 있는 리버서블형입니다.",
+        "benefit": "겨울에 이불 한 장을 더할 때 고르는 SS 크기",
+        "rate": "4.6", "reviews": "529",
+        "url": "https://toss.shopping/_m/7DpZsuMx",
+        "img": "img/toss/toss-benebedding-heating-blanket-ss.jpg",
+    },
+    {
+        "id": "toss-jayedak-chicken-breast-30pack", "no": "29", "tag": "닭가슴살",
+        "checked": "2026-12-16",
+        "name": "제이닭 통 닭가슴살 3종, 100g, 30팩",
+        "desc": "닭가슴살 세 가지 맛을 100g씩 30팩으로 담았습니다.",
+        "benefit": "한 끼에 한 팩씩 뜯어 쓰는 소분 구성",
+        "rate": "4.8", "reviews": "788",
+        "url": "https://toss.shopping/_m/N863e1ym",
+        "img": "img/toss/toss-jayedak-chicken-breast-30pack.jpg",
     },
 ]
 
