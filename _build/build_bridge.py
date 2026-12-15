@@ -269,8 +269,9 @@ LIFE_DISC = ("이 페이지의 추천 링크·코드를 통해 가입하거나 �
 
 # 토스 하루특가 — 쿠팡 상품과 겹치지 않는 토스쇼핑 특가·BEST 15종.
 # 링크는 토스쇼핑 쉐어링크 콘솔(sharelink.toss.im/home)의 「링크 발급」으로 상품별 발급.
-# 01~05는 2026-12-09 발급분, 06~15는 2026-12-14 발급분(302 목적지 상품 ID 대조 완료).
-# 평점·후기 수는 2026-12-14 홈 화면에서 확인한 값이고, 가격 숫자는 쓰지 않는다(브릿지 규칙).
+# 01~05는 2026-12-09 발급분, 06~15는 2026-12-14 발급분, 16~22는 2026-12-15 발급분(302 목적지 상품 ID 대조 완료).
+# 16~22는 2026-12-15 홈 화면 하루특가에서 새로 뜬 상품만 골랐고, 이미 있던 상품(스파클 500ml·빅토리아)은 중복이라 제외했다.
+# 평점·후기 수는 확인한 날(12-09/12-14/12-15) 홈 화면에서 본 값이고, 가격 숫자는 쓰지 않는다(브릿지 규칙).
 TOSS_DISC = ("✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, "
              "이에 따른 일정액의 수수료를 제공받습니다.")
 TOSS_ITEMS = [
@@ -423,6 +424,76 @@ TOSS_ITEMS = [
         "rate": "4.4", "reviews": "13,362",
         "url": "https://toss.shopping/_m/ZRlM6tOd",
         "img": "img/toss/toss-raomet-patch-legend.jpg",
+    },
+    {
+        "id": "toss-heomandu-mandu-set", "no": "16", "tag": "만두",
+        "checked": "2026-12-15",
+        "name": "허만두 잎새만두, 알찬고기 1.4kg + 알찬김치 1.4kg, 1세트",
+        "desc": "고기 만두와 김치 만두를 1.4kg씩 한 봉에 담아 묶은 세트입니다.",
+        "benefit": "맛이 다른 두 봉을 번갈아 꺼내 먹기 좋은 구성",
+        "rate": "4.4", "reviews": "10,153",
+        "url": "https://toss.shopping/_m/TLTzOW2y",
+        "img": "img/toss/toss-heomandu-mandu-set.jpg",
+    },
+    {
+        "id": "toss-hollys-americano-mini", "no": "17", "tag": "커피",
+        "checked": "2026-12-15",
+        "name": "할리스 시그니처 아메리카노 미니, 마일드, 0.9g 100개입 2개",
+        "desc": "한 봉에 0.9g씩 든 미니 스틱 커피가 100개입 두 상자로 옵니다.",
+        "benefit": "물만 부으면 되는 아메리카노를 한동안 쌓아 두는 양",
+        "rate": "4.8", "reviews": "8,643",
+        "url": "https://toss.shopping/_m/BAZwjUA6",
+        "img": "img/toss/toss-hollys-americano-mini.jpg",
+    },
+    {
+        "id": "toss-chungwoo-chocopie-chaltteok", "no": "18", "tag": "간식",
+        "checked": "2026-12-15",
+        "name": "청우 초코파이 찰떡, 860g 1박스",
+        "desc": "찰떡을 넣은 초코파이가 860g 한 박스에 들어 있습니다.",
+        "benefit": "아이 간식이나 출출할 때 하나씩 꺼내 먹는 크기",
+        "rate": "4.6", "reviews": "5,518",
+        "url": "https://toss.shopping/_m/xSKidYE6",
+        "img": "img/toss/toss-chungwoo-chocopie-chaltteok.jpg",
+    },
+    {
+        "id": "toss-jeonghwa-gamgyul-10kg", "no": "19", "tag": "감귤",
+        "checked": "2026-12-15",
+        "name": "정화네농원 효돈농장 극조생 감귤, 중대과, 10kg",
+        "desc": "제주 효돈농장에서 나온 극조생 감귤을 중대과로 10kg 담았습니다.",
+        "benefit": "식구들이 간식으로 집어 먹기 좋은 한 상자",
+        "rate": "4.2", "reviews": "1,798",
+        "url": "https://toss.shopping/_m/Zca8MjYc",
+        "img": "img/toss/toss-jeonghwa-gamgyul-10kg.jpg",
+    },
+    {
+        "id": "toss-kkuliguma-chickpea", "no": "20", "tag": "견과",
+        "checked": "2026-12-15",
+        "name": "꿀이구마 맛병아리콩, 20g 20개입 2개",
+        "desc": "20g씩 소분된 병아리콩이 20개입 두 봉으로 옵니다.",
+        "benefit": "가방에 한 봉 넣어 두고 출출할 때 집어 먹는 크기",
+        "rate": "4.8", "reviews": "1,260",
+        "url": "https://toss.shopping/_m/xVcPFflp",
+        "img": "img/toss/toss-kkuliguma-chickpea.jpg",
+    },
+    {
+        "id": "toss-ozland-tofu-snack", "no": "21", "tag": "과자",
+        "checked": "2026-12-15",
+        "name": "오즈랜드 두부과자, 40g 12개",
+        "desc": "40g씩 낱봉에 든 두부과자가 12개 한 묶음입니다.",
+        "benefit": "하나씩 뜯어 아이 간식으로 나눠 주기 좋은 양",
+        "rate": "4.5", "reviews": "2,762",
+        "url": "https://toss.shopping/_m/ZBUE9FH1",
+        "img": "img/toss/toss-ozland-tofu-snack.jpg",
+    },
+    {
+        "id": "toss-anseong-goshihikari-rice-10kg", "no": "22", "tag": "쌀",
+        "checked": "2026-12-15",
+        "name": "안성마춤농협 고시히카리쌀, 특등급, 10kg",
+        "desc": "특등급 고시히카리쌀을 10kg 한 포대로 담았습니다.",
+        "benefit": "쌀을 자주 사러 나가지 않고 두고 쓰기 좋은 포대",
+        "rate": "4.7", "reviews": "1,845",
+        "url": "https://toss.shopping/_m/jpSuqiX7",
+        "img": "img/toss/toss-anseong-goshihikari-rice-10kg.jpg",
     },
 ]
 
@@ -1266,7 +1337,7 @@ def toss_section():
       </li>
 ''')
     out.append(f'''    </ul>
-    <p class="tnote">평점과 후기 수는 2026-12-14에 상품 페이지에서 확인한 값이며, 이후 달라질 수 있습니다. 링크를 누르면 토스쇼핑 앱이나 웹으로 이어집니다.</p>
+    <p class="tnote">평점과 후기 수는 2026-12-09, 12-14, 12-15에 상품 페이지에서 확인한 값이며, 이후 달라질 수 있습니다. 링크를 누르면 토스쇼핑 앱이나 웹으로 이어집니다.</p>
   </div>
 </section>
 
