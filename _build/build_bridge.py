@@ -270,8 +270,8 @@ LIFE_DISC = ("이 페이지의 추천 링크·코드를 통해 가입하거나 �
 # 토스 하루특가 — 쿠팡 상품과 겹치지 않는 토스쇼핑 특가·BEST 15종.
 # 링크는 토스쇼핑 쉐어링크 콘솔(sharelink.toss.im/home)의 「링크 발급」으로 상품별 발급.
 # 01~05는 2026-12-09 발급분, 06~15는 2026-12-14 발급분, 16~22는 2026-12-15 발급분(302 목적지 상품 ID 대조 완료).
-# 16~22는 2026-12-15, 23~29는 2026-12-16 발급분(302 대조). # 16~22는 2026-12-15 홈 화면 하루특가에서 새로 뜬 상품만 골랐고, 이미 있던 상품(스파클 500ml·빅토리아)은 중복이라 제외했다.
-# 평점·후기 수는 확인한 날(12-09/12-14/12-15) 홈 화면에서 본 값이고, 가격 숫자는 쓰지 않는다(브릿지 규칙).
+# 16~22는 2026-12-15, 23~29는 2026-12-16, 30~35는 2026-12-18 발급분(302 대조). # 30~35는 12-18 홈 화면 하루특가(메추리알 장조림·숨 물티슈·외갓집 소갈비탕·메르헨트 클렌징폼)와 BEST(셰프초이스 떡갈비·농심 신라면)에서 골랐다.
+# 평점·후기 수는 확인한 날(12-09/12-14/12-15/12-16/12-18) 홈 화면에서 본 값이고, 가격 숫자는 쓰지 않는다(브릿지 규칙).
 TOSS_DISC = ("✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, "
              "이에 따른 일정액의 수수료를 제공받습니다.")
 TOSS_ITEMS = [
@@ -564,6 +564,67 @@ TOSS_ITEMS = [
         "rate": "4.8", "reviews": "788",
         "url": "https://toss.shopping/_m/N863e1ym",
         "img": "img/toss/toss-jayedak-chicken-breast-30pack.jpg",
+    },
+
+    {
+        "id": "toss-chefchoice-tteokgalbi-2kg", "no": "30", "tag": "떡갈비",
+        "checked": "2026-12-18",
+        "name": "셰프초이스 육즙가득 도톰도톰 떡갈비, 2kg, 1개",
+        "desc": "도톰한 떡갈비가 2kg 한 개 단위로 담겨 있습니다.",
+        "benefit": "한 봉을 냉동실에 두고 필요할 때 꺼내 굽는 양",
+        "rate": "4.8", "reviews": "8,019",
+        "url": "https://toss.shopping/_m/nRJzNGuu",
+        "img": "img/toss/toss-chefchoice-tteokgalbi-2kg.jpg",
+    },
+    {
+        "id": "toss-nongshim-shinramyun-120g-20", "no": "31", "tag": "라면",
+        "checked": "2026-12-18",
+        "name": "농심 신라면, 120g, 20개",
+        "desc": "매운맛으로 익숙한 신라면 120g이 20개 묶음입니다.",
+        "benefit": "한 묶음 사 두고 필요할 때 하나씩 끓이는 구성",
+        "rate": "4.8", "reviews": "16,305",
+        "url": "https://toss.shopping/_m/9SFb1XPl",
+        "img": "img/toss/toss-nongshim-shinramyun-120g-20.jpg",
+    },
+    {
+        "id": "toss-merhent-cleansing-foam-230ml-4", "no": "32", "tag": "클렌징폼",
+        "checked": "2026-12-18",
+        "name": "메르헨트 마이크로 미셀라 딥 클렌징폼, 230ml, 4개",
+        "desc": "230ml 클렌징폼 네 개가 한 묶음으로 옵니다.",
+        "benefit": "세면대에 두고 한 통 다 쓰기 전에 여분을 챙겨 두는 양",
+        "rate": "4.6", "reviews": "2,405",
+        "url": "https://toss.shopping/_m/5WExuXN1",
+        "img": "img/toss/toss-merhent-cleansing-foam-230ml-4.jpg",
+    },
+    {
+        "id": "toss-oegatjip-galbitang-650g-4", "no": "33", "tag": "갈비탕",
+        "checked": "2026-12-18",
+        "name": "외갓집 소갈비탕, 650g, 4팩",
+        "desc": "소갈비탕 650g이 네 팩으로 담겨 있습니다.",
+        "benefit": "한 팩씩 데워 저녁 국물 메뉴로 내기 좋은 구성",
+        "rate": "4.4", "reviews": "4,553",
+        "url": "https://toss.shopping/_m/Zkrq7B1x",
+        "img": "img/toss/toss-oegatjip-galbitang-650g-4.jpg",
+    },
+    {
+        "id": "toss-sum-wipes-63gsm-70x10", "no": "34", "tag": "물티슈",
+        "checked": "2026-12-18",
+        "name": "숨 시그니처 물티슈, 63gsm, 70매, 10팩",
+        "desc": "63gsm 물티슈 70매가 10팩으로 옵니다.",
+        "benefit": "집 곳곳에 한 팩씩 놓고 닦아 쓰기 좋은 양",
+        "rate": "4.7", "reviews": "5,436",
+        "url": "https://toss.shopping/_m/5Yodoyko",
+        "img": "img/toss/toss-sum-wipes-63gsm-70x10.jpg",
+    },
+    {
+        "id": "toss-matkkun-quail-egg-jangjorim-1kg-2", "no": "35", "tag": "반찬",
+        "checked": "2026-12-18",
+        "name": "맛꾼 메추리알 장조림, 1kg, 2개",
+        "desc": "메추리알 장조림이 1kg씩 두 통으로 옵니다.",
+        "benefit": "밥상에 한 접시 덜어 내고 남은 건 냉장고에 두는 반찬",
+        "rate": "4.6", "reviews": "16,805",
+        "url": "https://toss.shopping/_m/BDSql50s",
+        "img": "img/toss/toss-matkkun-quail-egg-jangjorim-1kg-2.jpg",
     },
 ]
 
@@ -1407,7 +1468,7 @@ def toss_section():
       </li>
 ''')
     out.append(f'''    </ul>
-    <p class="tnote">평점과 후기 수는 2026-12-09, 12-14, 12-15에 상품 페이지에서 확인한 값이며, 이후 달라질 수 있습니다. 링크를 누르면 토스쇼핑 앱이나 웹으로 이어집니다.</p>
+    <p class="tnote">평점과 후기 수는 2026-12-09, 12-14, 12-15, 12-16, 12-18에 상품 페이지에서 확인한 값이며, 이후 달라질 수 있습니다. 링크를 누르면 토스쇼핑 앱이나 웹으로 이어집니다.</p>
   </div>
 </section>
 
