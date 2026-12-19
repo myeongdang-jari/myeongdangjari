@@ -270,8 +270,8 @@ LIFE_DISC = ("이 페이지의 추천 링크·코드를 통해 가입하거나 �
 # 토스 하루특가 — 쿠팡 상품과 겹치지 않는 토스쇼핑 특가·BEST 15종.
 # 링크는 토스쇼핑 쉐어링크 콘솔(sharelink.toss.im/home)의 「링크 발급」으로 상품별 발급.
 # 01~05는 2026-12-09 발급분, 06~15는 2026-12-14 발급분, 16~22는 2026-12-15 발급분(302 목적지 상품 ID 대조 완료).
-# 16~22는 2026-12-15, 23~29는 2026-12-16, 30~35는 2026-12-18 발급분(302 대조). # 30~35는 12-18 홈 화면 하루특가(메추리알 장조림·숨 물티슈·외갓집 소갈비탕·메르헨트 클렌징폼)와 BEST(셰프초이스 떡갈비·농심 신라면)에서 골랐다.
-# 평점·후기 수는 확인한 날(12-09/12-14/12-15/12-16/12-18) 홈 화면에서 본 값이고, 가격 숫자는 쓰지 않는다(브릿지 규칙).
+# 16~22는 2026-12-15, 23~29는 2026-12-16, 30~35는 2026-12-18, 36~44는 2026-12-19 발급분(302 대조). # 36~44는 12-19 홈 화면 하루특가 9건(베베앙 물티슈·고기중독 통삼겹살·소소락 떡국떡·오프라이스 한촌 설렁탕·가락시장521 오징어·베라 무해력 키친타월·맛생각 된장찌개·헬로바이오 효소·센티베르 비듬샴푸)을 그대로 담았다.
+# 평점·후기 수는 확인한 날(12-09/12-14/12-15/12-16/12-18/12-19) 홈 화면에서 본 값이고, 가격 숫자는 쓰지 않는다(브릿지 규칙).
 TOSS_DISC = ("✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, "
              "이에 따른 일정액의 수수료를 제공받습니다.")
 TOSS_ITEMS = [
@@ -625,6 +625,97 @@ TOSS_ITEMS = [
         "rate": "4.6", "reviews": "16,805",
         "url": "https://toss.shopping/_m/BDSql50s",
         "img": "img/toss/toss-matkkun-quail-egg-jangjorim-1kg-2.jpg",
+    },
+
+    {
+        "id": "toss-bebebang-signature-wipes-100x10", "no": "36", "tag": "물티슈",
+        "checked": "2026-12-19",
+        "name": "베베앙 시그니처 물티슈 캡형, 100매, 10팩",
+        "desc": "뚜껑이 달린 캡형 물티슈 100매가 열 팩으로 옵니다.",
+        "benefit": "집과 차에 한 팩씩 나눠 두고 닦아 쓰기 좋은 양",
+        "rate": "4.8", "reviews": "20,208",
+        "url": "https://toss.shopping/_m/9smA1d0x",
+        "img": "img/toss/toss-bebebang-signature-wipes-100x10.jpg",
+    },
+    {
+        "id": "toss-gogijungdok-samgyeopsal-2kg", "no": "37", "tag": "삼겹살",
+        "checked": "2026-12-19",
+        "name": "고기중독 통삼겹살, 2kg, 1개",
+        "desc": "통삼겹살 2kg이 한 덩어리로 옵니다.",
+        "benefit": "구워 먹거나 수육으로 삶아 나눠 먹기 좋은 한 덩이",
+        "rate": "4.4", "reviews": "4,281",
+        "url": "https://toss.shopping/_m/LqQkotLl",
+        "img": "img/toss/toss-gogijungdok-samgyeopsal-2kg.jpg",
+    },
+    {
+        "id": "toss-sosorak-tteokguk-tteok-1kg-3", "no": "38", "tag": "떡국떡",
+        "checked": "2026-12-19",
+        "name": "소소락 우리쌀 일반미 쌀떡국떡, 1kg, 3개",
+        "desc": "우리쌀로 만든 쌀떡국떡 1kg이 세 봉으로 옵니다.",
+        "benefit": "냉동실에 한 봉씩 두고 떡국이나 떡볶이에 꺼내 쓰는 양",
+        "rate": "4.5", "reviews": "6,428",
+        "url": "https://toss.shopping/_m/nYTQUxvu",
+        "img": "img/toss/toss-sosorak-tteokguk-tteok-1kg-3.jpg",
+    },
+    {
+        "id": "toss-offprice-hanchon-seolleongtang-500x5", "no": "39", "tag": "설렁탕",
+        "checked": "2026-12-19",
+        "name": "오프라이스 한촌 사골 양지고기 설렁탕, 500g, 5개",
+        "desc": "사골 국물에 양지고기를 담은 설렁탕이 500g씩 다섯 팩으로 옵니다.",
+        "benefit": "한 팩씩 데워 밥 말아 먹기 좋은 저녁 국물",
+        "rate": "4.6", "reviews": "7,002",
+        "url": "https://toss.shopping/_m/LO1vHox",
+        "img": "img/toss/toss-offprice-hanchon-seolleongtang-500x5.jpg",
+    },
+    {
+        "id": "toss-garak521-grilled-squid-200g", "no": "40", "tag": "오징어",
+        "checked": "2026-12-19",
+        "name": "가락시장521 전기구이 몸통 오징어, 200g, 1개",
+        "desc": "전기로 구운 몸통 오징어 200g이 한 봉으로 옵니다.",
+        "benefit": "간식으로 꺼내 먹거나 밥반찬으로 두기 좋은 구이 오징어",
+        "rate": "4.5", "reviews": "3,826",
+        "url": "https://toss.shopping/_m/53bxFoh9",
+        "img": "img/toss/toss-garak521-grilled-squid-200g.jpg",
+    },
+    {
+        "id": "toss-vera-4zero-kitchen-towel-100x9", "no": "41", "tag": "키친타월",
+        "checked": "2026-12-19",
+        "name": "베라 무해력 4ZERO 뽑아쓰는 키친타월, 3겹, 100매, 9팩",
+        "desc": "3겹 뽑아쓰는 키친타월 100매가 아홉 팩으로 옵니다.",
+        "benefit": "주방에 한 팩 두고 다 쓰면 갈아 끼우는 양",
+        "rate": "4.7", "reviews": "1,629",
+        "url": "https://toss.shopping/_m/NQXC2lwk",
+        "img": "img/toss/toss-vera-4zero-kitchen-towel-100x9.jpg",
+    },
+    {
+        "id": "toss-mat-saenggak-doenjang-jjigae-600x5", "no": "42", "tag": "된장찌개",
+        "checked": "2026-12-19",
+        "name": "맛생각 시골 전통 된장찌개, 600g, 5개",
+        "desc": "시골 전통 방식으로 만든 된장찌개가 600g씩 다섯 팩으로 옵니다.",
+        "benefit": "냄비에 한 팩 부어 끓이기 좋은 한 끼 국물",
+        "rate": "4.7", "reviews": "9,481",
+        "url": "https://toss.shopping/_m/bNB4Ingt",
+        "img": "img/toss/toss-mat-saenggak-doenjang-jjigae-600x5.jpg",
+    },
+    {
+        "id": "toss-hellobio-premium-enzyme-kamut-30x12", "no": "43", "tag": "효소",
+        "checked": "2026-12-19",
+        "name": "헬로바이오 프리미엄 효소 with 카무트 브랜드 밀, 3g, 30포, 12박스",
+        "desc": "3g짜리 효소 포가 30포씩 열두 상자로 옵니다.",
+        "benefit": "한 포씩 챙겨 먹는 한 상자 분량",
+        "rate": "4.5", "reviews": "767",
+        "url": "https://toss.shopping/_m/DELo6Wh4",
+        "img": "img/toss/toss-hellobio-premium-enzyme-kamut-30x12.jpg",
+    },
+    {
+        "id": "toss-sentiber-dandruff-shampoo-1000ml-2", "no": "44", "tag": "샴푸",
+        "checked": "2026-12-19",
+        "name": "센티베르 탈모증상완화 비듬샴푸, 약산성, 두피 쿨링, 정수리냄새, 1000ml, 1+1 구성, 총 2개",
+        "desc": "약산성 비듬샴푸 1000ml가 1+1 구성으로 두 개 옵니다.",
+        "benefit": "욕실에 한 병 두고 오래 쓰는 큰 용량",
+        "rate": "4.6", "reviews": "733",
+        "url": "https://toss.shopping/_m/5efU1nwp",
+        "img": "img/toss/toss-sentiber-dandruff-shampoo-1000ml-2.jpg",
     },
 ]
 
@@ -1468,7 +1559,7 @@ def toss_section():
       </li>
 ''')
     out.append(f'''    </ul>
-    <p class="tnote">평점과 후기 수는 2026-12-09, 12-14, 12-15, 12-16, 12-18에 상품 페이지에서 확인한 값이며, 이후 달라질 수 있습니다. 링크를 누르면 토스쇼핑 앱이나 웹으로 이어집니다.</p>
+    <p class="tnote">평점과 후기 수는 2026-12-09, 12-14, 12-15, 12-16, 12-18, 12-19에 상품 페이지에서 확인한 값이며, 이후 달라질 수 있습니다. 링크를 누르면 토스쇼핑 앱이나 웹으로 이어집니다.</p>
   </div>
 </section>
 
